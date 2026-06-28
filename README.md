@@ -1,5 +1,7 @@
 # AI Auto-Paper Framework
 
+English | [中文](README_zh.md)
+
 **A growing knowledge infrastructure for academic research — not just another AI skill.**
 
 > The market is flooded with AI skills for academic writing. Most do one thing: polish a sentence, format a citation, generate an outline. They're useful in isolation, but they forget everything between sessions and can't learn from each other.
