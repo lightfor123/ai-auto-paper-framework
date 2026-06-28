@@ -1,0 +1,10 @@
+﻿{
+    "batch":  "core500_batch04",
+    "start_index":  60,
+    "html_saved":  20,
+    "pdf_saved":  3,
+    "image_manifest_saved":  19,
+    "image_count_total":  360,
+    "failed_count":  0,
+    "status":  "completed"
+}

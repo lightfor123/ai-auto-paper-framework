@@ -1,0 +1,67 @@
+# A1 其余论文数据回填候选索引
+
+这份索引用来承接 A1 非 Gold 论文按“数据前置”框架完成拆解后的 `01_Data` 回填候选。
+这里先不把所有候选都升级成正式数据卡，而是把新的高频数据链按主题归并，供后续逐批正式沉淀。
+
+## 城市热环境与遥感链
+
+- 当前候选论文数：14
+- 代表论文：
+  - `2018_Earth's_Future_cooling_effect_of_urban_trees_on_the_built_environment_of_contiguous_united_states.md`
+  - `2018_Landscape_and_Urban_Planning_the_challenge_of_urban_poverty_for_the_use_of_green_infrastructure_on_floodplains_and_wetlands_to_reduce_flood_impacts_i.md`
+  - `2018_Remote_Sensing_of_Environment_characterizing_spatial_and_temporal_trends_of_surface_urban_heat_island_effect_in_an_urban_main_built_up_area_a_12_year_.md`
+  - `2018_Urban_Climate_simulations_of_local_heat_islands_in_z_rich_with_coupled_cfd_and_building_energy_models.md`
+  - `2018_Urban_Climate_urban_green_infrastructure_as_a_tool_for_urban_heat_mitigation_survey_of_research_methodologies_and_findings_across_diff.md`
+  - `2018_Urban_Climate_urban_heat_islands_and_cooler_infrastructure_measuring_near_surface_temperatures_with_hand_held_infrared_cameras.md`
+- 建议：先从这组里识别重复出现的数据链，再决定是否升级成新的正式 `paper_derived_source_card`。
+
+## 空气质量、排放与碳链
+
+- 当前候选论文数：11
+- 代表论文：
+  - `2018_Cities_examining_the_effects_of_the_neighborhood_built_environment_on_co2_emissions_from_different_residential_trip_purposes_a_.md`
+  - `2018_Environmental_Research_Letters_engagement_of_scientific_community_and_transparency_in_c_accounting_the_brazilian_case_for_anthropogenic_greenhouse_gas_.md`
+  - `2018_Global_Environmental_Change_identifying_effects_of_land_use_cover_changes_and_climate_change_on_terrestrial_ecosystems_and_carbon_stocks_in_mexico.md`
+  - `2018_Nature_Sustainability_air_quality_carbon_water_synergies_and_trade_offs_in_china_s_natural_gas_industry.md`
+  - `2018_Nature_Sustainability_increased_vegetation_growth_and_carbon_stock_in_china_karst_via_ecological_engineering.md`
+  - `2018_Sustainable_Cities_and_Society_the_impact_of_spatial_population_distribution_patterns_on_co2_emissions_and_infrastructure_costs_in_a_small_japanese_tow.md`
+- 建议：先从这组里识别重复出现的数据链，再决定是否升级成新的正式 `paper_derived_source_card`。
+
+## 土地利用与情景链
+
+- 当前候选论文数：11
+- 代表论文：
+  - `2018_Cities_urban_climate_change_adaptation_exploring_the_implications_of_future_land_cover_scenarios.md`
+  - `2018_Land_Use_Policy_landscape_analysis_for_sustainable_land_use_policy_a_case_study_in_the_municipality_of_popiel_w_poland.md`
+  - `2018_Land_Use_Policy_myths_on_local_use_of_natural_resources_and_social_equity_of_land_use_governance_reindeer_herding_in_finland.md`
+  - `2018_Land_Use_Policy_sustainability_impact_assessment_tools_for_land_use_policy_advice_a_comparative_analysis_of_five_research_approaches.md`
+  - `2019_Cities_exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities.md`
+  - `2019_Landscape_and_Urban_Planning_the_impairment_of_environmental_sustainability_due_to_rapid_urbanization_in_the_dryland_region_of_northern_china.md`
+- 建议：先从这组里识别重复出现的数据链，再决定是否升级成新的正式 `paper_derived_source_card`。
+
+## 绿色基础设施与治理材料链
+
+- 当前候选论文数：7
+- 代表论文：
+  - `2018_Global_Environmental_Change_the_role_of_the_private_sector_and_citizens_in_urban_climate_change_adaptation_evidence_from_a_global_assessment_of_larg.md`
+  - `2018_Landscape_and_Urban_Planning_conditions_and_opportunities_for_green_infrastructure_aiming_for_green_water_resilient_cities_in_addis_ababa_and_dar_es_.md`
+  - `2018_Landscape_and_Urban_Planning_rage_against_the_machine_the_opportunities_and_risks_concerning_the_automation_of_urban_green_infrastructure.md`
+  - `2018_Nature_Climate_Change_sustainable_development_goals_and_climate_change_adaptation_in_cities.md`
+  - `2018_Sustainable_Cities_and_Society_towards_sustainable_and_resilient_high_density_cities_through_better_integration_of_infrastructure_networks.md`
+  - `2019_Cities_assessing_and_mapping_ecosystem_services_to_support_urban_green_infrastructure_the_case_of_barcelona_spain.md`
+- 建议：先从这组里识别重复出现的数据链，再决定是否升级成新的正式 `paper_derived_source_card`。
+
+## 城市系统与行为链
+
+- 当前候选论文数：1
+- 代表论文：
+  - `2018_Cities_spatial_patterns_of_population_turnover_in_a_japanese_regional_city_for_urban_regeneration_against_population_decline_is.md`
+- 建议：先从这组里识别重复出现的数据链，再决定是否升级成新的正式 `paper_derived_source_card`。
+
+## 通用城市研究链
+
+- 当前候选论文数：1
+- 代表论文：
+  - `2019_Nature_Sustainability_building_sustainability_into_the_belt_and_road_initiative_s_traditional_chinese_medicine_trade.md`
+- 建议：先从这组里识别重复出现的数据链，再决定是否升级成新的正式 `paper_derived_source_card`。
+

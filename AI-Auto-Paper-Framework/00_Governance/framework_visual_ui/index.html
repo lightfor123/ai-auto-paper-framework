@@ -1,0 +1,211 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-Auto-Paper-Framework / Visual Console</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="poster-bg" aria-hidden="true">
+    <div class="shape shape-red"></div>
+    <div class="shape shape-black"></div>
+    <div class="shape shape-sand"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <main class="shell">
+    <header class="hero frame">
+      <div class="hero-top">
+        <div class="serial">FRAMEWORK // ROUND-1 CLOSED LOOP // LIVE UI</div>
+        <nav class="hero-nav" id="hero-nav"></nav>
+      </div>
+
+      <div class="hero-body">
+        <section class="hero-copy-block">
+          <p class="eyebrow">研究知识系统 / 论文生产系统 / 可追溯知识库</p>
+          <h1>AI-AUTO-<br />PAPER-FRAMEWORK</h1>
+          <p class="hero-copy">
+            核心服务场景是 <strong>地理研究</strong> 与 <strong>城市研究</strong>。
+            城市与气候交叉、土地利用变化、环境治理、热环境、资源环境耦合等，
+            只是其中的高频子方向，而不是并列一级领域。
+          </p>
+        </section>
+
+        <section class="hero-status">
+          <article class="status-card emphasis">
+            <span class="label">当前阶段</span>
+            <strong>第一轮可追溯论文拆解闭环</strong>
+          </article>
+          <article class="status-card">
+            <span class="label">阶段判断</span>
+            <strong>种子轮已完成</strong>
+          </article>
+          <article class="status-card">
+            <span class="label">联调状态</span>
+            <strong>第一轮测试已通过</strong>
+          </article>
+          <article class="status-card">
+            <span class="label">下一阶段</span>
+            <strong>主模块系统回填轮</strong>
+          </article>
+        </section>
+      </div>
+    </header>
+
+    <section class="frame">
+      <div class="section-head">
+        <span class="tag">N / NATURE CITIES LATEST3</span>
+        <span class="small-note">Verified Workflow Test</span>
+      </div>
+      <div class="path-card-grid detail-grid">
+        <article class="path-card detail-link-card">
+          <h4>2026-06-15 latest-three test batch</h4>
+          <p>3 official Nature Cities articles, 3 validated PDFs, 13 full-resolution main figures, and medium-confidence module backfill.</p>
+          <a class="detail-link" href="./nature_cities_latest3_status.html">Open Batch Status</a>
+        </article>
+        <article class="path-card detail-link-card">
+          <h4>Formal data cards now indexed</h4>
+          <p>The UI data-card generator has been refreshed; 01_Data now exposes 18 formal paper-derived cards.</p>
+          <a class="detail-link" href="./data_cards_index.html">Open Data Cards</a>
+        </article>
+        <article class="path-card detail-link-card">
+          <h4>High-resolution figure gate</h4>
+          <p>Nature figure acquisition now requires article-ID matching and largest valid media selection, avoiding page thumbnails.</p>
+          <a class="detail-link" href="./visualization_module.html">Open Visualization</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="frame">
+        <div class="section-head">
+          <span class="tag">A / 核心场景</span>
+          <span class="small-note">Core Domains</span>
+        </div>
+        <div class="domain-mainline">
+          <div class="domain-box domain-black">地理研究</div>
+          <div class="domain-box domain-red">城市研究</div>
+        </div>
+        <div class="subdomain-cloud" id="subdomain-cloud"></div>
+      </article>
+
+      <article class="frame">
+        <div class="section-head">
+          <span class="tag">B / 关键数字</span>
+          <span class="small-note">Current Counts</span>
+        </div>
+        <div class="metric-grid" id="metric-grid"></div>
+      </article>
+    </section>
+
+    <section class="frame">
+      <div class="section-head">
+        <span class="tag">C / 视图切换</span>
+        <span class="small-note">Overview / Flow / Trace / Roadmap</span>
+      </div>
+      <div class="tab-strip" id="tab-strip"></div>
+    </section>
+
+    <section class="tab-panels">
+      <section class="tab-panel active" data-panel="overview">
+        <div class="two-col">
+          <article class="frame">
+            <div class="section-head">
+              <span class="tag">01 / 主模块地图</span>
+              <span class="small-note">Module Atlas</span>
+            </div>
+            <div class="module-grid" id="module-grid"></div>
+          </article>
+
+          <article class="frame detail-frame">
+            <div class="section-head">
+              <span class="tag">02 / 模块细节</span>
+              <span class="small-note">Live Focus</span>
+            </div>
+            <div class="module-detail" id="module-detail"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="tab-panel" data-panel="flow">
+        <div class="two-col">
+          <article class="frame">
+            <div class="section-head">
+              <span class="tag">03 / 论文流</span>
+              <span class="small-note">Paper Flow</span>
+            </div>
+            <div class="flow-lane" id="flow-lane"></div>
+          </article>
+
+          <article class="frame">
+            <div class="section-head">
+              <span class="tag">04 / 高质量论文流</span>
+              <span class="small-note">High Quality Flow</span>
+            </div>
+            <div class="stack-list" id="hq-flow-list"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="tab-panel" data-panel="trace">
+        <div class="two-col">
+          <article class="frame">
+            <div class="section-head">
+              <span class="tag">05 / 可追溯层</span>
+              <span class="small-note">Traceability Stack</span>
+            </div>
+            <div class="trace-grid" id="trace-grid"></div>
+          </article>
+
+          <article class="frame">
+            <div class="section-head">
+              <span class="tag">06 / 回填与标记</span>
+              <span class="small-note">Backfill + Marker</span>
+            </div>
+            <div class="stack-list" id="backfill-list"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="tab-panel" data-panel="roadmap">
+        <div class="two-col">
+          <article class="frame">
+            <div class="section-head">
+              <span class="tag">07 / 当前完成面</span>
+              <span class="small-note">Current Surface</span>
+            </div>
+            <div class="completion-grid" id="completion-grid"></div>
+          </article>
+
+          <article class="frame">
+            <div class="section-head">
+              <span class="tag">08 / 下一阶段</span>
+              <span class="small-note">Next Step</span>
+            </div>
+            <div class="roadmap-list" id="roadmap-list"></div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <footer class="frame footer-box">
+      <div class="section-head">
+        <span class="tag">D / 使用方式 / LIVE</span>
+        <span class="small-note">Local Entry</span>
+      </div>
+      <p>
+        这是一版本地可直接打开的可视化总控台。它不替代正文文档，
+        而是把当前框架的层级、进度、回填结构和下一阶段放在一个强结构界面里，
+        方便快速总览与进入模块二级页。
+      </p>
+      <p class="path-line">
+        <code><PROJECT_ROOT>\AI-Auto-Paper-Framework\00_Governance\framework_visual_ui\index.html</code>
+      </p>
+    </footer>
+  </main>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

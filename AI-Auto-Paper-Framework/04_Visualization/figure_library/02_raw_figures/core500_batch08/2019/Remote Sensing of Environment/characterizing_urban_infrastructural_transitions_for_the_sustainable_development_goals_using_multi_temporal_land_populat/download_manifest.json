@@ -1,0 +1,102 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425719X00139-cov200h.gif",
+        "alt":  "Remote Sensing of Environment",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\characterizing_urban_infrastructural_transitions_for_the_sustainable_development_goals_using_multi_temporal_land_populat\\img_002_Remote_Sensing_of_Environment.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425719304493-gr1.sml",
+        "alt":  "Fig. 1. Seven urbanization classes and examples of urban changes within each: (1) The center white triangle represents the common conceptualization of urbanization, concurrent change, where population, land c...",
+        "width":  190,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\characterizing_urban_infrastructural_transitions_for_the_sustainable_development_goals_using_multi_temporal_land_populat\\img_004_Fig._1._Seven_urbanization_classes_and_examples_of_urban_changes.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425719304493-gr2.sml",
+        "alt":  "Fig. 2. Sample pixel sites of urbanization classes. Ternary diagrams in the top left corner indicate the type of urbanization in each site (Fig. 1): 1. Balaji Enclave residential apartment development in Noid...",
+        "width":  74,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\characterizing_urban_infrastructural_transitions_for_the_sustainable_development_goals_using_multi_temporal_land_populat\\img_005_Fig._2._Sample_pixel_sites_of_urbanization_classes._Ternary_diag.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425719304493-gr3.sml",
+        "alt":  "Fig. 3. Regression showing estimates of rural population gaining access to electricity between 2011 and 2017, based on the census and class-based estimates.(top) Regression including all Indian states (bottom...",
+        "width":  103,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\characterizing_urban_infrastructural_transitions_for_the_sustainable_development_goals_using_multi_temporal_land_populat\\img_006_Fig._3._Regression_showing_estimates_of_rural_population_gaining.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425719304493-gr4.sml",
+        "alt":  "Fig. 4. Ternary diagram depicting the contribution of land, infrastructure, and population change to urbanization for each high-change pixel in India and the US (top) India, (bottom) US: Contour lines and the...",
+        "width":  128,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\characterizing_urban_infrastructural_transitions_for_the_sustainable_development_goals_using_multi_temporal_land_populat\\img_007_Fig._4._Ternary_diagram_depicting_the_contribution_of_land,_infr.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425719304493-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  387,
+        "height":  333,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\characterizing_urban_infrastructural_transitions_for_the_sustainable_development_goals_using_multi_temporal_land_populat\\img_008_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425719304493-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  387,
+        "height":  854,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\characterizing_urban_infrastructural_transitions_for_the_sustainable_development_goals_using_multi_temporal_land_populat\\img_009_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425719304493-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  533,
+        "height":  849,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\characterizing_urban_infrastructural_transitions_for_the_sustainable_development_goals_using_multi_temporal_land_populat\\img_010_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425719304493-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  533,
+        "height":  683,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\characterizing_urban_infrastructural_transitions_for_the_sustainable_development_goals_using_multi_temporal_land_populat\\img_011_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\characterizing_urban_infrastructural_transitions_for_the_sustainable_development_goals_using_multi_temporal_land_populat\\img_015_Feedback.bin",
+        "error":  ""
+    }
+]

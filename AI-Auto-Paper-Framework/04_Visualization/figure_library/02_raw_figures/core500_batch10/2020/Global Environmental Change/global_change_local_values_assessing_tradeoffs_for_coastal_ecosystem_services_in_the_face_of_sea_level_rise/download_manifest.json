@@ -1,0 +1,50 @@
+﻿[
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378018305144-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378018305144-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378018305144-gr1.jpg",
+        "alt":  "Fig 1",
+        "width":  635,
+        "height":  941,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2020\\Global Environmental Change\\global_change_local_values_assessing_tradeoffs_for_coastal_ecosystem_services_in_the_face_of_sea_level_rise\\img_008_Fig_1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378018305144-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378018305144-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378018305144-gr2.jpg",
+        "alt":  "Fig 2",
+        "width":  640,
+        "height":  303,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2020\\Global Environmental Change\\global_change_local_values_assessing_tradeoffs_for_coastal_ecosystem_services_in_the_face_of_sea_level_rise\\img_009_Fig_2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378018305144-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378018305144-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378018305144-gr3.jpg",
+        "alt":  "Fig 3",
+        "width":  386,
+        "height":  256,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2020\\Global Environmental Change\\global_change_local_values_assessing_tradeoffs_for_coastal_ecosystem_services_in_the_face_of_sea_level_rise\\img_010_Fig_3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378018305144-gr4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378018305144-gr4.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378018305144-gr4.jpg",
+        "alt":  "Fig 4",
+        "width":  565,
+        "height":  497,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2020\\Global Environmental Change\\global_change_local_values_assessing_tradeoffs_for_coastal_ecosystem_services_in_the_face_of_sea_level_rise\\img_011_Fig_4.jpg",
+        "error":  ""
+    }
+]

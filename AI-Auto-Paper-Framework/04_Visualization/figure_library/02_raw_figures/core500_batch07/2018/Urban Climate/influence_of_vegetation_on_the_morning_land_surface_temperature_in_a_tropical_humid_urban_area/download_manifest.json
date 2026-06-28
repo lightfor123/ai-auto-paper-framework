@@ -1,0 +1,62 @@
+﻿[
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  627,
+        "height":  434,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_009_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  714,
+        "height":  265,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_010_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  687,
+        "height":  978,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_011_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr4.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  536,
+        "height":  371,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_012_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr5.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr5.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  536,
+        "height":  375,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_013_Fig._5.jpg",
+        "error":  ""
+    }
+]

@@ -1,0 +1,192 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721X00041-cov200h.gif",
+        "alt":  "Remote Sensing of Environment",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_002_Remote_Sensing_of_Environment.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr1.sml",
+        "alt":  "Fig. 1. Workflow diagram of simulated LAD scenes and used references. LADREF is the vegetation reference distribution at 0.1m heterogeneity scale. LADREF s0.5 is the same reference distribution, but at 0.5m h...",
+        "width":  128,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_004_Fig._1._Workflow_diagram_of_simulated_LAD_scenes_and_used_refere.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr2.sml",
+        "alt":  "Fig. 2. Reference horizontal distributions of LADREF at 4 different heights. Heights (H) of the mapped layer and associated vegetation cover fractions are indicated in titles. Colors are scaled on LADREF valu...",
+        "width":  201,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_005_Fig._2._Reference_horizontal_distributions_of_LADREF_at_4_differ.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr3.sml",
+        "alt":  "Fig. 3. Scheme of the information provided by the traversal algorithm which is used to compute the unbiased estimator of LAD from multiview data from Scan A (in blue) and Scan B (in red): leaf hits (blue and ...",
+        "width":  219,
+        "height":  97,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_006_Fig._3._Scheme_of_the_information_provided_by_the_traversal_algo.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr4.sml",
+        "alt":  "Fig. 4. Estimated horizontal distribution of LAD~0.1 at four heights. Heights (H) of the mapped layer and associated vegetation covers are indicated in titles. Colors are scaled on LAD~ values from low to hig...",
+        "width":  199,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_007_Fig._4._Estimated_horizontal_distribution_of_LAD~0.1_at_four_hei.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr5.sml",
+        "alt":  "Fig. 5. Comparison of LAD profiles at 0.1m voxel size with 5 scans. A) Comparison of LADREF profiles for all voxels (blue curve), sampled voxels (N\u003e2, blue dots) and unsampled voxels (N\u003c2 (blue diamonds). B) ...",
+        "width":  171,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_008_Fig._5._Comparison_of_LAD_profiles_at_0.1m_voxel_size_with_5_sca.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr6.sml",
+        "alt":  "Fig. 6. Comparison of five scans design profiles of LAD~0.5 and LAD~s0.5 (generated from the smoothed reference LADREF s0.5) with the reference LADREF. Profiles were averaged in 0.5-m layer to ease comparison...",
+        "width":  219,
+        "height":  144,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_009_Fig._6._Comparison_of_five_scans_design_profiles_of_LAD~0.5_and_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  491,
+        "height":  627,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  625,
+        "height":  509,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  536,
+        "height":  237,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  625,
+        "height":  515,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  447,
+        "height":  427,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  313,
+        "height":  206,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  536,
+        "height":  574,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  536,
+        "height":  694,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-fx1.jpg",
+        "alt":  "Fig. A1",
+        "width":  224,
+        "height":  186,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_018_Fig._A1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-fx2.jpg",
+        "alt":  "Fig. B1",
+        "width":  536,
+        "height":  258,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_019_Fig._B1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721000729-fx3.jpg",
+        "alt":  "Fig. C1",
+        "width":  269,
+        "height":  341,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_020_Fig._C1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  25,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\sensitivity_of_voxel_based_estimations_of_leaf_area_density_with_terrestrial_lidar_to_vegetation_structure_and_sampling_\\img_025_Feedback.bin",
+        "error":  ""
+    }
+]

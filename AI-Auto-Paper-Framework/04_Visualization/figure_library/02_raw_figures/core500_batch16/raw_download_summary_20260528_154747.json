@@ -1,0 +1,202 @@
+﻿[
+    {
+        "journal":  "Cities",
+        "title":  "Adopting a random forest approach to model household residential relocation behavior",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Cities\\adopting_a_random_forest_approach_to_model_household_residential_relocation_behavior",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Cities\\adopting_a_random_forest_approach_to_model_household_residential_relocation_behavior",
+        "downloaded":  14,
+        "failed":  0,
+        "source_image_count":  19
+    },
+    {
+        "journal":  "Cities",
+        "title":  "Beyond rhetoric: urban planning-climate change resilience conundrum in Accra, Ghana",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Cities\\beyond_rhetoric_urban_planning_climate_change_resilience_conundrum_in_accra_ghana",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Cities\\beyond_rhetoric_urban_planning_climate_change_resilience_conundrum_in_accra_ghana",
+        "downloaded":  4,
+        "failed":  0,
+        "source_image_count":  9
+    },
+    {
+        "journal":  "Cities",
+        "title":  "Rethinking urban storm water management through resilience 鈥?The case for using green infrastructure in our warming world",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Cities\\rethinking_urban_storm_water_management_through_resilience_the_case_for_using_green_infrastructure_in_our_warming_world",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Cities\\rethinking_urban_storm_water_management_through_resilience_the_case_for_using_green_infrastructure_in_our_warming_world",
+        "downloaded":  0,
+        "failed":  0,
+        "source_image_count":  3
+    },
+    {
+        "journal":  "Cities",
+        "title":  "Urbanization, migration, and the challenges of resilience thinking in urban planning: Insights from two contrasting planning systems in Germany and Iran",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Cities\\urbanization_migration_and_the_challenges_of_resilience_thinking_in_urban_planning_insights_from_two_contrasting_plannin",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Cities\\urbanization_migration_and_the_challenges_of_resilience_thinking_in_urban_planning_insights_from_two_contrasting_plannin",
+        "downloaded":  14,
+        "failed":  0,
+        "source_image_count":  19
+    },
+    {
+        "journal":  "Habitat International",
+        "title":  "Assessing the effects of the new-type urbanization policy on rural settlement evolution using a multi-agent model",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model",
+        "downloaded":  14,
+        "failed":  0,
+        "source_image_count":  19
+    },
+    {
+        "journal":  "Habitat International",
+        "title":  "Building in or out? Examining urban expansion patterns and land use efficiency across the global sample of 466 cities with million+ inhabitants",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit",
+        "downloaded":  14,
+        "failed":  0,
+        "source_image_count":  19
+    },
+    {
+        "journal":  "Habitat International",
+        "title":  "Developing counterurbanisation: Making sense of rural mobility and governance in Japan",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Habitat International\\developing_counterurbanisation_making_sense_of_rural_mobility_and_governance_in_japan",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\developing_counterurbanisation_making_sense_of_rural_mobility_and_governance_in_japan",
+        "downloaded":  4,
+        "failed":  0,
+        "source_image_count":  9
+    },
+    {
+        "journal":  "Habitat International",
+        "title":  "Examining socio-spatial differentiation under housing reform and its implications for mobility in urban China",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Habitat International\\examining_socio_spatial_differentiation_under_housing_reform_and_its_implications_for_mobility_in_urban_china",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\examining_socio_spatial_differentiation_under_housing_reform_and_its_implications_for_mobility_in_urban_china",
+        "downloaded":  6,
+        "failed":  0,
+        "source_image_count":  11
+    },
+    {
+        "journal":  "Land Use Policy",
+        "title":  "Planning control over rural land transformation in Hong Kong: A remote sensing analysis of spatio-temporal land use change patterns",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Land Use Policy\\planning_control_over_rural_land_transformation_in_hong_kong_a_remote_sensing_analysis_of_spatio_temporal_land_use_chang",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Land Use Policy\\planning_control_over_rural_land_transformation_in_hong_kong_a_remote_sensing_analysis_of_spatio_temporal_land_use_chang",
+        "downloaded":  0,
+        "failed":  0,
+        "source_image_count":  3
+    },
+    {
+        "journal":  "Land Use Policy",
+        "title":  "Predicting future urban growth scenarios and potential urban flood exposure using Artificial Neural Network-Markov Chain model in Miami Metropolitan Area",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Land Use Policy\\predicting_future_urban_growth_scenarios_and_potential_urban_flood_exposure_using_artificial_neural_network_markov_chain",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Land Use Policy\\predicting_future_urban_growth_scenarios_and_potential_urban_flood_exposure_using_artificial_neural_network_markov_chain",
+        "downloaded":  12,
+        "failed":  0,
+        "source_image_count":  17
+    },
+    {
+        "journal":  "Land Use Policy",
+        "title":  "Spatiotemporal dynamics of cropland expansion and its driving factors in the Yangtze River Economic Belt: A nuanced analysis at the county scale",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Land Use Policy\\spatiotemporal_dynamics_of_cropland_expansion_and_its_driving_factors_in_the_yangtze_river_economic_belt_a_nuanced_analy",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Land Use Policy\\spatiotemporal_dynamics_of_cropland_expansion_and_its_driving_factors_in_the_yangtze_river_economic_belt_a_nuanced_analy",
+        "downloaded":  0,
+        "failed":  0,
+        "source_image_count":  3
+    },
+    {
+        "journal":  "Land Use Policy",
+        "title":  "Transit-oriented development with urban sprawl? Four phases of urban growth and policy intervention in Tokyo",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Land Use Policy\\transit_oriented_development_with_urban_sprawl_four_phases_of_urban_growth_and_policy_intervention_in_tokyo",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Land Use Policy\\transit_oriented_development_with_urban_sprawl_four_phases_of_urban_growth_and_policy_intervention_in_tokyo",
+        "downloaded":  0,
+        "failed":  0,
+        "source_image_count":  3
+    },
+    {
+        "journal":  "Landscape and Urban Planning",
+        "title":  "Mapping the link between outdoor water footprint and social vulnerability in Metro Phoenix, AZ (USA)",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Landscape and Urban Planning\\mapping_the_link_between_outdoor_water_footprint_and_social_vulnerability_in_metro_phoenix_az_usa",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Landscape and Urban Planning\\mapping_the_link_between_outdoor_water_footprint_and_social_vulnerability_in_metro_phoenix_az_usa",
+        "downloaded":  12,
+        "failed":  0,
+        "source_image_count":  17
+    },
+    {
+        "journal":  "Landscape and Urban Planning",
+        "title":  "Planning for green infrastructure using multiple urban ecosystem service models and multicriteria analysis",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Landscape and Urban Planning\\planning_for_green_infrastructure_using_multiple_urban_ecosystem_service_models_and_multicriteria_analysis",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Landscape and Urban Planning\\planning_for_green_infrastructure_using_multiple_urban_ecosystem_service_models_and_multicriteria_analysis",
+        "downloaded":  0,
+        "failed":  0,
+        "source_image_count":  3
+    },
+    {
+        "journal":  "Landscape and Urban Planning",
+        "title":  "Scenario analysis in urban ecosystem services research: Progress, prospects, and implications for urban planning and management",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Landscape and Urban Planning\\scenario_analysis_in_urban_ecosystem_services_research_progress_prospects_and_implications_for_urban_planning_and_manage",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Landscape and Urban Planning\\scenario_analysis_in_urban_ecosystem_services_research_progress_prospects_and_implications_for_urban_planning_and_manage",
+        "downloaded":  0,
+        "failed":  0,
+        "source_image_count":  3
+    },
+    {
+        "journal":  "Landscape and Urban Planning",
+        "title":  "Use of satellite indicators to monitor the proximity of agro-industrial crops to urban and rural educational establishments over large areas",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Landscape and Urban Planning\\use_of_satellite_indicators_to_monitor_the_proximity_of_agro_industrial_crops_to_urban_and_rural_educational_establishme",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Landscape and Urban Planning\\use_of_satellite_indicators_to_monitor_the_proximity_of_agro_industrial_crops_to_urban_and_rural_educational_establishme",
+        "downloaded":  6,
+        "failed":  0,
+        "source_image_count":  11
+    },
+    {
+        "journal":  "Sustainable Cities and Society",
+        "title":  "Discovering, processing and consolidating housing stock and smart thermostat data in support of energy end-use mapping and housing retrofit program planning",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Sustainable Cities and Society\\discovering_processing_and_consolidating_housing_stock_and_smart_thermostat_data_in_support_of_energy_end_use_mapping_an",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Sustainable Cities and Society\\discovering_processing_and_consolidating_housing_stock_and_smart_thermostat_data_in_support_of_energy_end_use_mapping_an",
+        "downloaded":  0,
+        "failed":  0,
+        "source_image_count":  3
+    },
+    {
+        "journal":  "Urban Climate",
+        "title":  "Future air temperature projection in high-density tropical cities based on global climate change and urbanization 鈥?a study in Singapore",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud",
+        "downloaded":  19,
+        "failed":  0,
+        "source_image_count":  24
+    },
+    {
+        "journal":  "Urban Climate",
+        "title":  "Influence of global warming and urbanization on regional climate of Megacity: A case study of Chengdu, China",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china",
+        "downloaded":  15,
+        "failed":  0,
+        "source_image_count":  20
+    },
+    {
+        "journal":  "Urban Climate",
+        "title":  "Modelling and optimizing tree planning for urban climate in a subtropical high-density city",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city",
+        "downloaded":  23,
+        "failed":  0,
+        "source_image_count":  28
+    }
+]

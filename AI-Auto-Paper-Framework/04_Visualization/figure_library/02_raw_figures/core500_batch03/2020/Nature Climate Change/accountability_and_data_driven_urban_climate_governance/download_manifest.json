@@ -1,0 +1,50 @@
+﻿[
+    {
+        "index":  1,
+        "src":  "https://media.springernature.com/full/nature-cms/uploads/product/nclimate/header-a81cdb578be3827f1d8d456d327fcd51.svg",
+        "original_src":  "https://media.springernature.com/full/nature-cms/uploads/product/nclimate/header-a81cdb578be3827f1d8d456d327fcd51.svg",
+        "preferred_src":  "https://media.springernature.com/full/nature-cms/uploads/product/nclimate/header-a81cdb578be3827f1d8d456d327fcd51.svg",
+        "alt":  "Nature Climate Change",
+        "width":  293,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch03\\2020\\Nature Climate Change\\accountability_and_data_driven_urban_climate_governance\\img_001_Nature_Climate_Change.svg",
+        "error":  ""
+    },
+    {
+        "index":  2,
+        "src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs44284-025-00226-w/MediaObjects/44284_2025_226_Fig1_HTML.png",
+        "original_src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs44284-025-00226-w/MediaObjects/44284_2025_226_Fig1_HTML.png",
+        "preferred_src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs44284-025-00226-w/MediaObjects/44284_2025_226_Fig1_HTML.png",
+        "alt":  "",
+        "width":  215,
+        "height":  120,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch03\\2020\\Nature Climate Change\\accountability_and_data_driven_urban_climate_governance\\img_002_image.png",
+        "error":  ""
+    },
+    {
+        "index":  3,
+        "src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs44168-025-00242-5/MediaObjects/44168_2025_242_Fig1_HTML.png",
+        "original_src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs44168-025-00242-5/MediaObjects/44168_2025_242_Fig1_HTML.png",
+        "preferred_src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs44168-025-00242-5/MediaObjects/44168_2025_242_Fig1_HTML.png",
+        "alt":  "",
+        "width":  215,
+        "height":  120,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch03\\2020\\Nature Climate Change\\accountability_and_data_driven_urban_climate_governance\\img_003_image.png",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs42949-022-00050-4/MediaObjects/42949_2022_50_Fig1_HTML.png",
+        "original_src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs42949-022-00050-4/MediaObjects/42949_2022_50_Fig1_HTML.png",
+        "preferred_src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs42949-022-00050-4/MediaObjects/42949_2022_50_Fig1_HTML.png",
+        "alt":  "",
+        "width":  216,
+        "height":  120,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch03\\2020\\Nature Climate Change\\accountability_and_data_driven_urban_climate_governance\\img_004_image.png",
+        "error":  ""
+    }
+]

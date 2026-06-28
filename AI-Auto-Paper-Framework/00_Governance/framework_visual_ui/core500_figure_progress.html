@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Core500 Figure Download Monitor</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    :root {
+      --bg: #f3ead7;
+      --ink: #131313;
+      --muted: #5d5547;
+      --red: #cb2b2b;
+      --sand: #e4d0a8;
+      --line: rgba(19, 19, 19, 0.12);
+      --ok: #1d7f4d;
+      --warn: #a86d00;
+      --cold: #004f98;
+    }
+    body.monitor-body {
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .monitor-shell {
+      position: relative;
+      z-index: 1;
+      max-width: 1500px;
+      margin: 0 auto;
+      padding: 28px 24px 64px;
+    }
+    .monitor-hero {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+    .monitor-hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2.2rem, 4vw, 4.6rem);
+      line-height: 0.92;
+      letter-spacing: 0.04em;
+    }
+    .monitor-hero p {
+      margin: 0;
+      max-width: 760px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .monitor-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .kpi-card, .panel, .table-wrap, .problem-list, .batch-grid {
+      border: 2px solid var(--ink);
+      background: rgba(255,255,255,0.72);
+      box-shadow: 10px 10px 0 rgba(19,19,19,0.08);
+    }
+    .kpi-card {
+      padding: 14px 16px;
+      min-height: 110px;
+    }
+    .kpi-label {
+      display: block;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .kpi-value {
+      display: block;
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .kpi-meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .status-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--ink);
+      padding: 7px 10px;
+      font-size: 0.88rem;
+      background: rgba(255,255,255,0.8);
+    }
+    .chip strong {
+      font-size: 0.98rem;
+    }
+    .layout-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+    .panel {
+      padding: 16px;
+    }
+    .panel-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: baseline;
+      margin-bottom: 14px;
+    }
+    .panel-head h2 {
+      margin: 0;
+      font-size: 1.15rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .small-note {
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+    .filter-grid {
+      display: grid;
+      grid-template-columns: 1.4fr repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .filter-grid input, .filter-grid select, .filter-grid button {
+      width: 100%;
+      border: 1px solid var(--ink);
+      background: #fffdf8;
+      padding: 10px 12px;
+      font: inherit;
+    }
+    .filter-grid button {
+      background: var(--red);
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .batch-grid {
+      padding: 0;
+      overflow: hidden;
+    }
+    .batch-grid table, .paper-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .batch-grid th, .batch-grid td, .paper-table th, .paper-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      font-size: 0.92rem;
+    }
+    .batch-grid th, .paper-table th {
+      background: rgba(19,19,19,0.06);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .progress-bar {
+      height: 10px;
+      background: rgba(19,19,19,0.08);
+      position: relative;
+      overflow: hidden;
+      margin-top: 6px;
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--red), #ff9860);
+    }
+    .progress-fill.ok {
+      background: linear-gradient(90deg, var(--ok), #47ba78);
+    }
+    .progress-fill.warn {
+      background: linear-gradient(90deg, var(--warn), #efb74b);
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 8px;
+      border: 1px solid var(--ink);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .badge.ok { background: rgba(29,127,77,0.13); color: var(--ok); }
+    .badge.warn { background: rgba(168,109,0,0.14); color: var(--warn); }
+    .badge.cold { background: rgba(0,79,152,0.12); color: var(--cold); }
+    .badge.red { background: rgba(203,43,43,0.14); color: var(--red); }
+    .paper-zone {
+      display: grid;
+      grid-template-columns: 1.35fr 2fr;
+      gap: 18px;
+    }
+    .problem-list {
+      padding: 16px;
+      max-height: 920px;
+      overflow: auto;
+    }
+    .problem-card {
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.82);
+      padding: 12px;
+      margin-bottom: 12px;
+    }
+    .problem-card h3 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      line-height: 1.35;
+    }
+    .problem-card p {
+      margin: 4px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.45;
+    }
+    .paper-table-wrap {
+      border: 2px solid var(--ink);
+      background: rgba(255,255,255,0.74);
+      box-shadow: 10px 10px 0 rgba(19,19,19,0.08);
+      overflow: auto;
+      max-height: 920px;
+    }
+    .paper-table td code {
+      font-size: 0.78rem;
+      white-space: nowrap;
+    }
+    .error-list {
+      margin: 6px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    .tiny {
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: flex-end;
+      align-content: start;
+    }
+    .hero-actions a, .hero-actions button {
+      border: 1px solid var(--ink);
+      background: #fffdf8;
+      color: var(--ink);
+      padding: 10px 12px;
+      font: inherit;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .hero-actions .primary {
+      background: var(--red);
+      color: #fff;
+      font-weight: 700;
+    }
+    @media (max-width: 1180px) {
+      .monitor-hero, .layout-grid, .paper-zone {
+        grid-template-columns: 1fr;
+      }
+      .monitor-kpis, .filter-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    @media (max-width: 720px) {
+      .monitor-kpis, .filter-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body class="monitor-body">
+  <div class="poster-bg" aria-hidden="true">
+    <div class="shape shape-red"></div>
+    <div class="shape shape-black"></div>
+    <div class="shape shape-sand"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <main class="monitor-shell">
+    <section class="monitor-hero">
+      <div class="panel">
+        <div class="small-note">04_VISUALIZATION // CORE500 FIGURE MONITOR // LIVE</div>
+        <h1>CORE500<br />FIGURE PROGRESS</h1>
+        <p>
+          本地进度面板直接读取 `core500_recent10y_with_a1` 的实际抓取状态，展示每篇文章的
+          HTML / PDF / image manifest / raw 图片下载进度、失败反馈和批次推进情况。
+        </p>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Command Deck</h2>
+          <span class="small-note" id="generatedAt"></span>
+        </div>
+        <div class="hero-actions">
+          <a href="./visualization_module.html">Back to Visualization</a>
+          <a href="./index.html">Back to Console</a>
+          <button class="primary" id="reloadPageButton">Reload Page</button>
+          <button id="toggleAutoRefreshButton">Auto Refresh: ON</button>
+        </div>
+        <p class="tiny" id="autoRefreshNote">页面默认每 60 秒自动刷新一次；前提是后台脚本已继续生成最新数据文件。</p>
+      </div>
+    </section>
+
+    <section class="monitor-kpis" id="kpiGrid"></section>
+
+    <section class="layout-grid">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Live Snapshot</h2>
+          <span class="small-note">overall health / latest logs</span>
+        </div>
+        <div class="status-strip" id="statusStrip"></div>
+        <div style="margin-top: 14px;" id="latestLogs"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Filters</h2>
+          <span class="small-note">search / batch / acquisition / download</span>
+        </div>
+        <div class="filter-grid">
+          <input id="searchInput" type="text" placeholder="Search title / journal / DOI" />
+          <select id="batchFilter"></select>
+          <select id="acquisitionFilter"></select>
+          <select id="downloadFilter"></select>
+          <button id="resetFilterButton">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" style="margin-bottom: 18px;">
+      <div class="panel-head">
+        <h2>Batch Overview</h2>
+        <span class="small-note">20 papers per batch</span>
+      </div>
+      <div class="batch-grid">
+        <table>
+          <thead>
+            <tr>
+              <th>Batch</th>
+              <th>Acquired</th>
+              <th>Raw Download</th>
+              <th>Images</th>
+              <th>Failures</th>
+            </tr>
+          </thead>
+          <tbody id="batchTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="paper-zone">
+      <aside class="problem-list">
+        <div class="panel-head">
+          <h2>Failure Radar</h2>
+          <span class="small-note">top partial / error-heavy papers</span>
+        </div>
+        <div id="problemList"></div>
+      </aside>
+
+      <section class="paper-table-wrap">
+        <table class="paper-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Paper</th>
+              <th>Status</th>
+              <th>Images</th>
+              <th>Raw Progress</th>
+              <th>Feedback</th>
+            </tr>
+          </thead>
+          <tbody id="paperTableBody"></tbody>
+        </table>
+      </section>
+    </section>
+  </main>
+
+  <script src="./core500_figure_progress_data.js"></script>
+  <script>
+    const DATA = window.CORE500_FIGURE_PROGRESS || { rows: [], batches: [], overview: {}, latest_logs: [], top_problem_rows: [] };
+    const state = {
+      search: "",
+      batch: "ALL",
+      acquisition: "ALL",
+      download: "ALL",
+      autoRefresh: true,
+      autoRefreshMs: 60000,
+      timerId: null,
+    };
+
+    const kpiGrid = document.getElementById("kpiGrid");
+    const statusStrip = document.getElementById("statusStrip");
+    const latestLogs = document.getElementById("latestLogs");
+    const batchTableBody = document.getElementById("batchTableBody");
+    const paperTableBody = document.getElementById("paperTableBody");
+    const problemList = document.getElementById("problemList");
+    const searchInput = document.getElementById("searchInput");
+    const batchFilter = document.getElementById("batchFilter");
+    const acquisitionFilter = document.getElementById("acquisitionFilter");
+    const downloadFilter = document.getElementById("downloadFilter");
+    const resetFilterButton = document.getElementById("resetFilterButton");
+    const reloadPageButton = document.getElementById("reloadPageButton");
+    const toggleAutoRefreshButton = document.getElementById("toggleAutoRefreshButton");
+    const generatedAt = document.getElementById("generatedAt");
+    const autoRefreshNote = document.getElementById("autoRefreshNote");
+
+    const fmt = new Intl.NumberFormat("zh-CN");
+
+    function pct(value) {
+      return `${(value * 100).toFixed(1)}%`;
+    }
+
+    function badgeClass(kind) {
+      if (kind === "downloaded" || kind === "acquired") return "ok";
+      if (kind === "partial" || kind === "manifest_only") return "warn";
+      if (kind === "not_started") return "cold";
+      return "red";
+    }
+
+    function badgeLabel(kind) {
+      const mapping = {
+        acquired: "Acquired",
+        failed: "Failed",
+        not_started: "Not Started",
+        downloaded: "Downloaded",
+        partial: "Partial",
+        manifest_only: "Manifest Only",
+      };
+      return mapping[kind] || kind;
+    }
+
+    function fileLinkCell(href, label) {
+      if (!href) return `<span class="tiny">${label}</span>`;
+      return `<a href="${href}">${label}</a>`;
+    }
+
+    function renderKpis() {
+      const overview = DATA.overview || {};
+      const cards = [
+        {
+          label: "Acquired Papers",
+          value: fmt.format(overview.acquired_papers || 0),
+          meta: `html_saved ${fmt.format(overview.html_saved || 0)} / pdf_saved ${fmt.format(overview.pdf_saved || 0)}`
+        },
+        {
+          label: "Fully Downloaded",
+          value: fmt.format(overview.fully_downloaded_papers || 0),
+          meta: `partial ${fmt.format(overview.partial_papers || 0)} / manifest_only ${fmt.format(overview.manifest_only_papers || 0)}`
+        },
+        {
+          label: "Image Count",
+          value: fmt.format(overview.image_count_total || 0),
+          meta: `raw_downloaded ${fmt.format(overview.raw_downloaded_total || 0)} / raw_failed ${fmt.format(overview.raw_failed_total || 0)}`
+        },
+        {
+          label: "Not Started",
+          value: fmt.format(overview.not_started_papers || 0),
+          meta: `selection size ${fmt.format(DATA.selection_count || 0)}`
+        },
+      ];
+      kpiGrid.innerHTML = cards.map((card) => `
+        <article class="kpi-card">
+          <span class="kpi-label">${card.label}</span>
+          <strong class="kpi-value">${card.value}</strong>
+          <span class="kpi-meta">${card.meta}</span>
+        </article>
+      `).join("");
+    }
+
+    function renderStatusStrip() {
+      const overview = DATA.overview || {};
+      const acquiredRatio = DATA.selection_count ? (overview.acquired_papers || 0) / DATA.selection_count : 0;
+      const rawRatio = (overview.image_count_total || 0) > 0 ? (overview.raw_downloaded_total || 0) / overview.image_count_total : 0;
+      generatedAt.textContent = `generated ${DATA.generated_at || ""}`;
+      statusStrip.innerHTML = `
+        <span class="chip"><strong>${pct(acquiredRatio)}</strong> acquisition coverage</span>
+        <span class="chip"><strong>${pct(rawRatio)}</strong> raw image completion</span>
+        <span class="chip"><strong>${fmt.format((overview.raw_failed_total || 0))}</strong> raw failures recorded</span>
+        <span class="chip"><strong>${fmt.format((DATA.batches || []).filter((batch) => batch.acquired > 0).length)}</strong> active batches</span>
+      `;
+      latestLogs.innerHTML = (DATA.latest_logs || []).length
+        ? (DATA.latest_logs || []).map((item) => `
+            <div class="chip" style="margin-bottom:8px;">
+              <strong>${item.name}</strong>
+              <span>${item.modified_at.replace("T", " ").slice(0, 19)}</span>
+              <a href="${item.href}">open</a>
+            </div>
+          `).join("")
+        : `<div class="tiny">No pipeline logs detected.</div>`;
+    }
+
+    function initFilters() {
+      const batchOptions = ["ALL", ...new Set((DATA.rows || []).map((row) => row.batch_id))];
+      batchFilter.innerHTML = batchOptions.map((value) => `<option value="${value}">${value === "ALL" ? "All Batches" : value}</option>`).join("");
+      acquisitionFilter.innerHTML = ["ALL", "acquired", "not_started", "failed"].map((value) =>
+        `<option value="${value}">${value === "ALL" ? "All Acquisition" : badgeLabel(value)}</option>`).join("");
+      downloadFilter.innerHTML = ["ALL", "downloaded", "partial", "manifest_only", "not_started"].map((value) =>
+        `<option value="${value}">${value === "ALL" ? "All Download" : badgeLabel(value)}</option>`).join("");
+    }
+
+    function filterRows() {
+      const needle = state.search.trim().toLowerCase();
+      return (DATA.rows || []).filter((row) => {
+        if (state.batch !== "ALL" && row.batch_id !== state.batch) return false;
+        if (state.acquisition !== "ALL" && row.acquisition_status !== state.acquisition) return false;
+        if (state.download !== "ALL" && row.download_status !== state.download) return false;
+        if (!needle) return true;
+        return [
+          row.title,
+          row.journal,
+          row.doi,
+          row.paper_id,
+          row.batch_id,
+        ].join(" ").toLowerCase().includes(needle);
+      });
+    }
+
+    function renderBatchTable() {
+      batchTableBody.innerHTML = (DATA.batches || []).map((batch) => {
+        const ratio = batch.image_count_total > 0 ? batch.raw_downloaded_total / batch.image_count_total : 0;
+        return `
+          <tr>
+            <td><strong>${batch.batch_id}</strong><div class="tiny">${batch.papers} papers</div></td>
+            <td>
+              <span class="badge ${batch.acquired === batch.papers ? "ok" : batch.acquired > 0 ? "warn" : "cold"}">${batch.acquired}/${batch.papers}</span>
+              <div class="tiny">html ${batch.html_saved} / pdf ${batch.pdf_saved}</div>
+            </td>
+            <td>
+              <strong>${batch.raw_downloaded_total}/${batch.image_count_total}</strong>
+              <div class="progress-bar"><div class="progress-fill ${ratio === 1 ? "ok" : ratio > 0 ? "warn" : ""}" style="width:${Math.max(ratio * 100, 1)}%"></div></div>
+            </td>
+            <td>${fmt.format(batch.image_count_total)}</td>
+            <td>
+              <span class="badge ${batch.raw_failed_total > 0 ? "red" : "ok"}">${fmt.format(batch.raw_failed_total)} raw failed</span>
+              <div class="tiny">partial ${batch.partial} / manifest_only ${batch.manifest_only} / not_started ${batch.not_started}</div>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function renderProblemList() {
+      const rows = DATA.top_problem_rows || [];
+      problemList.innerHTML = rows.length ? rows.map((row) => `
+        <article class="problem-card">
+          <h3>${row.title}</h3>
+          <p><strong>${row.batch_id}</strong> / ${row.journal} / ${row.year}</p>
+          <p>
+            <span class="badge ${badgeClass(row.download_status)}">${badgeLabel(row.download_status)}</span>
+            <span class="badge ${badgeClass(row.acquisition_status)}">${badgeLabel(row.acquisition_status)}</span>
+          </p>
+          <p>images ${row.image_count} / downloaded ${row.raw_downloaded_count} / failed ${row.raw_failed_count}</p>
+          <p>${fileLinkCell(row.package_href, "package")} · ${fileLinkCell(row.raw_href, "raw dir")}</p>
+          ${row.top_errors && row.top_errors.length ? `<ul class="error-list">${row.top_errors.map((err) => `<li>${err}</li>`).join("")}</ul>` : `<p class="tiny">No structured error strings recorded.</p>`}
+        </article>
+      `).join("") : `<div class="tiny">No partial/error-heavy rows yet.</div>`;
+    }
+
+    function renderPaperTable() {
+      const rows = filterRows();
+      paperTableBody.innerHTML = rows.map((row) => {
+        const ratio = row.image_count > 0 ? row.raw_downloaded_count / row.image_count : 0;
+        return `
+          <tr>
+            <td>
+              <strong>${row.batch_index}</strong>
+              <div class="tiny">${row.paper_id}</div>
+            </td>
+            <td>
+              <strong>${row.title}</strong>
+              <div class="tiny">${row.batch_id} / ${row.journal} / ${row.year}</div>
+              <div class="tiny">${row.doi || "No DOI"}</div>
+            </td>
+            <td>
+              <span class="badge ${badgeClass(row.acquisition_status)}">${badgeLabel(row.acquisition_status)}</span>
+              <span class="badge ${badgeClass(row.download_status)}">${badgeLabel(row.download_status)}</span>
+              <div class="tiny">html ${row.html_saved ? "yes" : "no"} / pdf ${row.pdf_saved ? "yes" : "no"}</div>
+            </td>
+            <td>
+              <strong>${fmt.format(row.image_count)}</strong>
+              <div class="tiny">manifest discovered</div>
+            </td>
+            <td>
+              <strong>${fmt.format(row.raw_downloaded_count)} / ${fmt.format(row.image_count)}</strong>
+              <div class="progress-bar"><div class="progress-fill ${ratio === 1 ? "ok" : ratio > 0 ? "warn" : ""}" style="width:${row.image_count ? Math.max(ratio * 100, 1) : 0}%"></div></div>
+              <div class="tiny">failed ${fmt.format(row.raw_failed_count)}</div>
+            </td>
+            <td>
+              <div>${fileLinkCell(row.package_href, "package")} · ${fileLinkCell(row.raw_href, "raw dir")}</div>
+              ${row.top_errors && row.top_errors.length ? `<ul class="error-list">${row.top_errors.map((err) => `<li>${err}</li>`).join("")}</ul>` : `<div class="tiny">No feedback recorded.</div>`}
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function scheduleAutoRefresh() {
+      if (state.timerId) window.clearInterval(state.timerId);
+      if (!state.autoRefresh) {
+        autoRefreshNote.textContent = "自动刷新已关闭。页面数据只会在你手动刷新时更新。";
+        return;
+      }
+      autoRefreshNote.textContent = `页面每 ${Math.round(state.autoRefreshMs / 1000)} 秒自动刷新一次；前提是后台脚本已继续生成最新数据文件。`;
+      state.timerId = window.setInterval(() => window.location.reload(), state.autoRefreshMs);
+    }
+
+    searchInput.addEventListener("input", (event) => {
+      state.search = event.target.value;
+      renderPaperTable();
+    });
+    batchFilter.addEventListener("change", (event) => {
+      state.batch = event.target.value;
+      renderPaperTable();
+    });
+    acquisitionFilter.addEventListener("change", (event) => {
+      state.acquisition = event.target.value;
+      renderPaperTable();
+    });
+    downloadFilter.addEventListener("change", (event) => {
+      state.download = event.target.value;
+      renderPaperTable();
+    });
+    resetFilterButton.addEventListener("click", () => {
+      state.search = "";
+      state.batch = "ALL";
+      state.acquisition = "ALL";
+      state.download = "ALL";
+      searchInput.value = "";
+      batchFilter.value = "ALL";
+      acquisitionFilter.value = "ALL";
+      downloadFilter.value = "ALL";
+      renderPaperTable();
+    });
+    reloadPageButton.addEventListener("click", () => window.location.reload());
+    toggleAutoRefreshButton.addEventListener("click", () => {
+      state.autoRefresh = !state.autoRefresh;
+      toggleAutoRefreshButton.textContent = `Auto Refresh: ${state.autoRefresh ? "ON" : "OFF"}`;
+      scheduleAutoRefresh();
+    });
+
+    renderKpis();
+    renderStatusStrip();
+    initFilters();
+    renderBatchTable();
+    renderProblemList();
+    renderPaperTable();
+    scheduleAutoRefresh();
+  </script>
+</body>
+</html>

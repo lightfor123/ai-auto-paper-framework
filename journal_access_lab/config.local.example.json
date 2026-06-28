@@ -1,0 +1,4 @@
+{
+  "paperLibraryPath": "/absolute/path/to/your/paper/library",
+  "_note": "Copy this file to config.local.json and set your actual paths. config.local.json is gitignored."
+}

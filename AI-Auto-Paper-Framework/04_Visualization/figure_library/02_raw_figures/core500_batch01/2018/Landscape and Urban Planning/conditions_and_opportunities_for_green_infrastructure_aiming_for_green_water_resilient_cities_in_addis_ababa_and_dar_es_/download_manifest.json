@@ -1,0 +1,50 @@
+﻿[
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204617302633-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204617302633-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204617302633-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  565,
+        "height":  415,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Landscape and Urban Planning\\conditions_and_opportunities_for_green_infrastructure_aiming_for_green_water_resilient_cities_in_addis_ababa_and_dar_es_\\img_008_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204617302633-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204617302633-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204617302633-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  527,
+        "height":  259,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Landscape and Urban Planning\\conditions_and_opportunities_for_green_infrastructure_aiming_for_green_water_resilient_cities_in_addis_ababa_and_dar_es_\\img_009_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204617302633-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204617302633-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204617302633-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  565,
+        "height":  454,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Landscape and Urban Planning\\conditions_and_opportunities_for_green_infrastructure_aiming_for_green_water_resilient_cities_in_addis_ababa_and_dar_es_\\img_010_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204617302633-gr4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204617302633-gr4.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204617302633-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  339,
+        "height":  254,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Landscape and Urban Planning\\conditions_and_opportunities_for_green_infrastructure_aiming_for_green_water_resilient_cities_in_addis_ababa_and_dar_es_\\img_011_Fig._4.jpg",
+        "error":  ""
+    }
+]

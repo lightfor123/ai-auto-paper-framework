@@ -1,0 +1,20 @@
+[
+  {
+    "year": 2018,
+    "journal": "Urban Climate",
+    "title": "Simulations of local heat islands in Zürich with coupled CFD and building energy models",
+    "slug": "simulations_of_local_heat_islands_in_z_rich_with_coupled_cfd_and_building_energy_models",
+    "article_url": "https://doi.org/10.1016/j.uclim.2017.02.003",
+    "pdf_url": "",
+    "source_type": "html_only",
+    "source_group": "A1",
+    "source_priority": "A1",
+    "selection_score": 51,
+    "primary_domain": "",
+    "primary_domain_label": "",
+    "primary_subtheme": "",
+    "primary_subtheme_label": "",
+    "deconstruction_md": "",
+    "notes": "core500 figure acquisition batch. score=51; source=A1; batch_index=10."
+  }
+]

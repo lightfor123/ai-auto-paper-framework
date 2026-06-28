@@ -1,0 +1,172 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520X00022-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr1.sml",
+        "alt":  "Fig. 1. Map of the study area with reference to the administrative boundaries of departments and national geography. Landsat OLI (4 April 2016) showing the false-color composite (RGB=bands 6, 5, 4).",
+        "width":  200,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_004_Fig._1._Map_of_the_study_area_with_reference_to_the_administrati.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr2.sml",
+        "alt":  "Fig. 2. Land-use/cover map of the study area. Ground reference pixels (dots) were used for accuracy assessment of the urban mapping results.",
+        "width":  153,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_005_Fig._2._Land-use_cover_map_of_the_study_area._Ground_reference_p.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr3.sml",
+        "alt":  "Fig. 3. Mean values of spectral bands of land-cover types chosen for the classification with reference to their standard errors.",
+        "width":  219,
+        "height":  118,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_006_Fig._3._Mean_values_of_spectral_bands_of_land-cover_types_chosen.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr4.sml",
+        "alt":  "Fig. 4. Spatial distributions of built-up areas in the study region: (a) 1986, (b) 2001, and (c) 2016.",
+        "width":  163,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_007_Fig._4._Spatial_distributions_of_built-up_areas_in_the_study_reg.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr5.sml",
+        "alt":  "Fig. 5. Built-up areas obtained from the classification of Landsat images for 1986, 2001, and 2016.",
+        "width":  219,
+        "height":  132,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_008_Fig._5._Built-up_areas_obtained_from_the_classification_of_Lands.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr6.sml",
+        "alt":  "Fig. 6. Results of change detection of built-up areas during periods 1986–2001−2016.",
+        "width":  170,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_009_Fig._6._Results_of_change_detection_of_built-up_areas_during_per.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  624,
+        "height":  511,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  389,
+        "height":  416,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  389,
+        "height":  210,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  714,
+        "height":  717,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  358,
+        "height":  216,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  389,
+        "height":  375,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  714,
+        "height":  789,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  714,
+        "height":  718,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519302317-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  714,
+        "height":  648,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch12\\2020\\Urban Climate\\urban_expansion_and_its_impacts_on_local_temperature_in_san_salvador_el_salvador\\img_022_Feedback.bin",
+        "error":  ""
+    }
+]

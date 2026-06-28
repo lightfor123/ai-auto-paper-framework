@@ -1,0 +1,162 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095519X00024-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr1.sml",
+        "alt":  "Fig. 1. Weather stations in the metropolitan area of Rennes.",
+        "width":  168,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_004_Fig._1._Weather_stations_in_the_metropolitan_area_of_Rennes..jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr2.sml",
+        "alt":  "Fig. 2. Land use and surface geometrics of the close environment of weather stations within a buffer zone of 500m. (LCZ *) indicative basis for weather stations in a 200m context according to methodology desc...",
+        "width":  219,
+        "height":  102,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_005_Fig._2._Land_use_and_surface_geometrics_of_the_close_environment.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr3.sml",
+        "alt":  "Fig. 3. Average temperature difference between the center (Griffon) and the rural site (Melesse) according to the time (Coordinated Universal Time) and months during 2011.",
+        "width":  219,
+        "height":  97,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_006_Fig._3._Average_temperature_difference_between_the_center_(Griff.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr4.sml",
+        "alt":  "Fig. 4. Method for mapping the UHI with linear regression (p=number of predictive variables).",
+        "width":  148,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_007_Fig._4._Method_for_mapping_the_UHI_with_linear_regression_(p=num.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr5.sml",
+        "alt":  "Fig. 5. Siting classification (AHC method) for minimum temperature. Four classes: C1, C2, C3a, C3b.",
+        "width":  219,
+        "height":  135,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_008_Fig._5._Siting_classification_(AHC_method)_for_minimum_temperatu.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr6.sml",
+        "alt":  "Fig. 6. Clustering (AHC) the weather stations (Fig. 5) and the UHI (2011) observed in the metropolitan area of Rennes.",
+        "width":  168,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_009_Fig._6._Clustering_(AHC)_the_weather_stations_(Fig._5)_and_the_U.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  712,
+        "height":  694,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  709,
+        "height":  331,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  445,
+        "height":  196,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  489,
+        "height":  541,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  578,
+        "height":  357,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  714,
+        "height":  695,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  714,
+        "height":  744,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518300877-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  714,
+        "height":  832,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\defining_scales_of_the_land_use_effect_to_map_the_urban_heat_island_in_a_mid_size_european_city_rennes_france\\img_021_Feedback.bin",
+        "error":  ""
+    }
+]

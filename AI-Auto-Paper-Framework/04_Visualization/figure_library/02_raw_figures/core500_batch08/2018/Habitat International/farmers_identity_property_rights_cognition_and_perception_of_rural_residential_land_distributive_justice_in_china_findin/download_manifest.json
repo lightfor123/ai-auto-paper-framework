@@ -1,0 +1,50 @@
+﻿[
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518304326-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518304326-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518304326-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  387,
+        "height":  303,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2018\\Habitat International\\farmers_identity_property_rights_cognition_and_perception_of_rural_residential_land_distributive_justice_in_china_findin\\img_008_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518304326-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518304326-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518304326-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  533,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2018\\Habitat International\\farmers_identity_property_rights_cognition_and_perception_of_rural_residential_land_distributive_justice_in_china_findin\\img_009_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518304326-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518304326-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518304326-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  387,
+        "height":  338,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2018\\Habitat International\\farmers_identity_property_rights_cognition_and_perception_of_rural_residential_land_distributive_justice_in_china_findin\\img_010_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518304326-gr4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518304326-gr4.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518304326-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  533,
+        "height":  171,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2018\\Habitat International\\farmers_identity_property_rights_cognition_and_perception_of_rural_residential_land_distributive_justice_in_china_findin\\img_011_Fig._4.jpg",
+        "error":  ""
+    }
+]

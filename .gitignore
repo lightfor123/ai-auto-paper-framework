@@ -1,0 +1,45 @@
+﻿# Local configuration (contains your personal paths)
+journal_access_lab/config.local.json
+journal_access_lab/config.json
+journal_access_lab/config_current_user_edge.json
+journal_access_lab/config_direct_edge_9334.json
+journal_access_lab/config_non_nature_direct_edge_9335.json
+
+# Browser automation profiles (large, machine-specific)
+journal_access_lab/browser_profiles/
+
+# Generated acquisition manifests (contain absolute local paths, regenerate with scripts)
+journal_access_lab/manifests/
+journal_access_lab/selection/
+
+# Downloaded paper HTML/PDF files (large binary/text, not redistributable)
+AI-Auto-Paper-Framework/08_Case_Deconstruction/A1_fulltext_round1/
+AI-Auto-Paper-Framework/08_Case_Deconstruction/A2_fulltext*/
+
+# Temporary and output directories
+journal_access_lab/temp/
+journal_access_lab/output/
+journal_access_lab/results/
+.tmp_edge_ui_check/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node.js
+node_modules/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Figure library acquisition run records (generated, contain local paths)
+AI-Auto-Paper-Framework/04_Visualization/figure_library/01_paper_packages/
+
+# Inventory JSON files with local paths (generated artifacts)
+journal_access_lab/inventories/

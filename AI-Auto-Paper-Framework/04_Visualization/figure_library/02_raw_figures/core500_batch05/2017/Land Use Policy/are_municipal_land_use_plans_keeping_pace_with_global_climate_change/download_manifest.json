@@ -1,0 +1,38 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837716312066-gr1.sml",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837716312066-gr1.sml",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837716312066-gr1.sml",
+        "alt":  "Fig. 1. Differences in total plan scores, from 2010 to 11 to 2015",
+        "width":  219,
+        "height":  132,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch05\\2017\\Land Use Policy\\are_municipal_land_use_plans_keeping_pace_with_global_climate_change\\img_002_Fig._1._Differences_in_total_plan_scores,_from_2010_to_11_to_201.jpg",
+        "error":  ""
+    },
+    {
+        "index":  3,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837716312066-gr2.sml",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837716312066-gr2.sml",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837716312066-gr2.sml",
+        "alt":  "Fig. 2. Differences in mitigation scores, from 2010 to 11 to 2015",
+        "width":  219,
+        "height":  133,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch05\\2017\\Land Use Policy\\are_municipal_land_use_plans_keeping_pace_with_global_climate_change\\img_003_Fig._2._Differences_in_mitigation_scores,_from_2010_to_11_to_201.jpg",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837716312066-gr3.sml",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837716312066-gr3.sml",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837716312066-gr3.sml",
+        "alt":  "Fig. 3. Differences in adaptation scores, from 2010 to 11 to 2015",
+        "width":  219,
+        "height":  133,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch05\\2017\\Land Use Policy\\are_municipal_land_use_plans_keeping_pace_with_global_climate_change\\img_004_Fig._3._Differences_in_adaptation_scores,_from_2010_to_11_to_201.jpg",
+        "error":  ""
+    }
+]

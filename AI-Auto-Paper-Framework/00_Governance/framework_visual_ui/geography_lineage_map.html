@@ -1,0 +1,1858 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geography Knowledge Atlas</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    :root {
+      --bg0: #07141d;
+      --bg1: #102433;
+      --bg2: #17384d;
+      --panel: rgba(7, 20, 29, 0.88);
+      --panel-soft: rgba(12, 28, 40, 0.72);
+      --panel-bright: rgba(18, 43, 61, 0.92);
+      --ink: #eef4f7;
+      --muted: rgba(238, 244, 247, 0.66);
+      --line: rgba(129, 186, 214, 0.16);
+      --aqua: #7de2ff;
+      --cyan: #3cc8ff;
+      --red: #ff5b57;
+      --gold: #f2c572;
+      --lime: #8ff7b6;
+      --shadow: 0 20px 48px rgba(0, 0, 0, 0.34);
+      --glow: 0 0 0 1px rgba(61, 200, 255, 0.2), 0 0 24px rgba(61, 200, 255, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 15% 10%, rgba(60, 200, 255, 0.12), transparent 22%),
+        radial-gradient(circle at 82% 16%, rgba(242, 197, 114, 0.1), transparent 18%),
+        radial-gradient(circle at 70% 78%, rgba(255, 91, 87, 0.08), transparent 18%),
+        linear-gradient(180deg, var(--bg2) 0%, var(--bg1) 46%, var(--bg0) 100%);
+      overflow-x: hidden;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    body::before {
+      background:
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 36px 36px;
+      mask-image: linear-gradient(180deg, rgba(0,0,0,0.66), transparent 92%);
+    }
+
+    body::after {
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), transparent 14%);
+      mix-blend-mode: screen;
+    }
+
+    .atlas-app {
+      position: relative;
+      z-index: 1;
+      width: min(1840px, calc(100vw - 24px));
+      margin: 12px auto 28px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .panel {
+      position: relative;
+      background: var(--panel);
+      border: 1px solid rgba(125, 226, 255, 0.2);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      backdrop-filter: blur(12px);
+    }
+
+    .panel::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid var(--line);
+      pointer-events: none;
+    }
+
+    .panel::after {
+      content: "";
+      position: absolute;
+      inset: 0 auto auto 0;
+      width: 180px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--aqua), transparent);
+      opacity: 0.76;
+      pointer-events: none;
+    }
+
+    .panel-inner {
+      position: relative;
+      z-index: 1;
+      padding: 18px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(360px, 0.95fr);
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .hero-kicker,
+    .tiny-label,
+    .section-tag,
+    .stat-label,
+    .control-block label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .hero-kicker::before,
+    .section-tag::before,
+    .tiny-label::before,
+    .stat-label::before,
+    .control-block label::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border: 1px solid rgba(125, 226, 255, 0.42);
+      background: rgba(125, 226, 255, 0.16);
+      box-shadow: 0 0 12px rgba(125, 226, 255, 0.18);
+    }
+
+    .hero-title {
+      margin: 16px 0 12px;
+      font-size: clamp(48px, 6vw, 96px);
+      line-height: 0.9;
+      letter-spacing: -0.06em;
+      text-transform: uppercase;
+    }
+
+    .hero-title strong {
+      display: block;
+      color: var(--aqua);
+      text-shadow: 0 0 18px rgba(125, 226, 255, 0.18);
+    }
+
+    .hero-copy {
+      max-width: 980px;
+      margin: 0;
+      color: rgba(238, 244, 247, 0.86);
+      font-size: 16px;
+      line-height: 1.82;
+    }
+
+    .hero-copy strong { color: var(--gold); }
+
+    .hero-nav,
+    .button-row,
+    .view-strip,
+    .legend-strip,
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .hero-nav { margin-top: 16px; }
+
+    .ui-button,
+    .view-button,
+    .chip-button,
+    .hero-nav a {
+      appearance: none;
+      border: 1px solid rgba(125, 226, 255, 0.28);
+      background: linear-gradient(180deg, rgba(17, 46, 64, 0.92), rgba(9, 28, 40, 0.82));
+      color: var(--ink);
+      text-decoration: none;
+      padding: 10px 14px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: transform 0.16s ease, background 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.04);
+    }
+
+    .ui-button:hover,
+    .view-button:hover,
+    .view-button.active,
+    .chip-button:hover,
+    .chip-button.active,
+    .hero-nav a:hover {
+      transform: translateY(-2px);
+      border-color: rgba(125, 226, 255, 0.48);
+      background: linear-gradient(180deg, rgba(33, 84, 113, 0.96), rgba(13, 39, 55, 0.9));
+      box-shadow: var(--glow);
+    }
+
+    .hero-side {
+      display: grid;
+      gap: 12px;
+      align-content: start;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .stat-box {
+      position: relative;
+      min-height: 122px;
+      padding: 14px;
+      background: linear-gradient(180deg, rgba(17, 48, 68, 0.92), rgba(8, 22, 32, 0.86));
+      border: 1px solid rgba(125, 226, 255, 0.18);
+      overflow: hidden;
+    }
+
+    .stat-box.primary {
+      background: linear-gradient(180deg, rgba(62, 29, 36, 0.94), rgba(24, 9, 14, 0.92));
+      border-color: rgba(255, 91, 87, 0.3);
+    }
+
+    .stat-box strong {
+      display: block;
+      margin-top: 12px;
+      font-size: 34px;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .stat-box span:last-child {
+      display: block;
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .status-rail {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .status-tile {
+      padding: 12px 14px;
+      border: 1px solid rgba(125, 226, 255, 0.14);
+      background: rgba(9, 25, 35, 0.66);
+    }
+
+    .status-tile strong {
+      display: block;
+      margin-top: 8px;
+      font-size: 18px;
+    }
+
+    .top-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr 1.45fr;
+      gap: 14px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .section-tag {
+      color: var(--ink);
+    }
+
+    .section-note {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+    }
+
+    .snapshot-grid,
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .metric-card,
+    .focus-tile {
+      min-height: 104px;
+      padding: 12px;
+      border: 1px solid rgba(125, 226, 255, 0.16);
+      background: linear-gradient(180deg, rgba(17, 46, 64, 0.86), rgba(10, 25, 37, 0.76));
+    }
+
+    .metric-card strong,
+    .focus-tile strong {
+      display: block;
+      margin-top: 8px;
+      font-size: 26px;
+      line-height: 1.06;
+      color: var(--aqua);
+    }
+
+    .metric-card span:last-child,
+    .focus-tile span:last-child {
+      display: block;
+      margin-top: 8px;
+      font-size: 13px;
+      line-height: 1.56;
+      color: var(--muted);
+    }
+
+    .info-box {
+      padding: 14px;
+      border: 1px dashed rgba(125, 226, 255, 0.24);
+      background: rgba(8, 22, 32, 0.68);
+      color: rgba(238, 244, 247, 0.84);
+      font-size: 13px;
+      line-height: 1.72;
+    }
+
+    .command-deck {
+      display: grid;
+      gap: 12px;
+    }
+
+    .filter-row {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 10px;
+    }
+
+    .control-block {
+      display: grid;
+      gap: 6px;
+    }
+
+    .atlas-input,
+    .atlas-select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid rgba(125, 226, 255, 0.24);
+      background: rgba(5, 17, 24, 0.9);
+      color: var(--ink);
+      font-size: 14px;
+      outline: none;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.02);
+    }
+
+    .atlas-input::placeholder { color: rgba(238, 244, 247, 0.38); }
+
+    .atlas-input:focus,
+    .atlas-select:focus {
+      border-color: rgba(125, 226, 255, 0.42);
+      box-shadow: var(--glow);
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.82fr) 430px;
+      gap: 14px;
+      align-items: start;
+    }
+
+    .stage-panel {
+      display: grid;
+      gap: 12px;
+    }
+
+    .graph-frame {
+      position: relative;
+      min-height: 1020px;
+      padding: 16px;
+      border: 1px solid rgba(125, 226, 255, 0.16);
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0)),
+        linear-gradient(rgba(125, 226, 255, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(125, 226, 255, 0.06) 1px, transparent 1px),
+        radial-gradient(circle at 50% 20%, rgba(125, 226, 255, 0.08), transparent 24%),
+        rgba(4, 12, 18, 0.84);
+      background-size: auto, 28px 28px, 28px 28px, auto, auto;
+      overflow: auto;
+    }
+
+    .graph-frame::after {
+      content: "STRATEGIC MAP / LIVE";
+      position: absolute;
+      top: 14px;
+      right: 18px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      color: rgba(238, 244, 247, 0.46);
+      text-transform: uppercase;
+      pointer-events: none;
+    }
+
+    .atlas-svg {
+      display: block;
+      width: 100%;
+      min-width: 1340px;
+      height: 980px;
+    }
+
+    .side-column {
+      display: grid;
+      gap: 14px;
+      position: sticky;
+      top: 10px;
+    }
+
+    .focus-shell { display: grid; gap: 12px; }
+
+    .focus-kicker {
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--aqua);
+    }
+
+    .focus-title {
+      margin: 0;
+      font-size: 34px;
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+    }
+
+    .focus-summary {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.76;
+      color: rgba(238, 244, 247, 0.84);
+    }
+
+    .mini-timeline { display: grid; gap: 8px; }
+
+    .timeline-bars {
+      display: flex;
+      align-items: end;
+      gap: 4px;
+      height: 96px;
+      padding: 10px;
+      border: 1px solid rgba(125, 226, 255, 0.16);
+      background: rgba(9, 24, 36, 0.76);
+    }
+
+    .timeline-bar {
+      flex: 1;
+      min-width: 2px;
+      border: 1px solid rgba(125, 226, 255, 0.08);
+      background: linear-gradient(180deg, var(--aqua), rgba(60, 200, 255, 0.18));
+    }
+
+    .timeline-bar.phase-hit {
+      background: linear-gradient(180deg, var(--gold), rgba(242, 197, 114, 0.22));
+    }
+
+    .timeline-caption {
+      font-size: 12px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .cluster-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .cluster-card {
+      min-height: 112px;
+      padding: 10px;
+      border: 1px solid rgba(125, 226, 255, 0.16);
+      background: linear-gradient(180deg, rgba(18, 43, 61, 0.82), rgba(9, 23, 34, 0.78));
+    }
+
+    .cluster-card strong {
+      display: block;
+      margin-top: 6px;
+      font-size: 17px;
+      line-height: 1.18;
+    }
+
+    .cluster-card em {
+      display: block;
+      margin-top: 8px;
+      font-style: normal;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .list-block,
+    .paper-block {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .list-block li,
+    .paper-block li {
+      line-height: 1.58;
+      color: rgba(238, 244, 247, 0.88);
+    }
+
+    .list-block a,
+    .paper-block a {
+      color: var(--aqua);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .list-block a:hover,
+    .paper-block a:hover {
+      text-decoration: underline;
+    }
+
+    .node {
+      cursor: pointer;
+      transition: opacity 0.16s ease, transform 0.16s ease, filter 0.16s ease;
+    }
+
+    .node:hover {
+      opacity: 1;
+      filter: drop-shadow(0 0 10px rgba(125, 226, 255, 0.22));
+    }
+
+    .node.is-highlight { opacity: 1; }
+    .node.is-dim { opacity: 0.24; }
+
+    .node-rect,
+    .node-circle {
+      stroke: rgba(170, 224, 248, 0.92);
+      stroke-width: 1.5;
+      fill: rgba(17, 46, 64, 0.86);
+    }
+
+    .node-rect.domain { fill: rgba(255, 91, 87, 0.18); }
+    .node-rect.corridor { fill: rgba(125, 226, 255, 0.08); }
+    .node-rect.subtheme { fill: rgba(242, 197, 114, 0.1); }
+    .node-rect.cluster { fill: rgba(60, 200, 255, 0.12); }
+    .node-rect.phase { fill: rgba(143, 247, 182, 0.1); }
+    .node-circle.author { fill: rgba(255, 91, 87, 0.18); }
+    .node-circle.journal { fill: rgba(242, 197, 114, 0.22); }
+
+    .node-label {
+      fill: var(--ink);
+      font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      pointer-events: none;
+    }
+
+    .node-meta {
+      fill: rgba(238, 244, 247, 0.62);
+      font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+      font-size: 11px;
+      pointer-events: none;
+    }
+
+    .edge {
+      fill: none;
+      stroke: rgba(125, 226, 255, 0.18);
+      stroke-width: 2;
+      transition: opacity 0.16s ease;
+    }
+
+    .edge.strong { stroke: rgba(60, 200, 255, 0.34); }
+    .edge.gold { stroke: rgba(242, 197, 114, 0.38); stroke-dasharray: 6 4; }
+    .edge.dash { stroke-dasharray: 7 5; }
+    .edge.is-dim { opacity: 0.12; }
+    .edge.is-highlight { opacity: 1; }
+
+    .empty-note {
+      font-size: 13px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    @media (max-width: 1500px) {
+      .hero-grid,
+      .top-grid,
+      .main-grid,
+      .filter-row,
+      .status-rail {
+        grid-template-columns: 1fr;
+      }
+
+      .side-column { position: static; }
+    }
+  </style>
+</head>
+<body>
+  <main class="atlas-app">
+    <section class="panel">
+      <div class="panel-inner hero-grid">
+        <div>
+          <div class="hero-kicker">07_SCOUTING / KNOWLEDGE_ATLAS / BETA_03</div>
+          <h1 class="hero-title">GEOGRAPHY <strong>KNOWLEDGE ATLAS</strong></h1>
+          <p class="hero-copy">
+            Use it like a strategy map, not a flat chart. The atlas now organizes
+            <strong id="hero-selected">89399</strong> selected records into
+            <strong id="hero-clusters">60</strong> research clusters, tracks
+            <strong id="hero-authors">140</strong> high-frequency authors, and keeps
+            lineage, cluster, and author views inside one readable HUD.
+          </p>
+          <div class="hero-nav">
+            <a href="./scouting_module.html">Scouting Module</a>
+            <a href="./index.html">Back To Console</a>
+            <a href="../../../journal_access_lab/selection/geography_taxonomy_2000_2026/research_cluster_summary.csv">Cluster CSV</a>
+            <a href="../../../journal_access_lab/selection/geography_theme_selection_2000_2026.csv">Full Selection CSV</a>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="hero-stats">
+            <article class="stat-box primary">
+              <span class="stat-label">Selected Records</span>
+              <strong id="stat-selected">89399</strong>
+              <span>Current title-level geography corpus after screening.</span>
+            </article>
+            <article class="stat-box">
+              <span class="stat-label">Domains</span>
+              <strong id="stat-domains">3</strong>
+              <span>Natural geography, human geography, urban studies.</span>
+            </article>
+            <article class="stat-box">
+              <span class="stat-label">Clusters</span>
+              <strong id="stat-clusters">60</strong>
+              <span>Finer-grain directions closer to lab-like research tracks.</span>
+            </article>
+            <article class="stat-box">
+              <span class="stat-label">Top Authors</span>
+              <strong id="stat-authors">140</strong>
+              <span>Author view mapped to clusters and journals, not only coarse topics.</span>
+            </article>
+          </div>
+
+          <div class="status-rail" id="status-rail"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="top-grid">
+      <article class="panel">
+        <div class="panel-inner">
+          <div class="section-head">
+            <span class="section-tag">A / Snapshot</span>
+            <span class="section-note">instant reading</span>
+          </div>
+          <div class="snapshot-grid" id="snapshot-grid"></div>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-inner">
+          <div class="section-head">
+            <span class="section-tag">B / Metadata Reality</span>
+            <span class="section-note">boundary</span>
+          </div>
+          <div class="info-box" id="metadata-box"></div>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-inner command-deck">
+          <div class="section-head">
+            <span class="section-tag">C / Command Deck</span>
+            <span class="section-note">focus control</span>
+          </div>
+
+          <div class="filter-row">
+            <div class="control-block">
+              <label for="search-box">Search</label>
+              <input id="search-box" class="atlas-input" type="text" placeholder="cluster / author / journal / keyword" />
+            </div>
+            <div class="control-block">
+              <label for="domain-filter">Domain</label>
+              <select id="domain-filter" class="atlas-select">
+                <option value="">All Domains</option>
+              </select>
+            </div>
+            <div class="control-block">
+              <label for="phase-filter">Phase</label>
+              <select id="phase-filter" class="atlas-select">
+                <option value="">All Phases</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <label>Quick Focus</label>
+            <div class="chip-row" id="quick-focus-row"></div>
+          </div>
+
+          <div class="button-row">
+            <button class="ui-button" id="reset-focus" type="button">Reset Focus</button>
+            <button class="ui-button" id="show-top-clusters" type="button">Top Clusters</button>
+            <button class="ui-button" id="show-top-authors" type="button">Top Authors</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="main-grid">
+      <article class="panel stage-panel">
+        <div class="panel-inner">
+          <div class="section-head">
+            <span class="section-tag">D / Atlas Stage</span>
+            <span class="section-note">three live views</span>
+          </div>
+
+          <div class="view-strip" id="view-strip">
+            <button class="view-button active" data-view="atlas" type="button">Lineage Atlas</button>
+            <button class="view-button" data-view="cluster-network" type="button">Cluster Network</button>
+            <button class="view-button" data-view="author-network" type="button">Author Network</button>
+          </div>
+
+          <div class="legend-strip" id="legend-strip"></div>
+
+          <div class="graph-frame">
+            <svg id="atlas-svg" class="atlas-svg" viewBox="0 0 1380 980" role="img" aria-label="Geography Knowledge Atlas"></svg>
+          </div>
+        </div>
+      </article>
+
+      <aside class="side-column">
+        <article class="panel">
+          <div class="panel-inner focus-shell">
+            <div class="focus-kicker" id="focus-kicker">Overview</div>
+            <h2 class="focus-title" id="focus-title">Geography Knowledge Atlas</h2>
+            <p class="focus-summary" id="focus-summary">
+              The right HUD is the active reading layer. Any node, edge, search, or filter action will update this panel.
+            </p>
+            <div class="focus-grid" id="focus-grid"></div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-inner mini-timeline">
+            <div class="section-head">
+              <span class="section-tag">E / Time Trace</span>
+              <span class="section-note">micro timeline</span>
+            </div>
+            <div class="timeline-bars" id="timeline-bars"></div>
+            <div class="timeline-caption" id="timeline-caption">Default timeline shows the full 2000-2026 geography corpus.</div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-inner">
+            <div class="section-head">
+              <span class="section-tag">F / Cluster Radar</span>
+              <span class="section-note">top local set</span>
+            </div>
+            <div class="cluster-grid" id="cluster-radar"></div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-inner">
+            <div class="section-head">
+              <span class="section-tag">G / Top Links</span>
+              <span class="section-note">journals / nodes</span>
+            </div>
+            <ul class="list-block" id="top-links"></ul>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-inner">
+            <div class="section-head">
+              <span class="section-tag">H / Sample Papers</span>
+              <span class="section-note">examples</span>
+            </div>
+            <ul class="paper-block" id="paper-links"></ul>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-inner">
+            <div class="section-head">
+              <span class="section-tag">I / Exports</span>
+              <span class="section-note">open files</span>
+            </div>
+            <ul class="list-block" id="export-links"></ul>
+          </div>
+        </article>
+      </aside>
+    </section>
+  </main>
+
+  <script src="./geography_lineage_data.js"></script>
+  <script>
+    (() => {
+      const data = window.GEOGRAPHY_LINEAGE_DATA;
+      if (!data) return;
+
+      const svg = document.getElementById("atlas-svg");
+      const snapshotGrid = document.getElementById("snapshot-grid");
+      const metadataBox = document.getElementById("metadata-box");
+      const statusRail = document.getElementById("status-rail");
+      const focusKicker = document.getElementById("focus-kicker");
+      const focusTitle = document.getElementById("focus-title");
+      const focusSummary = document.getElementById("focus-summary");
+      const focusGrid = document.getElementById("focus-grid");
+      const timelineBars = document.getElementById("timeline-bars");
+      const timelineCaption = document.getElementById("timeline-caption");
+      const clusterRadar = document.getElementById("cluster-radar");
+      const topLinks = document.getElementById("top-links");
+      const paperLinks = document.getElementById("paper-links");
+      const exportLinks = document.getElementById("export-links");
+      const legendStrip = document.getElementById("legend-strip");
+      const quickFocusRow = document.getElementById("quick-focus-row");
+      const searchBox = document.getElementById("search-box");
+      const domainFilter = document.getElementById("domain-filter");
+      const phaseFilter = document.getElementById("phase-filter");
+      const resetFocusButton = document.getElementById("reset-focus");
+      const showTopClustersButton = document.getElementById("show-top-clusters");
+      const showTopAuthorsButton = document.getElementById("show-top-authors");
+      const viewStrip = document.getElementById("view-strip");
+
+      const byId = (rows, key = "id") => Object.fromEntries((rows || []).map((row) => [row[key], row]));
+      const domainById = byId(data.domains);
+      const corridorById = byId(data.corridors);
+      const subthemeById = byId(data.subthemes);
+      const phaseById = byId(data.phases);
+      const clusterById = byId(data.research_clusters);
+      const authorById = byId(data.network_views.author_network.authors);
+      const journalById = byId(data.network_views.author_network.journals);
+
+      const journalSlug = (value) =>
+        String(value || "")
+          .toLowerCase()
+          .replace(/&/g, " and ")
+          .replace(/[^a-z0-9]+/g, "_")
+          .replace(/^_+|_+$/g, "")
+          .replace(/_+/g, "_");
+
+      const numberFormat = new Intl.NumberFormat("en-US");
+      const globalTimeline = buildGlobalTimeline();
+      const yearSpan = globalTimeline.map((item) => item.year);
+
+      let currentView = "atlas";
+      let selectedNodeKind = "";
+      let selectedNodeId = "";
+      let focusMode = "default";
+      let filters = { search: "", domain: "", phase: "" };
+
+      hydrateHero();
+      buildStatusRail();
+      buildSnapshot();
+      buildMetadataBox();
+      buildFilters();
+      refreshStage();
+
+      function hydrateHero() {
+        document.getElementById("hero-selected").textContent = numberFormat.format(data.overview.selected_count || 0);
+        document.getElementById("hero-clusters").textContent = numberFormat.format((data.research_clusters || []).length);
+        document.getElementById("hero-authors").textContent = numberFormat.format((data.network_views.author_network.authors || []).length);
+        document.getElementById("stat-selected").textContent = numberFormat.format(data.overview.selected_count || 0);
+        document.getElementById("stat-domains").textContent = numberFormat.format((data.domains || []).length);
+        document.getElementById("stat-clusters").textContent = numberFormat.format((data.research_clusters || []).length);
+        document.getElementById("stat-authors").textContent = numberFormat.format((data.network_views.author_network.authors || []).length);
+      }
+
+      function buildStatusRail() {
+        const bridge = (data.overview.bridge_subthemes || []).slice(0, 4);
+        statusRail.innerHTML = "";
+        bridge.forEach((item) => {
+          const tile = document.createElement("article");
+          tile.className = "status-tile";
+          tile.innerHTML = `<span class="tiny-label">Bridge Subtheme</span><strong>${item.label}</strong><span>${numberFormat.format(item.count)} records / ${item.domain_span} domains</span>`;
+          statusRail.appendChild(tile);
+        });
+      }
+
+      function buildSnapshot() {
+        const rows = [
+          {
+            label: "Largest Corridor",
+            value: topLabel(data.corridors, "label"),
+            note: topValue(data.corridors, "count") + " records"
+          },
+          {
+            label: "Largest Subtheme",
+            value: topLabel(data.subthemes, "label"),
+            note: topValue(data.subthemes, "count") + " records"
+          },
+          {
+            label: "Largest Cluster",
+            value: topLabel(data.research_clusters, "label"),
+            note: topValue(data.research_clusters, "count") + " records"
+          },
+          {
+            label: "Peak Phase",
+            value: topLabel(data.phases, "label"),
+            note: topValue(data.phases, "count") + " records"
+          }
+        ];
+
+        snapshotGrid.innerHTML = "";
+        rows.forEach((row) => {
+          const card = document.createElement("article");
+          card.className = "metric-card";
+          card.innerHTML = `<span class="tiny-label">${row.label}</span><strong>${row.value}</strong><span>${row.note}</span>`;
+          snapshotGrid.appendChild(card);
+        });
+      }
+
+      function buildMetadataBox() {
+        const meta = data.overview.metadata_availability || {};
+        metadataBox.innerHTML = [
+          `Author names are available for ${numberFormat.format(meta.author_records || 0)} records and can already support author-to-cluster and author-to-journal networks.`,
+          `Institution or affiliation fields are still missing from the current inventory pipeline, so institution graphs are not yet available in this atlas.`,
+          `This atlas is based on title-level screened metadata, not full abstracts or full text. It is strong for mapping scope, journals, authors, clusters, and temporal drift.`,
+          `Current cluster layer: ${numberFormat.format(data.overview.research_cluster_count || 0)} research clusters under 21 subthemes and 6 corridors.`
+        ].map((line) => `<div>${line}</div>`).join("");
+      }
+
+      function buildFilters() {
+        (data.overview.domain_defs || []).forEach((item) => {
+          const option = document.createElement("option");
+          option.value = item.id;
+          option.textContent = item.label;
+          domainFilter.appendChild(option);
+        });
+
+        (data.overview.phase_defs || []).forEach((item) => {
+          const option = document.createElement("option");
+          option.value = item.id;
+          option.textContent = item.label;
+          phaseFilter.appendChild(option);
+        });
+
+        (data.overview.search_hints || []).slice(0, 10).forEach((label) => {
+          const button = document.createElement("button");
+          button.className = "chip-button";
+          button.type = "button";
+          button.textContent = label;
+          button.addEventListener("click", () => {
+            searchBox.value = label;
+            filters.search = label.toLowerCase();
+            refreshStage();
+          });
+          quickFocusRow.appendChild(button);
+        });
+
+        searchBox.addEventListener("input", () => {
+          filters.search = searchBox.value.trim().toLowerCase();
+          refreshStage();
+        });
+
+        domainFilter.addEventListener("change", () => {
+          filters.domain = domainFilter.value;
+          refreshStage();
+        });
+
+        phaseFilter.addEventListener("change", () => {
+          filters.phase = phaseFilter.value;
+          refreshStage();
+        });
+
+        resetFocusButton.addEventListener("click", () => {
+          searchBox.value = "";
+          domainFilter.value = "";
+          phaseFilter.value = "";
+          filters = { search: "", domain: "", phase: "" };
+          selectedNodeId = "";
+          selectedNodeKind = "";
+          focusMode = "default";
+          refreshStage();
+        });
+
+        showTopClustersButton.addEventListener("click", () => {
+          focusMode = "top-clusters";
+          selectedNodeId = "";
+          selectedNodeKind = "";
+          refreshStage();
+        });
+
+        showTopAuthorsButton.addEventListener("click", () => {
+          focusMode = "top-authors";
+          selectedNodeId = "";
+          selectedNodeKind = "";
+          refreshStage();
+        });
+
+        viewStrip.querySelectorAll(".view-button").forEach((button) => {
+          button.addEventListener("click", () => {
+            currentView = button.getAttribute("data-view");
+            viewStrip.querySelectorAll(".view-button").forEach((it) => it.classList.remove("active"));
+            button.classList.add("active");
+            selectedNodeId = "";
+            selectedNodeKind = "";
+            refreshStage();
+          });
+        });
+      }
+
+      function topLabel(rows, key) {
+        const row = (rows || []).slice().sort((a, b) => Number(b.count || 0) - Number(a.count || 0))[0];
+        return row ? row[key] : "-";
+      }
+
+      function topValue(rows, key) {
+        const row = (rows || []).slice().sort((a, b) => Number(b[key] || 0) - Number(a[key] || 0))[0];
+        return row ? numberFormat.format(row[key]) : "-";
+      }
+
+      function buildGlobalTimeline() {
+        return yearSpanFrom(2000, 2026).map((year) => {
+          const found = (data.overview.year_domain_summary || []).find((row) => Number(row.year) === year);
+          return { year, count: found ? Number(found.total || 0) : 0 };
+        });
+      }
+
+      function yearSpanFrom(start, end) {
+        const out = [];
+        for (let year = start; year <= end; year += 1) out.push(year);
+        return out;
+      }
+
+      function aggregateSeries(clusterRows) {
+        const bucket = new Map(yearSpan.map((year) => [year, 0]));
+        (clusterRows || []).forEach((cluster) => {
+          (cluster.year_series || []).forEach((point) => {
+            const year = Number(point.year);
+            if (!bucket.has(year)) bucket.set(year, 0);
+            bucket.set(year, bucket.get(year) + Number(point.count || 0));
+          });
+        });
+        return [...bucket.entries()].map(([year, count]) => ({ year, count }));
+      }
+
+      function formatNum(value) {
+        return numberFormat.format(Number(value || 0));
+      }
+
+      function activeClusters() {
+        let rows = data.research_clusters.slice();
+        if (filters.search) {
+          rows = rows.filter((row) =>
+            row.label.toLowerCase().includes(filters.search) ||
+            row.parent_label.toLowerCase().includes(filters.search) ||
+            (row.tags || []).some((tag) => String(tag).toLowerCase().includes(filters.search))
+          );
+        }
+        if (filters.domain) {
+          rows = rows.filter((row) => (row.domains || []).includes(filters.domain));
+        }
+        if (filters.phase) {
+          rows = rows.filter((row) =>
+            row.dominant_phase === filters.phase ||
+            (row.phase_counts || []).some((phase) => phase.phase === filters.phase && Number(phase.count || 0) > 0)
+          );
+        }
+        return rows;
+      }
+
+      function activeAuthors() {
+        let rows = data.network_views.author_network.authors.slice();
+        if (filters.search) {
+          rows = rows.filter((row) =>
+            row.author.toLowerCase().includes(filters.search) ||
+            (row.top_clusters || []).some((cluster) => String(cluster.label).toLowerCase().includes(filters.search)) ||
+            (row.top_journals || []).some((journal) => String(journal.label).toLowerCase().includes(filters.search))
+          );
+        }
+        if (filters.domain) {
+          rows = rows.filter((row) => (row.top_domains || []).some((domain) => domain.id === filters.domain));
+        }
+        if (filters.phase) {
+          rows = rows.filter((row) => (row.top_phases || []).some((phase) => phase.id === filters.phase));
+        }
+        return rows;
+      }
+
+      function activeClusterEdges(clusterIds) {
+        const keep = new Set(clusterIds);
+        return (data.network_views.cluster_network.edges || []).filter((edge) => keep.has(edge.source) && keep.has(edge.target));
+      }
+
+      function activeAuthorClusterEdges(clusterIds, authorIds) {
+        const keepClusters = new Set(clusterIds);
+        const keepAuthors = new Set(authorIds);
+        return (data.network_views.author_network.author_cluster_edges || []).filter(
+          (edge) => keepClusters.has(edge.target) && keepAuthors.has(edge.source)
+        );
+      }
+
+      function activeAuthorJournalEdges(authorIds, journalIds) {
+        const keepAuthors = new Set(authorIds);
+        const keepJournals = new Set(journalIds);
+        return (data.network_views.author_network.author_journal_edges || []).filter(
+          (edge) => keepAuthors.has(edge.source) && keepJournals.has(edge.target)
+        );
+      }
+
+      function makeSvg(tag, attrs = {}) {
+        const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+        Object.entries(attrs).forEach(([key, value]) => el.setAttribute(key, value));
+        return el;
+      }
+
+      function clearSvg() {
+        while (svg.firstChild) svg.removeChild(svg.firstChild);
+      }
+
+      function addText(parent, x, y, lines, klass, lineHeight) {
+        const text = makeSvg("text", { x, y, class: klass });
+        lines.forEach((line, index) => {
+          const tspan = makeSvg("tspan", { x, dy: index === 0 ? "0" : String(lineHeight) });
+          tspan.textContent = line;
+          text.appendChild(tspan);
+        });
+        parent.appendChild(text);
+      }
+
+      function drawRectNode(box, lines, meta, kind) {
+        const g = makeSvg("g", { class: "node", tabindex: "0" });
+        g.dataset.nodeId = box.id || "";
+        g.dataset.nodeKind = kind;
+        const rect = makeSvg("rect", {
+          x: box.x,
+          y: box.y,
+          width: box.w,
+          height: box.h,
+          rx: box.rx || 14,
+          class: `node-rect ${kind}`
+        });
+        g.appendChild(rect);
+        addText(g, box.x + 12, box.y + 18, lines, "node-label", 15);
+        addText(g, box.x + 12, box.y + box.h - 10, [meta], "node-meta", 14);
+        svg.appendChild(g);
+        return g;
+      }
+
+      function drawCircleNode(cx, cy, r, lines, meta, kind, id) {
+        const g = makeSvg("g", { class: "node", tabindex: "0" });
+        g.dataset.nodeId = id || "";
+        g.dataset.nodeKind = kind;
+        const circle = makeSvg("circle", { cx, cy, r, class: `node-circle ${kind}` });
+        g.appendChild(circle);
+        addText(g, cx - r + 10, cy - 4, lines, "node-label", 14);
+        addText(g, cx - r + 10, cy + 18, [meta], "node-meta", 14);
+        svg.appendChild(g);
+        return g;
+      }
+
+      function drawEdge(a, b, klass, edgeId = "") {
+        const path = makeSvg("path", {
+          d: `M ${a.x} ${a.y} C ${a.x + 42} ${a.y}, ${b.x - 42} ${b.y}, ${b.x} ${b.y}`,
+          class: klass
+        });
+        if (edgeId) path.dataset.edgeId = edgeId;
+        svg.appendChild(path);
+        return path;
+      }
+
+      function centerRight(box) { return { x: box.x + box.w, y: box.y + box.h / 2 }; }
+      function centerLeft(box) { return { x: box.x, y: box.y + box.h / 2 }; }
+
+      function radial(cx, cy, r, angle) {
+        return { x: cx + Math.cos(angle) * r, y: cy + Math.sin(angle) * r };
+      }
+
+      function buildLegend(view) {
+        const items =
+          view === "atlas"
+            ? [["", "Domain"], ["", "Corridor"], ["", "Subtheme"], ["", "Cluster"], ["", "Phase"]]
+            : view === "cluster-network"
+              ? [["", "Cluster"], ["", "Co-occurrence Edge"]]
+              : [["", "Author"], ["", "Cluster"], ["", "Journal"]];
+
+        legendStrip.innerHTML = "";
+        items.forEach(([, label]) => {
+          const el = document.createElement("span");
+          el.className = "ui-button";
+          el.style.pointerEvents = "none";
+          el.style.opacity = "0.78";
+          el.textContent = label;
+          legendStrip.appendChild(el);
+        });
+      }
+
+      function bindNode(node, kind, id) {
+        node.addEventListener("click", () => setFocus(kind, id));
+        node.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            setFocus(kind, id);
+          }
+        });
+      }
+
+      function bindEdge(path, payload, kind) {
+        path.style.cursor = "pointer";
+        path.addEventListener("click", () => {
+          selectedNodeKind = kind;
+          selectedNodeId = JSON.stringify(payload);
+          focusMode = "selection";
+          refreshSidePanel(payload, kind);
+          refreshHighlight();
+        });
+      }
+
+      function setFocus(kind, id) {
+        selectedNodeKind = kind;
+        selectedNodeId = id;
+        focusMode = "selection";
+        refreshSidePanel();
+        refreshHighlight();
+      }
+
+      function renderAtlasView() {
+        clearSvg();
+        buildLegend("atlas");
+        const clusters = activeClusters().slice().sort((a, b) => Number(b.count || 0) - Number(a.count || 0) || a.label.localeCompare(b.label));
+
+        const domainBoxes = [
+          { id: "natural_geography", x: 40, y: 102, w: 190, h: 70 },
+          { id: "human_geography", x: 40, y: 356, w: 190, h: 70 },
+          { id: "urban_studies", x: 40, y: 610, w: 190, h: 70 }
+        ];
+        const corridorBoxes = [
+          { id: "earth_observation_climate", x: 284, y: 56, w: 272, h: 74 },
+          { id: "ecology_land_change", x: 284, y: 178, w: 272, h: 74 },
+          { id: "territory_population_governance", x: 284, y: 300, w: 272, h: 74 },
+          { id: "urban_built_form_mobility", x: 284, y: 422, w: 272, h: 74 },
+          { id: "urban_climate_energy_transition", x: 284, y: 544, w: 272, h: 74 },
+          { id: "risk_resilience_justice", x: 284, y: 666, w: 272, h: 74 }
+        ];
+
+        const shownSubthemes = data.subthemes
+          .filter((item) => clusters.some((cluster) => cluster.parent_subtheme === item.id))
+          .sort((a, b) => Number(b.count || 0) - Number(a.count || 0) || a.label.localeCompare(b.label));
+
+        const leftSubthemes = shownSubthemes.slice(0, 10);
+        const rightSubthemes = shownSubthemes.slice(10, 21);
+        const subthemeBoxes = [
+          ...leftSubthemes.map((item, index) => ({ id: item.id, x: 612, y: 34 + index * 60, w: 254, h: 48 })),
+          ...rightSubthemes.map((item, index) => ({ id: item.id, x: 892, y: 34 + index * 60, w: 254, h: 48 }))
+        ];
+
+        const phaseBoxes = [
+          { id: "phase_1_foundation", x: 1176, y: 104, w: 164, h: 56 },
+          { id: "phase_2_observation_risk_turn", x: 1176, y: 194, w: 164, h: 56 },
+          { id: "phase_3_urban_sustainability_expansion", x: 1176, y: 284, w: 164, h: 56 },
+          { id: "phase_4_resilience_decarbonization_convergence", x: 1176, y: 374, w: 164, h: 56 }
+        ];
+
+        const clusterBoxes = clusters.slice(0, 22).map((cluster, index) => ({
+          ...cluster,
+          x: index < 11 ? 626 : 906,
+          y: 452 + (index % 11) * 44,
+          w: 234,
+          h: 36
+        }));
+
+        const boxMap = new Map();
+        [...domainBoxes, ...corridorBoxes, ...subthemeBoxes, ...phaseBoxes, ...clusterBoxes].forEach((item) => boxMap.set(item.id, item));
+
+        data.domains.forEach((item) => {
+          const box = boxMap.get(item.id);
+          const g = drawRectNode(box, [item.label], `${formatNum(item.count)} recs`, "domain");
+          bindNode(g, "domain", item.id);
+        });
+
+        data.corridors.forEach((item) => {
+          const box = boxMap.get(item.id);
+          const lines = item.label.includes(",") ? item.label.split(", ").slice(0, 2) : [item.label];
+          const g = drawRectNode(box, lines, formatNum(item.count), "corridor");
+          bindNode(g, "corridor", item.id);
+        });
+
+        shownSubthemes.forEach((item) => {
+          const box = boxMap.get(item.id);
+          const lines = item.label.length > 24 ? [item.label.slice(0, 24), item.label.slice(24)] : [item.label];
+          const g = drawRectNode(box, lines, formatNum(item.count), "subtheme");
+          bindNode(g, "subtheme", item.id);
+        });
+
+        data.phases.forEach((item) => {
+          const box = boxMap.get(item.id);
+          const label = item.label.replace(/^Phase \d+\s+/, "Phase ");
+          const g = drawRectNode(box, [label, `${item.start_year}-${item.end_year}`], formatNum(item.count), "phase");
+          bindNode(g, "phase", item.id);
+        });
+
+        clusterBoxes.forEach((item) => {
+          const title = item.label.length > 28 ? `${item.label.slice(0, 27)}...` : item.label;
+          const g = drawRectNode(item, [title], formatNum(item.count), "cluster");
+          bindNode(g, "cluster", item.id);
+        });
+
+        data.domains.forEach((item) => {
+          const source = centerRight(boxMap.get(item.id));
+          (item.corridors || []).forEach((cid) => {
+            if (!boxMap.has(cid)) return;
+            drawEdge(source, centerLeft(boxMap.get(cid)), "edge");
+          });
+        });
+
+        data.corridors.forEach((item) => {
+          const source = centerRight(boxMap.get(item.id));
+          (item.subthemes || []).forEach((sid) => {
+            if (!boxMap.has(sid)) return;
+            drawEdge(source, centerLeft(boxMap.get(sid)), "edge");
+          });
+        });
+
+        clusterBoxes.forEach((item) => {
+          const subthemeBox = boxMap.get(item.parent_subtheme);
+          const phaseBox = phaseBoxes.find((phase) => phase.id === item.dominant_phase) || phaseBoxes[0];
+          if (subthemeBox) drawEdge(centerRight(subthemeBox), centerLeft(item), "edge strong");
+          if (phaseBox) drawEdge({ x: item.x + item.w, y: item.y + item.h / 2 }, centerLeft(phaseBox), "edge strong dash");
+        });
+      }
+
+      function renderClusterNetworkView() {
+        clearSvg();
+        buildLegend("cluster-network");
+
+        const nodes = activeClusters()
+          .slice()
+          .sort((a, b) => Number(b.count || 0) - Number(a.count || 0) || a.label.localeCompare(b.label))
+          .slice(0, 42);
+        const edges = activeClusterEdges(nodes.map((node) => node.id)).slice(0, 130);
+        const center = { x: 690, y: 490 };
+        const pos = new Map();
+
+        nodes.forEach((node, index) => {
+          const ring = index < 8 ? 0 : index < 22 ? 1 : 2;
+          const ringRadius = [156, 286, 414][ring];
+          const ringIndex = ring === 0 ? index : ring === 1 ? index - 8 : index - 22;
+          const ringCount = ring === 0 ? 8 : ring === 1 ? 14 : Math.max(nodes.length - 22, 1);
+          const angle = -Math.PI / 2 + (Math.PI * 2 * ringIndex) / ringCount;
+          pos.set(node.id, radial(center.x, center.y, ringRadius, angle));
+        });
+
+        edges.forEach((item) => {
+          const path = drawEdge(pos.get(item.source), pos.get(item.target), "edge strong");
+          path.setAttribute("stroke-width", String(Math.max(1.5, Math.min(8, Number(item.count || 0) / 80))));
+          bindEdge(path, item, "cluster-edge");
+        });
+
+        nodes.forEach((item) => {
+          const p = pos.get(item.id);
+          const r = Math.max(28, Math.min(50, 18 + Number(item.count || 0) / 900));
+          const g = drawCircleNode(
+            p.x,
+            p.y,
+            r,
+            [item.label.length > 18 ? `${item.label.slice(0, 17)}...` : item.label],
+            formatNum(item.count),
+            "author",
+            item.id
+          );
+          bindNode(g, "cluster", item.id);
+        });
+      }
+
+      function renderAuthorNetworkView() {
+        clearSvg();
+        buildLegend("author-network");
+
+        const authors = activeAuthors()
+          .slice()
+          .sort((a, b) => Number(b.count || 0) - Number(a.count || 0) || a.author.localeCompare(b.author))
+          .slice(0, 18);
+        const clusters = activeClusters()
+          .slice()
+          .sort((a, b) => Number(b.count || 0) - Number(a.count || 0) || a.label.localeCompare(b.label))
+          .slice(0, 18);
+
+        const authorIds = authors.map((item) => item.id);
+        const clusterIds = clusters.map((item) => item.id);
+        const authorClusterEdges = activeAuthorClusterEdges(clusterIds, authorIds).slice(0, 180);
+
+        const journalScore = new Map();
+        authorClusterEdges.forEach(() => {});
+        (data.network_views.author_network.author_journal_edges || []).forEach((edge) => {
+          if (!authorIds.includes(edge.source)) return;
+          journalScore.set(edge.target, (journalScore.get(edge.target) || 0) + Number(edge.count || 0));
+        });
+
+        const journals = [...journalScore.entries()]
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 10)
+          .map(([id]) => journalById[id])
+          .filter(Boolean);
+
+        const journalIds = journals.map((item) => item.id);
+        const authorJournalEdges = activeAuthorJournalEdges(authorIds, journalIds).slice(0, 140);
+
+        const authorPos = new Map();
+        const clusterPos = new Map();
+        const journalPos = new Map();
+
+        authors.forEach((item, index) => authorPos.set(item.id, { x: 126, y: 84 + index * 46 }));
+        clusters.forEach((item, index) => clusterPos.set(item.id, { x: 692, y: 74 + index * 48 }));
+        journals.forEach((item, index) => journalPos.set(item.id, { x: 1246, y: 154 + index * 64 }));
+
+        authorClusterEdges.forEach((item) => {
+          const path = drawEdge(authorPos.get(item.source), clusterPos.get(item.target), "edge strong");
+          path.setAttribute("stroke-width", String(Math.max(1.5, Math.min(8, Number(item.count || 0) / 2))));
+          bindEdge(path, item, "author-cluster-edge");
+        });
+
+        authorJournalEdges.forEach((item) => {
+          const path = drawEdge(authorPos.get(item.source), journalPos.get(item.target), "edge gold");
+          path.setAttribute("stroke-width", String(Math.max(1.5, Math.min(8, Number(item.count || 0) / 2))));
+          bindEdge(path, item, "author-journal-edge");
+        });
+
+        authors.forEach((item) => {
+          const p = authorPos.get(item.id);
+          const name = item.author.length > 18 ? `${item.author.slice(0, 17)}...` : item.author;
+          const g = drawCircleNode(p.x, p.y, 24, [name], formatNum(item.count), "author", item.id);
+          bindNode(g, "author", item.id);
+        });
+
+        clusters.forEach((item) => {
+          const p = clusterPos.get(item.id);
+          const box = { id: item.id, x: p.x - 128, y: p.y - 18, w: 256, h: 36, rx: 12 };
+          const label = item.label.length > 30 ? `${item.label.slice(0, 29)}...` : item.label;
+          const g = drawRectNode(box, [label], formatNum(item.count), "cluster");
+          bindNode(g, "cluster", item.id);
+        });
+
+        journals.forEach((item) => {
+          const p = journalPos.get(item.id);
+          const label = item.journal.length > 18 ? `${item.journal.slice(0, 17)}...` : item.journal;
+          const g = drawCircleNode(p.x, p.y, 27, [label], formatNum(item.count), "journal", item.id);
+          bindNode(g, "journal", item.id);
+        });
+      }
+
+      function renderTimeline(series, phaseRange = null) {
+        timelineBars.innerHTML = "";
+        const safeSeries = (series && series.length ? series : globalTimeline).slice();
+        const max = Math.max(...safeSeries.map((item) => Number(item.count || 0)), 1);
+
+        safeSeries.forEach((item) => {
+          const bar = document.createElement("div");
+          bar.className = "timeline-bar";
+          if (phaseRange && Number(item.year) >= phaseRange.start && Number(item.year) <= phaseRange.end) {
+            bar.classList.add("phase-hit");
+          }
+          bar.style.height = `${Math.max(4, (Number(item.count || 0) / max) * 100)}%`;
+          bar.title = `${item.year}: ${formatNum(item.count)}`;
+          timelineBars.appendChild(bar);
+        });
+      }
+
+      function renderClusterRadar(rows) {
+        clusterRadar.innerHTML = "";
+        if (!rows.length) {
+          clusterRadar.innerHTML = `<div class="empty-note">No local cluster set for the current focus.</div>`;
+          return;
+        }
+
+        rows.forEach((row) => {
+          const card = document.createElement("article");
+          card.className = "cluster-card";
+          card.innerHTML = `<span class="tiny-label">${row.parent_label || row.parent_subtheme || row.label || ""}</span><strong>${row.label || row.author || "-"}</strong><em>${formatNum(row.count)} recs / peak ${row.peak_year || "-"}</em>`;
+          clusterRadar.appendChild(card);
+        });
+      }
+
+      function renderList(list, rows, formatter) {
+        list.innerHTML = "";
+        if (!rows.length) {
+          const li = document.createElement("li");
+          li.className = "empty-note";
+          li.textContent = "No rows for the current focus.";
+          list.appendChild(li);
+          return;
+        }
+        rows.forEach((row) => {
+          const li = document.createElement("li");
+          li.textContent = formatter(row);
+          list.appendChild(li);
+        });
+      }
+
+      function renderPapers(rows) {
+        paperLinks.innerHTML = "";
+        if (!rows.length) {
+          const li = document.createElement("li");
+          li.className = "empty-note";
+          li.textContent = "No sample papers for the current focus.";
+          paperLinks.appendChild(li);
+          return;
+        }
+        rows.forEach((row) => {
+          const li = document.createElement("li");
+          const href = row.article_url || (row.doi ? `https://doi.org/${row.doi}` : "");
+          if (href) {
+            const a = document.createElement("a");
+            a.href = href;
+            a.textContent = row.title;
+            li.appendChild(a);
+            li.appendChild(document.createTextNode(` - ${row.journal} ${row.year}`));
+          } else {
+            li.textContent = `${row.title} - ${row.journal} ${row.year}`;
+          }
+          paperLinks.appendChild(li);
+        });
+      }
+
+      function renderExports(rows) {
+        exportLinks.innerHTML = "";
+        rows.forEach((row) => {
+          const li = document.createElement("li");
+          const a = document.createElement("a");
+          a.href = row.href;
+          a.textContent = row.label;
+          li.appendChild(a);
+          exportLinks.appendChild(li);
+        });
+      }
+
+      function setFocusTiles(tiles) {
+        focusGrid.innerHTML = "";
+        tiles.forEach((tile) => {
+          const el = document.createElement("div");
+          el.className = "focus-tile";
+          el.innerHTML = `<span class="tiny-label">${tile.label}</span><strong>${tile.value}</strong><span>${tile.note || ""}</span>`;
+          focusGrid.appendChild(el);
+        });
+      }
+
+      function seriesForDomain(domainId) {
+        return aggregateSeries(activeClusters().filter((row) => (row.domains || []).includes(domainId)));
+      }
+
+      function seriesForCorridor(corridorId) {
+        const corridor = corridorById[corridorId];
+        if (!corridor) return globalTimeline;
+        return aggregateSeries(activeClusters().filter((row) => (corridor.subthemes || []).includes(row.parent_subtheme)));
+      }
+
+      function seriesForSubtheme(subthemeId) {
+        return aggregateSeries(activeClusters().filter((row) => row.parent_subtheme === subthemeId));
+      }
+
+      function phaseRange(phaseId) {
+        const phase = phaseById[phaseId];
+        if (!phase) return null;
+        return { start: Number(phase.start_year), end: Number(phase.end_year) };
+      }
+
+      function phaseSummaryText(list) {
+        return (list || []).slice(0, 3).map((row) => `${row.label} (${formatNum(row.count)})`).join(" / ");
+      }
+
+      function refreshSidePanel(edgePayload = null, edgeKind = "") {
+        if (selectedNodeKind === "domain" && domainById[selectedNodeId]) {
+          const item = domainById[selectedNodeId];
+          const series = seriesForDomain(item.id);
+          const localClusters = activeClusters()
+            .filter((row) => (row.domains || []).includes(item.id))
+            .sort((a, b) => Number(b.count || 0) - Number(a.count || 0))
+            .slice(0, 8);
+
+          focusKicker.textContent = "Domain";
+          focusTitle.textContent = item.label;
+          focusSummary.textContent = `This domain currently holds ${formatNum(item.count)} screened records and connects ${item.corridors.length} corridors. Use it as the broad strategic layer before drilling into clusters.`;
+          setFocusTiles([
+            { label: "Records", value: formatNum(item.count), note: "Total selected metadata rows." },
+            { label: "Primary", value: formatNum(item.primary_count), note: "Primary-label assignments." },
+            { label: "Corridors", value: item.corridors.length, note: "Directly connected corridors." },
+            { label: "Top Journals", value: item.top_journals.length, note: "High-weight journals in current selection." }
+          ]);
+          renderTimeline(series);
+          timelineCaption.textContent = `${item.label} aggregated timeline across all matching clusters.`;
+          renderClusterRadar(localClusters);
+          renderList(topLinks, item.top_journals, (row) => `${row.journal} (${formatNum(row.count)})`);
+          renderPapers(item.sample_papers || []);
+          renderExports([
+            { label: `Open ${item.label} CSV`, href: item.href },
+            { label: "Open cluster summary CSV", href: data.source.cluster_summary_csv }
+          ]);
+          return;
+        }
+
+        if (selectedNodeKind === "corridor" && corridorById[selectedNodeId]) {
+          const item = corridorById[selectedNodeId];
+          const series = seriesForCorridor(item.id);
+          const localClusters = activeClusters()
+            .filter((row) => (item.subthemes || []).includes(row.parent_subtheme))
+            .sort((a, b) => Number(b.count || 0) - Number(a.count || 0))
+            .slice(0, 8);
+
+          focusKicker.textContent = "Corridor";
+          focusTitle.textContent = item.label;
+          focusSummary.textContent = `The corridor layer is the best middle scale for reading geography research genealogy. It concentrates ${formatNum(item.count)} records across ${item.subthemes.length} subthemes.`;
+          setFocusTiles([
+            { label: "Records", value: formatNum(item.count), note: "All rows assigned to the corridor." },
+            { label: "Subthemes", value: item.subthemes.length, note: "Direct children under this corridor." },
+            { label: "Domains", value: item.domains.length, note: "Domain span." },
+            { label: "Top Journals", value: item.top_journals.length, note: "Journals retained in exports." }
+          ]);
+          renderTimeline(series);
+          timelineCaption.textContent = `${item.label} aggregated timeline across its subthemes and clusters.`;
+          renderClusterRadar(localClusters);
+          renderList(topLinks, item.top_journals, (row) => `${row.journal} (${formatNum(row.count)})`);
+          renderPapers(item.sample_papers || []);
+          renderExports([
+            { label: `Open ${item.label} CSV`, href: item.href },
+            { label: "Open corridor summary CSV", href: "../../../journal_access_lab/selection/geography_taxonomy_2000_2026/corridor_summary.csv" }
+          ]);
+          return;
+        }
+
+        if (selectedNodeKind === "subtheme" && subthemeById[selectedNodeId]) {
+          const item = subthemeById[selectedNodeId];
+          const localClusters = activeClusters()
+            .filter((row) => row.parent_subtheme === item.id)
+            .sort((a, b) => Number(b.count || 0) - Number(a.count || 0));
+          const series = seriesForSubtheme(item.id);
+
+          focusKicker.textContent = "Subtheme";
+          focusTitle.textContent = item.label;
+          focusSummary.textContent = `This subtheme now opens into ${localClusters.length} research clusters, which is the key step from broad topic labels toward lab-like research directions.`;
+          setFocusTiles([
+            { label: "Records", value: formatNum(item.count), note: "All rows tagged to this subtheme." },
+            { label: "Clusters", value: localClusters.length, note: "Visible research clusters under focus." },
+            { label: "First Year", value: item.first_year || "-", note: "Earliest selected paper year." },
+            { label: "Last Year", value: item.last_year || "-", note: "Latest selected paper year." }
+          ]);
+          renderTimeline(series);
+          timelineCaption.textContent = `${item.label} local timeline aggregated from visible clusters.`;
+          renderClusterRadar(localClusters.slice(0, 8));
+          renderList(topLinks, item.top_journals || [], (row) => `${row.journal} (${formatNum(row.count)})`);
+          renderPapers(item.sample_papers || []);
+          renderExports([
+            { label: `Open ${item.label} CSV`, href: item.href },
+            { label: "Open cluster summary CSV", href: data.source.cluster_summary_csv }
+          ]);
+          return;
+        }
+
+        if (selectedNodeKind === "cluster" && clusterById[selectedNodeId]) {
+          const item = clusterById[selectedNodeId];
+          focusKicker.textContent = "Research Cluster";
+          focusTitle.textContent = item.label;
+          focusSummary.textContent = `This cluster is already close to a concrete research line. It sits under ${item.parent_label} and can be used directly as a shortlist seed for download and deconstruction.`;
+          setFocusTiles([
+            { label: "Records", value: formatNum(item.count), note: "All selected records inside this cluster." },
+            { label: "Peak Year", value: item.peak_year || "-", note: "Highest-output year." },
+            { label: "Peak Count", value: formatNum(item.peak_year_count), note: "Cluster records in peak year." },
+            { label: "Dominant Phase", value: item.dominant_phase_label || "-", note: "Phase with largest share." }
+          ]);
+          renderTimeline(item.year_series || []);
+          timelineCaption.textContent = `${item.first_year || "-"} to ${item.last_year || "-"} / dominant phase: ${item.dominant_phase_label || "-"}.`;
+          renderClusterRadar([item]);
+          renderList(topLinks, item.top_journals || [], (row) => `${row.journal} (${formatNum(row.count)})`);
+          renderPapers(item.sample_papers || []);
+          renderExports([
+            { label: `Open ${item.label} cluster CSV`, href: item.href },
+            { label: "Open cluster summary CSV", href: data.source.cluster_summary_csv }
+          ]);
+          return;
+        }
+
+        if (selectedNodeKind === "phase" && phaseById[selectedNodeId]) {
+          const item = phaseById[selectedNodeId];
+          const localClusters = activeClusters()
+            .filter((row) => row.dominant_phase === item.id)
+            .sort((a, b) => Number(b.count || 0) - Number(a.count || 0))
+            .slice(0, 8);
+
+          focusKicker.textContent = "Phase";
+          focusTitle.textContent = item.label;
+          focusSummary.textContent = `Phase view is for reading historical shifts in geography research composition. It shows when specific cluster families became dominant.`;
+          setFocusTiles([
+            { label: "Records", value: formatNum(item.count), note: "All records assigned to the phase in current atlas summary." },
+            { label: "Natural", value: formatNum(item.natural_geography), note: "Natural geography volume." },
+            { label: "Human", value: formatNum(item.human_geography), note: "Human geography volume." },
+            { label: "Urban", value: formatNum(item.urban_studies), note: "Urban studies volume." }
+          ]);
+          renderTimeline(globalTimeline, phaseRange(item.id));
+          timelineCaption.textContent = `${item.start_year}-${item.end_year} highlighted inside the full atlas timeline.`;
+          renderClusterRadar(localClusters);
+          renderList(topLinks, localClusters, (row) => `${row.label} (${formatNum(row.count)})`);
+          renderPapers([]);
+          renderExports([
+            { label: "Open phase summary CSV", href: "../../../journal_access_lab/selection/geography_taxonomy_2000_2026/phase_summary.csv" },
+            { label: "Open lineage markdown", href: data.source.lineage_md }
+          ]);
+          return;
+        }
+
+        if (selectedNodeKind === "author" && authorById[selectedNodeId]) {
+          const item = authorById[selectedNodeId];
+          const localClusters = (item.top_clusters || []).map((row) => ({
+            ...row,
+            parent_label: clusterById[row.id] ? clusterById[row.id].parent_label : ""
+          }));
+
+          focusKicker.textContent = "Author";
+          focusTitle.textContent = item.author;
+          focusSummary.textContent = `Author view is now attached to clusters, not just broad subthemes. This makes the graph much closer to real research-program structure.`;
+          setFocusTiles([
+            { label: "Records", value: formatNum(item.count), note: "Selected records carrying this author." },
+            { label: "Top Clusters", value: item.top_clusters.length, note: "Cluster-level focus spread." },
+            { label: "Top Journals", value: item.top_journals.length, note: "Journal concentration." },
+            { label: "Top Phases", value: item.top_phases.length, note: "Temporal phase footprint." }
+          ]);
+          renderTimeline(item.year_series || []);
+          timelineCaption.textContent = phaseSummaryText(item.top_phases || []);
+          renderClusterRadar(localClusters.slice(0, 8));
+          renderList(topLinks, item.top_journals || [], (row) => `${row.label} (${formatNum(row.count)})`);
+          renderPapers(item.sample_papers || []);
+          renderExports([
+            { label: "Open author summary CSV", href: data.source.author_summary_csv },
+            { label: "Open author-cluster edges CSV", href: data.source.author_cluster_csv },
+            { label: "Open author-journal edges CSV", href: data.source.author_journal_csv }
+          ]);
+          return;
+        }
+
+        if (selectedNodeKind === "journal" && journalById[selectedNodeId]) {
+          const item = journalById[selectedNodeId];
+          const inbound = (data.network_views.author_network.author_journal_edges || [])
+            .filter((edge) => edge.target === item.id)
+            .sort((a, b) => Number(b.count || 0) - Number(a.count || 0))
+            .slice(0, 12);
+
+          focusKicker.textContent = "Journal";
+          focusTitle.textContent = item.journal;
+          focusSummary.textContent = `Journal nodes are terminals inside the current author network. They show which journals absorb the strongest author traffic from the selected cluster field.`;
+          setFocusTiles([
+            { label: "Weighted Links", value: formatNum(item.count), note: "Sum of retained author-journal link weights." },
+            { label: "Node Type", value: "Journal", note: "Author network terminal." },
+            { label: "View", value: "Author Network", note: "Current graph mode." },
+            { label: "Inbound Authors", value: inbound.length, note: "Visible author links in top set." }
+          ]);
+          renderTimeline(globalTimeline);
+          timelineCaption.textContent = "Journal nodes do not yet have dedicated year series in the current metadata layer.";
+          renderClusterRadar([]);
+          renderList(topLinks, inbound, (row) => `${row.author} (${formatNum(row.count)})`);
+          renderPapers([]);
+          renderExports([
+            { label: "Open author-journal edges CSV", href: data.source.author_journal_csv },
+            { label: "Open full selection CSV", href: data.source.full_csv }
+          ]);
+          return;
+        }
+
+        if (edgePayload && edgeKind) {
+          const left = edgePayload.author || edgePayload.source_label || edgePayload.source || "-";
+          const right = edgePayload.target_label || edgePayload.target || "-";
+          focusKicker.textContent = edgeKind.includes("author") ? "Author Edge" : "Cluster Edge";
+          focusTitle.textContent = `${left} -> ${right}`;
+          focusSummary.textContent = `Edge focus is for reading connection strength. Use it to inspect bridge relations, not as a substitute for node-level summaries.`;
+          setFocusTiles([
+            { label: "Weight", value: formatNum(edgePayload.count), note: "Current edge weight." },
+            { label: "View", value: currentView, note: "View where the edge is rendered." },
+            { label: "Left", value: left, note: "Source side." },
+            { label: "Right", value: right, note: "Target side." }
+          ]);
+          renderTimeline(globalTimeline);
+          timelineCaption.textContent = "Edges do not yet carry standalone year-resolved series in the current data package.";
+          renderClusterRadar([]);
+          renderList(topLinks, [], () => "");
+          renderPapers([]);
+          renderExports([
+            { label: "Open cluster network CSV", href: data.source.cluster_network_csv },
+            { label: "Open author-cluster CSV", href: data.source.author_cluster_csv },
+            { label: "Open author-journal CSV", href: data.source.author_journal_csv }
+          ]);
+          return;
+        }
+
+        const localClusters = activeClusters().slice().sort((a, b) => Number(b.count || 0) - Number(a.count || 0));
+        const localAuthors = activeAuthors().slice().sort((a, b) => Number(b.count || 0) - Number(a.count || 0));
+        const topRows = currentView === "author-network" ? localAuthors.slice(0, 10) : localClusters.slice(0, 10);
+
+        focusKicker.textContent = currentView === "atlas" ? "Lineage Atlas" : currentView === "cluster-network" ? "Cluster Network" : "Author Network";
+        focusTitle.textContent = "Geography Knowledge Atlas";
+        focusSummary.textContent = `Current view: ${currentView}. Use the command deck to focus by domain, phase, author, journal, or cluster keyword.`;
+        setFocusTiles([
+          { label: "Records", value: formatNum(data.overview.selected_count), note: "Global selected corpus." },
+          { label: "Clusters", value: localClusters.length, note: "Visible clusters under active filters." },
+          { label: "Authors", value: localAuthors.length, note: "Visible authors under active filters." },
+          { label: "Mode", value: focusMode, note: "Current interaction mode." }
+        ]);
+        renderTimeline(aggregateSeries(localClusters));
+        timelineCaption.textContent = "Aggregated timeline for the currently visible cluster set.";
+        renderClusterRadar(localClusters.slice(0, 8));
+        renderList(
+          topLinks,
+          topRows,
+          (row) => currentView === "author-network" ? `${row.author} (${formatNum(row.count)})` : `${row.label} (${formatNum(row.count)})`
+        );
+        renderPapers(localClusters.slice(0, 6).flatMap((row) => (row.sample_papers || []).slice(0, 1)));
+        renderExports([
+          { label: "Open cluster summary CSV", href: data.source.cluster_summary_csv },
+          { label: "Open cluster network CSV", href: data.source.cluster_network_csv },
+          { label: "Open author summary CSV", href: data.source.author_summary_csv },
+          { label: "Open full selection CSV", href: data.source.full_csv }
+        ]);
+      }
+
+      function refreshHighlight() {
+        const nodes = svg.querySelectorAll(".node");
+        const edges = svg.querySelectorAll(".edge");
+        nodes.forEach((node) => {
+          node.classList.remove("is-highlight", "is-dim");
+          if (!selectedNodeId) return;
+          if (node.dataset.nodeId === selectedNodeId) {
+            node.classList.add("is-highlight");
+          } else {
+            node.classList.add("is-dim");
+          }
+        });
+        edges.forEach((edge) => {
+          edge.classList.remove("is-highlight", "is-dim");
+          if (selectedNodeId) edge.classList.add("is-dim");
+        });
+      }
+
+      function refreshStage() {
+        if (currentView === "atlas") renderAtlasView();
+        else if (currentView === "cluster-network") renderClusterNetworkView();
+        else renderAuthorNetworkView();
+
+        refreshSidePanel();
+        refreshHighlight();
+      }
+    })();
+  </script>
+</body>
+</html>

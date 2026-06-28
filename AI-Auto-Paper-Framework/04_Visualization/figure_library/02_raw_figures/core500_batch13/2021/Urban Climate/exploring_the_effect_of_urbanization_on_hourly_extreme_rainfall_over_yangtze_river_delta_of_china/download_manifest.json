@@ -1,0 +1,202 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520X0006X-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr1.sml",
+        "alt":  "Fig. 1. (a) Terrain elevations (shaded in meters), river and lakes (blue), and locations of cities (black dots) in the YRD. The red dashed line is the boundary between the northern plain (31–32.5°N, average e...",
+        "width":  155,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_004_Fig._1._(a)_Terrain_elevations_(shaded_in_meters),_river_and_lak.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr2.sml",
+        "alt":  "Fig. 2. Precipitation Hovmoller diagrams averaged for latitude band (29.5°N-32.5°N) from 1500 UTC 17 June to 2000 UTC 5 July 2016: (a) CMFD, (b) CMORPH, and (c) IMERG-F. The right column is averaged ALBR on H...",
+        "width":  219,
+        "height":  142,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_005_Fig._2._Precipitation_Hovmoller_diagrams_averaged_for_latitude_b.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr3.sml",
+        "alt":  "Fig. 3. Frequency of ALBR for YRDE (29.5–32.5°N, a-c), the southern mountain (29.5–31°N, d-f), and the northern plain (31–32.5°N, g-i) with three-hourly rainfall exceeding 1 (black lines), 3 (purple lines), 5...",
+        "width":  219,
+        "height":  121,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_006_Fig._3._Frequency_of_ALBR_for_YRDE_(29.5–32.5°N,_a-c),_the_south.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr4.sml",
+        "alt":  "Fig. 4. Spatial distribution of the mean three-hourly rainfall (larger than 10mm) for each rain event during May-October from 2001 to 2018 for CMFD (top panels), CMORPH (middle panels), and IMERG-F (bottom pa...",
+        "width":  219,
+        "height":  126,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_007_Fig._4._Spatial_distribution_of_the_mean_three-hourly_rainfall_(.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr5.sml",
+        "alt":  "Fig. 5. Annual change of multivariate ENSO index (MEI) (a), extreme rainfall amounts (b) and frequency (c) during May-October from 2001 to 2018 over YRD. The red and white boxes present the strong and weak EN...",
+        "width":  217,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_008_Fig._5._Annual_change_of_multivariate_ENSO_index_(MEI)_(a),_extr.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr6.sml",
+        "alt":  "Fig. 6. Spatial distribution of mean extreme rainfall (95th percentile) amounts (a and d), frequency (b and e) during the strong-ENSO years (left panel) and weak-ENSO years (middle panel). The right panel (c ...",
+        "width":  219,
+        "height":  107,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_009_Fig._6._Spatial_distribution_of_mean_extreme_rainfall_(95th_perc.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  627,
+        "height":  662,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  722,
+        "height":  469,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  722,
+        "height":  400,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  722,
+        "height":  415,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  667,
+        "height":  504,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  723,
+        "height":  354,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  722,
+        "height":  478,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  711,
+        "height":  297,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  538,
+        "height":  295,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  711,
+        "height":  203,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_019_Fig._10.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-fx1.jpg",
+        "alt":  "Fig. A.1",
+        "width":  711,
+        "height":  613,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_020_Fig._A.1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095521000110-fx2.jpg",
+        "alt":  "Fig. A.2",
+        "width":  391,
+        "height":  299,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_021_Fig._A.2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  25,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\exploring_the_effect_of_urbanization_on_hourly_extreme_rainfall_over_yangtze_river_delta_of_china\\img_025_Feedback.bin",
+        "error":  ""
+    }
+]

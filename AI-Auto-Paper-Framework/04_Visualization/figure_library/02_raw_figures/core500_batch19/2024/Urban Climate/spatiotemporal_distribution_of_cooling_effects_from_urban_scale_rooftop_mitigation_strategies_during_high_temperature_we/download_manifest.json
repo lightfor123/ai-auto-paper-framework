@@ -1,0 +1,272 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524X00061-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr1.sml",
+        "alt":  "Fig. 1. Nested domain setting (a) and land use information for area of interest (b). The bold boundary in (b) represents the 23 wards.",
+        "width":  219,
+        "height":  75,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_004_Fig._1._Nested_domain_setting_(a)_and_land_use_information_for_a.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr2.sml",
+        "alt":  "Fig. 2. Daily maximum air temperature (a), wind rose diagrams of three observation stations, (b) Tokyo, (c) Nerima, (d) Edogawa. (For interpretation of the references to colour in this figure legend, the read...",
+        "width":  219,
+        "height":  88,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_005_Fig._2._Daily_maximum_air_temperature_(a),_wind_rose_diagrams_of.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr3.sml",
+        "alt":  "Fig. 3. Part of gridded urban canopy parameters: (a) urban fraction, (b) building plan area fraction, (c) mean building height weighted by building plan area, (d) building surface area to plan area ratio.",
+        "width":  219,
+        "height":  58,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_006_Fig._3._Part_of_gridded_urban_canopy_parameters__(a)_urban_fract.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr4.sml",
+        "alt":  "Fig. 4. Two-meter air temperature in control case (CTRL) and variations in experimental cases with different rooftop mitigation strategies (experimental case–CTRL) in the 23 wards.",
+        "width":  219,
+        "height":  145,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_007_Fig._4._Two-meter_air_temperature_in_control_case_(CTRL)_and_var.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr5.sml",
+        "alt":  "Fig. 5. Spatial distribution of 2m air temperature impact by different rooftop mitigation strategies during daytime and nighttime. (a, e) Values for the control (CTRL) case; remaining images illustrate differ...",
+        "width":  219,
+        "height":  130,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_008_Fig._5._Spatial_distribution_of_2m_air_temperature_impact_by_dif.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr6.sml",
+        "alt":  "Fig. 6. Impact of rooftop mitigation strategies on the specific humidity (a–d) and wet-bulb globe temperature (e–h) in the 23 wards.",
+        "width":  219,
+        "height":  101,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_009_Fig._6._Impact_of_rooftop_mitigation_strategies_on_the_specific_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  667,
+        "height":  229,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  533,
+        "height":  214,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  600,
+        "height":  159,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  383,
+        "height":  254,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  711,
+        "height":  421,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  711,
+        "height":  328,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  711,
+        "height":  421,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  711,
+        "height":  382,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  383,
+        "height":  281,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  721,
+        "height":  407,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_019_Fig._10.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr11.jpg",
+        "alt":  "Fig. 11",
+        "width":  711,
+        "height":  173,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_020_Fig._11.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr12.jpg",
+        "alt":  "Fig. 12",
+        "width":  535,
+        "height":  388,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_021_Fig._12.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr13.jpg",
+        "alt":  "Fig. 13",
+        "width":  535,
+        "height":  382,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_022_Fig._13.jpg",
+        "error":  ""
+    },
+    {
+        "index":  23,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-gr14.jpg",
+        "alt":  "Fig. 14",
+        "width":  562,
+        "height":  272,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_023_Fig._14.jpg",
+        "error":  ""
+    },
+    {
+        "index":  24,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-fx1.jpg",
+        "alt":  "Fig. A1",
+        "width":  727,
+        "height":  537,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_024_Fig._A1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  25,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-fx2.jpg",
+        "alt":  "Fig. B1",
+        "width":  727,
+        "height":  296,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_025_Fig._B1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  26,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-fx3.jpg",
+        "alt":  "Fig. B2",
+        "width":  714,
+        "height":  279,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_026_Fig._B2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  27,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-fx4.jpg",
+        "alt":  "Fig. C1",
+        "width":  625,
+        "height":  415,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_027_Fig._C1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  28,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095524003523-fx5.jpg",
+        "alt":  "Fig. D1",
+        "width":  536,
+        "height":  224,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_028_Fig._D1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  32,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Urban Climate\\spatiotemporal_distribution_of_cooling_effects_from_urban_scale_rooftop_mitigation_strategies_during_high_temperature_we\\img_032_Feedback.bin",
+        "error":  ""
+    }
+]

@@ -1,0 +1,86 @@
+﻿[
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr1.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 1",
+        "width":  565,
+        "height":  184,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch18\\2023\\Land Use Policy\\mapping_regional_accessibility_of_public_transport_and_services_in_support_of_spatial_planning_a_case_study_in_flanders\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr2.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 2",
+        "width":  565,
+        "height":  344,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch18\\2023\\Land Use Policy\\mapping_regional_accessibility_of_public_transport_and_services_in_support_of_spatial_planning_a_case_study_in_flanders\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr3.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 3",
+        "width":  376,
+        "height":  350,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch18\\2023\\Land Use Policy\\mapping_regional_accessibility_of_public_transport_and_services_in_support_of_spatial_planning_a_case_study_in_flanders\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr4.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 4",
+        "width":  791,
+        "height":  570,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch18\\2023\\Land Use Policy\\mapping_regional_accessibility_of_public_transport_and_services_in_support_of_spatial_planning_a_case_study_in_flanders\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr5.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr5.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 5",
+        "width":  678,
+        "height":  282,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch18\\2023\\Land Use Policy\\mapping_regional_accessibility_of_public_transport_and_services_in_support_of_spatial_planning_a_case_study_in_flanders\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr6.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr6.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 6",
+        "width":  678,
+        "height":  350,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch18\\2023\\Land Use Policy\\mapping_regional_accessibility_of_public_transport_and_services_in_support_of_spatial_planning_a_case_study_in_flanders\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr7.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837723003393-gr7.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 7",
+        "width":  791,
+        "height":  574,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch18\\2023\\Land Use Policy\\mapping_regional_accessibility_of_public_transport_and_services_in_support_of_spatial_planning_a_case_study_in_flanders\\img_016_Fig._7.jpg",
+        "error":  ""
+    }
+]

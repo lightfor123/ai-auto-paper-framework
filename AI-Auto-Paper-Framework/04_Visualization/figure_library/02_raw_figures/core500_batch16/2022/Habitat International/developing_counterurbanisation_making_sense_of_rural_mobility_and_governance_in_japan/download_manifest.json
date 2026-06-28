@@ -1,0 +1,42 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522X00064-cov200h.gif",
+        "alt":  "Habitat International",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\developing_counterurbanisation_making_sense_of_rural_mobility_and_governance_in_japan\\img_002_Habitat_International.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522000923-gr1.sml",
+        "alt":  "Fig. 1. Annual average percentage population growth for selected areas of Japan.",
+        "width":  210,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\developing_counterurbanisation_making_sense_of_rural_mobility_and_governance_in_japan\\img_004_Fig._1._Annual_average_percentage_population_growth_for_selected.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522000923-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  533,
+        "height":  416,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\developing_counterurbanisation_making_sense_of_rural_mobility_and_governance_in_japan\\img_005_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\developing_counterurbanisation_making_sense_of_rural_mobility_and_governance_in_japan\\img_009_Feedback.bin",
+        "error":  ""
+    }
+]

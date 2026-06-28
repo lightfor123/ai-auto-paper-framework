@@ -1,0 +1,262 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522X00023-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-ga1.sml",
+        "alt":  "Unlabelled figure",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_004_Unlabelled_figure.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr1.sml",
+        "alt":  "Fig. 1. Location map of the study area prepared from a true colour composite of Landsat 8 OLI bands of 14th Jan 2020.",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_005_Fig._1._Location_map_of_the_study_area_prepared_from_a_true_colo.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr2.sml",
+        "alt":  "Fig. 2. Overall methodology flowchart adapted in this study. GEE: Google Earth Engine, CART: Classification and Regression Tree, LST: Land Surface Temperature, LULC: Land Use Land Cover, UTFVI: Urban Thermal ...",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_006_Fig._2._Overall_methodology_flowchart_adapted_in_this_study._GEE.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr3.sml",
+        "alt":  "Fig. 3. Urban growth contributing factors for inputting in MOLUSCE plugin modeling tool.",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_007_Fig._3._Urban_growth_contributing_factors_for_inputting_in_MOLUS.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr4.sml",
+        "alt":  "Fig. 4. Performance evaluation of different selected algorithms of Linear Regression, SVR, Decision Tree Regression, K-Neighbour Regression, Random Forest Regression, XGB Regression and Extra Tree Regression ...",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_008_Fig._4._Performance_evaluation_of_different_selected_algorithms_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr5.sml",
+        "alt":  "Fig. 5. Typical architecture of XGB Regression model for prediction of LST.",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_009_Fig._5._Typical_architecture_of_XGB_Regression_model_for_predict.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-ga1.jpg",
+        "alt":  "Unlabelled Image",
+        "width":  346,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_010_Unlabelled_Image.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  714,
+        "height":  495,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_011_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  714,
+        "height":  516,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_012_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  663,
+        "height":  980,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_013_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  714,
+        "height":  515,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_014_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  625,
+        "height":  378,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_015_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  714,
+        "height":  464,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_016_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  580,
+        "height":  268,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_017_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  714,
+        "height":  465,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_018_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  714,
+        "height":  465,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_019_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  713,
+        "height":  274,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_020_Fig._10.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr11.jpg",
+        "alt":  "Fig. 11",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_021_Fig._11.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr12.jpg",
+        "alt":  "Fig. 12",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_022_Fig._12.jpg",
+        "error":  ""
+    },
+    {
+        "index":  23,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr13.jpg",
+        "alt":  "Fig. 13",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_023_Fig._13.jpg",
+        "error":  ""
+    },
+    {
+        "index":  24,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr14.jpg",
+        "alt":  "Fig. 14",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_024_Fig._14.jpg",
+        "error":  ""
+    },
+    {
+        "index":  25,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr15.jpg",
+        "alt":  "Fig. 15",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_025_Fig._15.jpg",
+        "error":  ""
+    },
+    {
+        "index":  26,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr16.jpg",
+        "alt":  "Fig. 16",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_026_Fig._16.jpg",
+        "error":  ""
+    },
+    {
+        "index":  27,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr17.jpg",
+        "alt":  "Fig. 17",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_027_Fig._17.jpg",
+        "error":  ""
+    },
+    {
+        "index":  28,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000347-gr18.jpg",
+        "alt":  "Fig. 18",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\machine_learning_algorithm_based_prediction_of_land_use_land_cover_and_land_surface_temperature_changes_to_characterize_\\img_028_Fig._18.jpg",
+        "error":  ""
+    }
+]

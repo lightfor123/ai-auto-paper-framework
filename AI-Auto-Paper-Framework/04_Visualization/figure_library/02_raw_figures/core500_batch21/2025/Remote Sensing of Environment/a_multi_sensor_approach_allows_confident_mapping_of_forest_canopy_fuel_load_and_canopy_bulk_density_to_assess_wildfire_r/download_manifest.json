@@ -1,0 +1,122 @@
+﻿[
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr1.sml",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr1.sml",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr1.sml",
+        "alt":  "Fig. 1. Study area. Forested Europe as defined in the FirEUrisk European fuel map (Aragoneses et al., 2023).",
+        "width":  187,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch21\\2025\\Remote Sensing of Environment\\a_multi_sensor_approach_allows_confident_mapping_of_forest_canopy_fuel_load_and_canopy_bulk_density_to_assess_wildfire_r\\img_004_Fig._1._Study_area._Forested_Europe_as_defined_in_the_FirEUrisk_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr2.sml",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr2.sml",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr2.sml",
+        "alt":  "Fig. 2. Overview of the methodology. Simplified flowchart of the steps taken in this work to map European CFL and CBD from a multi-sensor approach based on GEDI data. There are two main steps in the methodolo...",
+        "width":  219,
+        "height":  133,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch21\\2025\\Remote Sensing of Environment\\a_multi_sensor_approach_allows_confident_mapping_of_forest_canopy_fuel_load_and_canopy_bulk_density_to_assess_wildfire_r\\img_005_Fig._2._Overview_of_the_methodology._Simplified_flowchart_of_the.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr3.sml",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr3.sml",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr3.sml",
+        "alt":  "Fig. 3. Schematic representation of the approach. The figure shows the process used to isolate the energy from the canopy for a GEDI footprint, which is identified after smoothing as the area between the cano...",
+        "width":  219,
+        "height":  104,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch21\\2025\\Remote Sensing of Environment\\a_multi_sensor_approach_allows_confident_mapping_of_forest_canopy_fuel_load_and_canopy_bulk_density_to_assess_wildfire_r\\img_006_Fig._3._Schematic_representation_of_the_approach._The_figure_sho.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr4.sml",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr4.sml",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr4.sml",
+        "alt":  "Fig. 4. LANDFIRE canopy bulk density (CBD) versus GEDI estimated CBD plots for the US sites. The red line is the 1:1 line. The dashed line is the best fit linear model to the data. (For interpretation of the ...",
+        "width":  219,
+        "height":  139,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch21\\2025\\Remote Sensing of Environment\\a_multi_sensor_approach_allows_confident_mapping_of_forest_canopy_fuel_load_and_canopy_bulk_density_to_assess_wildfire_r\\img_007_Fig._4._LANDFIRE_canopy_bulk_density_(CBD)_versus_GEDI_estimated.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr5.sml",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr5.sml",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr5.sml",
+        "alt":  "Fig. 5. Observed versus predicted validation results for the random forest (RF) and k-nearest neighbours (KNN) spatial extrapolation regression models of canopy fuel load (CFL) and canopy bulk density (CBD) f...",
+        "width":  204,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch21\\2025\\Remote Sensing of Environment\\a_multi_sensor_approach_allows_confident_mapping_of_forest_canopy_fuel_load_and_canopy_bulk_density_to_assess_wildfire_r\\img_008_Fig._5._Observed_versus_predicted_validation_results_for_the_ran.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr6.sml",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr6.sml",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-gr6.sml",
+        "alt":  "Fig. 6. Final maps of forest crown parameters. The maps show the distribution of the European canopy fuel load (CFL) and canopy bulk density (CBD), together with their uncertainty.",
+        "width":  182,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch21\\2025\\Remote Sensing of Environment\\a_multi_sensor_approach_allows_confident_mapping_of_forest_canopy_fuel_load_and_canopy_bulk_density_to_assess_wildfire_r\\img_009_Fig._6._Final_maps_of_forest_crown_parameters._The_maps_show_the.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-fx4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-fx4.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-fx4.jpg",
+        "alt":  "Unlabelled Image",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch21\\2025\\Remote Sensing of Environment\\a_multi_sensor_approach_allows_confident_mapping_of_forest_canopy_fuel_load_and_canopy_bulk_density_to_assess_wildfire_r\\img_016_Unlabelled_Image.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-fx1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-fx1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-fx1.jpg",
+        "alt":  "Fig. A.1",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch21\\2025\\Remote Sensing of Environment\\a_multi_sensor_approach_allows_confident_mapping_of_forest_canopy_fuel_load_and_canopy_bulk_density_to_assess_wildfire_r\\img_017_Fig._A.1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-fx2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-fx2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-fx2.jpg",
+        "alt":  "Fig. A.2",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch21\\2025\\Remote Sensing of Environment\\a_multi_sensor_approach_allows_confident_mapping_of_forest_canopy_fuel_load_and_canopy_bulk_density_to_assess_wildfire_r\\img_018_Fig._A.2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-fx3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-fx3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425724006047-fx3.jpg",
+        "alt":  "Fig. A.3",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch21\\2025\\Remote Sensing of Environment\\a_multi_sensor_approach_allows_confident_mapping_of_forest_canopy_fuel_load_and_canopy_bulk_density_to_assess_wildfire_r\\img_019_Fig._A.3.jpg",
+        "error":  ""
+    }
+]

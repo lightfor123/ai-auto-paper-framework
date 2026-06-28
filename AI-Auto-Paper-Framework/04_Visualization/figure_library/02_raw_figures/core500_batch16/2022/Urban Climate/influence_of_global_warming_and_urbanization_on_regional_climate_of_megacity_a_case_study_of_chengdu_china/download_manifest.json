@@ -1,0 +1,152 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522X00047-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr1.sml",
+        "alt":  "Fig. 1. Maps of meteorological stations (dots) in Chengdu. Shadings indicate elevation of orography. Gray lines mark the boundary of counties.",
+        "width":  194,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_004_Fig._1._Maps_of_meteorological_stations_(dots)_in_Chengdu._Shadi.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr2.sml",
+        "alt":  "Fig. 2. The spatial distribution of land use types of Chengdu in 2002 (upper panel) and 2016 (middle panel) used in WRF-Chem experiments. The lower panel presents model domains for 9-km (d01) and 3-km (d02) g...",
+        "width":  108,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_005_Fig._2._The_spatial_distribution_of_land_use_types_of_Chengdu_in.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr3.sml",
+        "alt":  "Fig. 3. Climatology (contours) and linear trend (shadings) of observed (a) near-surface temperature, (b) relative humidity, (c) WBGT, (d) fog days and (e) precipitation based on 15 meteorological stations. Gr...",
+        "width":  183,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_006_Fig._3._Climatology_(contours)_and_linear_trend_(shadings)_of_ob.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr4.sml",
+        "alt":  "Fig. 4. Linear trend (shadings) of extreme indices: (a) TX10p, (b) TN10p, (c) TX90p, (d) TN90p, (e) R99p, and (f) WBGT95p. Gray dots indicate the area where linear trends are statistically significant at the ...",
+        "width":  179,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_007_Fig._4._Linear_trend_(shadings)_of_extreme_indices__(a)_TX10p,_(.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr5.sml",
+        "alt":  "Fig. 5. Projections of (a)-(c) near-surface air temperature, (d)-(f) precipitation and (g)-(i) near-surface relative humidity anomalies relative to the reference period 1995–2014 in the three SSP scenarios fo...",
+        "width":  219,
+        "height":  137,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_008_Fig._5._Projections_of_(a)-(c)_near-surface_air_temperature,_(d).jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr6.sml",
+        "alt":  "Fig. 6. Projections of extreme indices including (a)TX90p, (b)TN90p, (c)TX10p, (d)TN10p, (e)R99p, (f)WBGT95p relative to the reference period 1995–2014 for scenarios in historical (black), SSP1-2.6 (dark blue...",
+        "width":  180,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_009_Fig._6._Projections_of_extreme_indices_including_(a)TX90p,_(b)TN.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  706,
+        "height":  596,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  648,
+        "height":  979,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  722,
+        "height":  647,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  722,
+        "height":  661,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  722,
+        "height":  452,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  667,
+        "height":  606,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522001456-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  379,
+        "height":  535,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\influence_of_global_warming_and_urbanization_on_regional_climate_of_megacity_a_case_study_of_chengdu_china\\img_020_Feedback.bin",
+        "error":  ""
+    }
+]

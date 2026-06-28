@@ -1,0 +1,20 @@
+[
+  {
+    "year": 2024,
+    "journal": "Earth's Future",
+    "title": "Roofing Highways With Solar Panels Substantially Reduces Carbon Emissions and Traffic Losses",
+    "slug": "roofing_highways_with_solar_panels_substantially_reduces_carbon_emissions_and_traffic_losses",
+    "article_url": "https://doi.org/10.1029/2023ef003975",
+    "pdf_url": "",
+    "source_type": "html_only",
+    "source_group": "RECENT10Y_SUPPLEMENT",
+    "source_priority": "R10",
+    "selection_score": 20,
+    "primary_domain": "natural_geography",
+    "primary_domain_label": "Natural Geography",
+    "primary_subtheme": "urban_transport_mobility",
+    "primary_subtheme_label": "Urban Transport and Mobility",
+    "deconstruction_md": "",
+    "notes": "core500 figure acquisition batch. score=20; source=RECENT10Y_SUPPLEMENT; batch_index=382."
+  }
+]

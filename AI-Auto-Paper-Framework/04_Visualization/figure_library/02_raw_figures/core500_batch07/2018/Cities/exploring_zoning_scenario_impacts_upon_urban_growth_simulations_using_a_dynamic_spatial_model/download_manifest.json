@@ -1,0 +1,212 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118X00109-cov200h.gif",
+        "alt":  "Cities",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_002_Cities.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr1.sml",
+        "alt":  "Fig. 1. Location of the study area.",
+        "width":  165,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_004_Fig._1._Location_of_the_study_area..jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr2.sml",
+        "alt":  "Fig. 2. Spatial growth of urban extent in Jinan from 1996 to 2016. A–G: components of urban growth regions.",
+        "width":  170,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_005_Fig._2._Spatial_growth_of_urban_extent_in_Jinan_from_1996_to_201.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr3.sml",
+        "alt":  "Fig. 3. Road network maps for 1996, 2001, 2006, and 2011.",
+        "width":  170,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_006_Fig._3._Road_network_maps_for_1996,_2001,_2006,_and_2011..jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr4.sml",
+        "alt":  "Fig. 4. Two model input layers: slope (a) and hillshade (b).",
+        "width":  219,
+        "height":  110,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_007_Fig._4._Two_model_input_layers__slope_(a)_and_hillshade_(b)..jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr5.sml",
+        "alt":  "Fig. 5. Exclusion layers used for Scenarios S0 (a) and S1 (b). Note that pixels with the attribute value of 100 represent completely excluded areas.",
+        "width":  219,
+        "height":  107,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_008_Fig._5._Exclusion_layers_used_for_Scenarios_S0_(a)_and_S1_(b)._N.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr6.sml",
+        "alt":  "Fig. 6. Four factors used in multi-factor overlay analysis for urbanized suitability assessment.",
+        "width":  168,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_009_Fig._6._Four_factors_used_in_multi-factor_overlay_analysis_for_u.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  617,
+        "height":  613,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  530,
+        "height":  509,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  618,
+        "height":  595,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  618,
+        "height":  309,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  662,
+        "height":  325,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  617,
+        "height":  601,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  617,
+        "height":  603,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  663,
+        "height":  325,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  663,
+        "height":  326,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  617,
+        "height":  604,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_019_Fig._10.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr11.jpg",
+        "alt":  "Fig. 11",
+        "width":  535,
+        "height":  838,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_020_Fig._11.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr12.jpg",
+        "alt":  "Fig. 12",
+        "width":  535,
+        "height":  838,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_021_Fig._12.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275117314038-gr13.jpg",
+        "alt":  "Fig. 13",
+        "width":  378,
+        "height":  188,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_022_Fig._13.jpg",
+        "error":  ""
+    },
+    {
+        "index":  26,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Cities\\exploring_zoning_scenario_impacts_upon_urban_growth_simulations_using_a_dynamic_spatial_model\\img_026_Feedback.bin",
+        "error":  ""
+    }
+]

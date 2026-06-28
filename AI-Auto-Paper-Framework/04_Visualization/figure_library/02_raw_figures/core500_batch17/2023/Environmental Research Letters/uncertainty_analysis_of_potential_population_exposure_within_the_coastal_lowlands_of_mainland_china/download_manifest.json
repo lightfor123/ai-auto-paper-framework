@@ -1,0 +1,212 @@
+﻿[
+    {
+        "index":  4,
+        "src":  "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDE4LjAuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8IURPQ1RZUEUgc3ZnIFBVQkxJQyAiLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4iICJodHRwOi8vd3d3LnczLm9yZy9HcmFwaGljcy9TVkcvMS4xL0RURC9zdmcxMS5kdGQiPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAyMDYuNSAzMS44IiBlbmFibGUtYmFja2dyb3VuZD0ibmV3IDAgMCAyMDYuNSAzMS44IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPGc+Cgk8Zz4KCQk8Zz4KCQkJPHBhdGggZmlsbD0iI0NDMDAwMCIgZD0iTTAsMzAuOVY0LjJoOC4ydjI2LjdIMHoiLz4KCQkJPHBhdGggZmlsbD0iI0NDMDAwMCIgZD0iTTI0LjQsMzEuM2MtOCwwLTEyLjctNi0xMi43LTEzLjdjMC03LjgsNC42LTEzLjgsMTIuOC0xMy44YzgsMCwxMi42LDUuOCwxMi42LDEzLjUKCQkJCUMzNy4xLDI1LDMyLjYsMzEuMywyNC40LDMxLjN6IE0yNC41LDkuOGMtMy43LDAtNCw1LjMtNCw3LjljMCwyLjYsMC4zLDcuNCwzLjksNy40YzMuOCwwLDMuOS00LjksMy45LTcuNnYtMC4zCgkJCQlDMjguMywxNC43LDI4LjIsOS44LDI0LjUsOS44eiIvPgoJCTwvZz4KCQk8Zz4KCQkJPHBhdGggZmlsbD0iI0NDMDAwMCIgZD0iTTUzLjUsMjEuMmgtNC42djkuN2gtOC4zVjQuMmgxMS40YzIuOSwwLDYsMC4yLDguMywyLjFjMiwxLjYsMywzLjksMyw2LjRDNjMuMiwxOC4zLDU4LjcsMjEuMiw1My41LDIxLjIKCQkJCXogTTUxLjcsMTAuM2gtM3Y1LjJoMi44YzEuOSwwLDMuNi0wLjQsMy42LTIuNkM1NS4xLDEwLjgsNTMuNSwxMC4zLDUxLjcsMTAuM3oiLz4KCQk8L2c+CgkJPGc+CgkJCTxwYXRoIGZpbGw9IiMwMDZFQjIiIGQ9Ik03NC43LDMxLjZjLTUuMSwwLTguMi0yLjMtOS4yLTcuM2wzLjUtMC44YzAuNywzLjMsMi41LDQuOSw1LjksNC45YzIuNSwwLDUuMS0xLjQsNS4xLTQuMgoJCQkJYzAtNC42LTguMi00LjMtMTEuNS03LjJjLTEuNC0xLjItMi4yLTMtMi4yLTQuOGMwLTQuNiw0LTcuNyw4LjQtNy43YzIuMywwLDQuNiwwLjgsNi4yLDIuNWMxLjEsMS4yLDEuNSwyLjQsMS45LDRsLTMuMywwLjgKCQkJCWMtMC44LTIuNC0yLjItNC4yLTUtNC4yYy0yLjMsMC00LjQsMS40LTQuNCwzLjljMCwyLjEsMS41LDMuMSwzLjMsMy42YzQuNCwxLjQsMTAuNSwyLjUsMTAuNSw4LjRDODQsMjguOSw3OS41LDMxLjYsNzQuNywzMS42eiIKCQkJCS8+CgkJCTxwYXRoIGZpbGw9IiMwMDZFQjIiIGQ9Ik0xMDMsMjguOWMtMS42LDItNC4yLDIuNy02LjYsMi43Yy03LjYsMC05LjMtNy4yLTkuMy0xMy40YzAtNi40LDEuOC0xMy43LDkuNi0xMy43YzIuMywwLDQuNCwwLjcsNiwyLjQKCQkJCWMxLjYsMS44LDIsNCwyLjUsNi4ybC0zLjgsMC44Yy0wLjUtMy4xLTAuOS02LjItNC44LTYuMmMtMy42LDAtNC41LDMtNC45LDZjLTAuMywxLjctMC4zLDMuNC0wLjMsNS4xYzAsMy43LDAuNCw5LjUsNS40LDkuNQoJCQkJYzMuNywwLDQuMy0zLjIsNC42LTYuMmwzLjgsMC41QzEwNC44LDI1LDEwNC41LDI3LDEwMywyOC45eiIvPgoJCQk8cGF0aCBmaWxsPSIjMDA2RUIyIiBkPSJNMTA5LjcsMzAuOVY1LjJoMy44djI1LjZIMTA5Ljd6Ii8+CgkJCTxwYXRoIGZpbGw9IiMwMDZFQjIiIGQ9Ik0xMjMsMTguNXYwLjJjMCw0LjEsMC43LDkuNyw1LjksOS43YzMuMywwLDQuNC0yLjMsNS4zLTUuMWwzLjUsMC44Yy0xLjIsNC42LTQsNy41LTguOSw3LjUKCQkJCWMtNy41LDAtOS44LTYuNy05LjgtMTMuMmMwLTYuMywyLjQtMTMuOSwxMC0xMy45YzMuMiwwLDUuOCwxLjUsNy4zLDQuM2MxLjgsMy4zLDEuOCw2LDEuOSw5LjdIMTIzeiBNMTI4LjUsNy43CgkJCQljLTQsMC01LDQuNC01LjQsNy42aDEwLjdDMTMzLjgsMTEuOSwxMzIuOCw3LjcsMTI4LjUsNy43eiIvPgoJCQk8cGF0aCBmaWxsPSIjMDA2RUIyIiBkPSJNMTU2LjYsMzAuOVYxNS4xYzAtMy4yLDAuNC03LjMtNC03LjNjLTUsMC01LjUsNS42LTUuNSw5LjN2MTMuOGgtMy44VjUuMmgzLjV2NGMxLjQtMy4xLDMuMS00LjcsNi42LTQuNwoJCQkJYzIsMCw0LjEsMC43LDUuNCwyLjJjMS43LDIuMSwxLjYsNS4zLDEuNiw3Ljh2MTYuM0gxNTYuNnoiLz4KCQkJPHBhdGggZmlsbD0iIzAwNkVCMiIgZD0iTTE4MS44LDI4LjljLTEuNiwyLTQuMiwyLjctNi42LDIuN2MtNy42LDAtOS4zLTcuMi05LjMtMTMuNGMwLTYuNCwxLjgtMTMuNyw5LjYtMTMuNwoJCQkJYzIuMywwLDQuNCwwLjcsNiwyLjRjMS42LDEuOCwyLDQsMi41LDYuMmwtMy44LDAuOGMtMC41LTMuMS0wLjktNi4yLTQuOC02LjJjLTMuNiwwLTQuNSwzLTQuOSw2Yy0wLjMsMS43LTAuMywzLjQtMC4zLDUuMQoJCQkJYzAsMy43LDAuNCw5LjUsNS40LDkuNWMzLjcsMCw0LjMtMy4yLDQuNi02LjJsMy44LDAuNUMxODMuNywyNSwxODMuMywyNywxODEuOCwyOC45eiIvPgoJCQk8cGF0aCBmaWxsPSIjMDA2RUIyIiBkPSJNMTkxLjMsMTguNXYwLjJjMCw0LjEsMC43LDkuNyw1LjksOS43YzMuMywwLDQuNC0yLjMsNS4zLTUuMWwzLjUsMC44Yy0xLjIsNC42LTQsNy41LTguOSw3LjUKCQkJCWMtNy41LDAtOS44LTYuNy05LjgtMTMuMmMwLTYuMywyLjQtMTMuOSwxMC0xMy45YzMuMiwwLDUuOCwxLjUsNy4zLDQuM2MxLjgsMy4zLDEuOCw2LDEuOSw5LjdIMTkxLjN6IE0xOTYuOCw3LjcKCQkJCWMtNCwwLTUsNC40LTUuNCw3LjZoMTAuN0MyMDIuMSwxMS45LDIwMSw3LjcsMTk2LjgsNy43eiIvPgoJCTwvZz4KCTwvZz4KCTxyZWN0IHg9IjEwOS43IiB5PSIwLjIiIGZpbGw9IiMwMDZFQjIiIHdpZHRoPSIzLjgiIGhlaWdodD0iMy40Ii8+CjwvZz4KPC9zdmc+Cg==",
+        "alt":  "",
+        "width":  300,
+        "height":  46,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_004_image.svg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://cms.iopscience.org/4279d0f3-1f32-11ef-9a9e-5b54854342ba/ERL%20graphic%20iopscience_header.png?guest=true",
+        "alt":  "ERL graphic iopscience_header.png",
+        "width":  500,
+        "height":  75,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_005_ERL_graphic_iopscience_header.png.png",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://cms.iopscience.org/4dff58b4-01e3-11f1-ba12-b96edfab2602/20th0ERL-banner.png?guest=true",
+        "alt":  "20th0ERL-banner.png, find out more.",
+        "width":  249,
+        "height":  56,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_008_20th0ERL-banner.png,_find_out_more..png",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://badge.dimensions.ai/badge?count=6",
+        "alt":  "6 total citations on Dimensions.",
+        "width":  120,
+        "height":  120,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_010_6_total_citations_on_Dimensions..bin",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "data:image/svg+xml;base64,PHN2ZyBpZD0iQ29sb3VyUmVjdHR4dDI5Nng2NCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgdmlld0JveD0iMCAwIDI5NiA2NCI+PGRlZnM+PHN0eWxlPi5jbHMtMXtzdHJva2U6Izk0OGY4ZjtzdHJva2UtbWl0ZXJsaW1pdDoxMDtzdHJva2Utd2lkdGg6MC43NXB4O2ZpbGw6dXJsKCNsaW5lYXItZ3JhZGllbnQpO30uY2xzLTJ7ZmlsbDojNTM1MzUzO30uY2xzLTN7ZmlsbDojYzcyOTE0O30uY2xzLTR7ZmlsbDojZWYzMzQwO30uY2xzLTV7ZmlsbDojM2ViMWM4O30uY2xzLTZ7ZmlsbDojZmZjNzJjO308L3N0eWxlPjxsaW5lYXJHcmFkaWVudCBpZD0ibGluZWFyLWdyYWRpZW50IiB4MT0iMTQ4IiB5MT0iMTAuMzMiIHgyPSIxNDgiIHkyPSI1OS44MiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2M0YzRjNCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjx0aXRsZT5DUk9TU01BUktfbG9nb180PC90aXRsZT48cmVjdCBjbGFzcz0iY2xzLTEiIHg9IjQiIHk9IjQiIHdpZHRoPSIyODgiIGhlaWdodD0iNTYiIHJ4PSIyIiByeT0iMiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTgzLjMsMjYuNThhNi40LDYuNCwwLDAsMC0uNTUtMS40MywzLjkyLDMuOTIsMCwwLDAtMi4xOS0xLjg2QTUuMSw1LjEsMCwwLDAsNzguODUsMjNhNSw1LDAsMCwwLTIuNDYuNTgsNC44Myw0LjgzLDAsMCwwLTEuNjksMS41NCw2LjkyLDYuOTIsMCwwLDAtMSwyLjE5LDEwLjE2LDEwLjE2LDAsMCwwLDAsNSw2LjkyLDYuOTIsMCwwLDAsMSwyLjE5QTQuODMsNC44MywwLDAsMCw3Ni4zOSwzNmE1LDUsMCwwLDAsMi40Ni41OCw0LjQ0LDQuNDQsMCwwLDAsMS44NS0uMzYsNC4xMiw0LjEyLDAsMCwwLDEuMzgtMSw0LjcsNC43LDAsMCwwLC45LTEuNDlBNy4xLDcuMSwwLDAsMCw4My40LDMyaDNhOC40Niw4LjQ2LDAsMCwxLS42OSwyLjkyLDcuMTgsNy4xOCwwLDAsMS0xLjU5LDIuMjksNyw3LDAsMCwxLTIuMzUsMS40OSw4LjE0LDguMTQsMCwwLDEtMywuNTIsOC40Myw4LjQzLDAsMCwxLTMuNTktLjc0LDcuODgsNy44OCwwLDAsMS0yLjY5LTIsOSw5LDAsMCwxLTEuNjktMywxMS40MSwxMS40MSwwLDAsMSwwLTcuMjMsOSw5LDAsMCwxLDEuNjktMyw4LDgsMCwwLDEsMi42OS0yLDguMyw4LjMsMCwwLDEsMy41OS0uNzUsOS40NCw5LjQ0LDAsMCwxLDIuODMuNDFBNy4zLDcuMywwLDAsMSw4NCwyMi4wOSw2LjIzLDYuMjMsMCwwLDEsODUuNjUsMjRhNi42Niw2LjY2LDAsMCwxLC43OCwyLjU4SDgzLjNaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNODguOSwyMC45aDIuODV2Ni42M0g5MS44YTQuMTUsNC4xNSwwLDAsMSwxLjU2LTEuNDYsNC42MSw0LjYxLDAsMCwxLDIuMzEtLjU5QTQuODMsNC44MywwLDAsMSw5OSwyNi41OGE0LjIxLDQuMjEsMCwwLDEsMS4yMiwzLjN2OC44OEg5Ny40VjMwLjYzYTMuNTEsMy41MSwwLDAsMC0uNjUtMi4yMSwyLjM2LDIuMzYsMCwwLDAtMS44Ny0uNjksMy4xLDMuMSwwLDAsMC0xLjMuMjYsMi44MiwyLjgyLDAsMCwwLTEsLjczQTMuNDEsMy40MSwwLDAsMCw5MiwyOS44YTMuODgsMy44OCwwLDAsMC0uMjMsMS4zM3Y3LjYzSDg4LjlWMjAuOVoiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik0xMDUuNDcsMzNhNSw1LDAsMCwwLC4yMSwxLjQ1LDMuNTYsMy41NiwwLDAsMCwuNjQsMS4yMywzLjA4LDMuMDgsMCwwLDAsMS4wOC44NCwzLjU0LDMuNTQsMCwwLDAsMS41NS4zMSwzLjQzLDMuNDMsMCwwLDAsMi0uNTQsMy4xOCwzLjE4LDAsMCwwLDEuMTQtMS42MWgyLjdBNS4zNSw1LjM1LDAsMCwxLDExMi43LDM4YTUuNzIsNS43MiwwLDAsMS0xLjc0Ljg1LDcsNywwLDAsMS0yLC4yOSw2Ljg1LDYuODUsMCwwLDEtMi43LS41LDUuNTgsNS41OCwwLDAsMS0yLTEuNEE1Ljk0LDUuOTQsMCwwLDEsMTAzLDM1YTguNzUsOC43NSwwLDAsMS0uNDEtMi43NSw3Ljc3LDcuNzcsMCwwLDEsLjQ0LTIuNjEsNi42Nyw2LjY3LDAsMCwxLDEuMjUtMi4xNyw1Ljg2LDUuODYsMCwwLDEsNC41Ni0yLDUuNzksNS43OSwwLDAsMSwyLjc0LjY0LDYsNiwwLDAsMSwyLDEuNjksNi44Myw2LjgzLDAsMCwxLDEuMTYsMi40MUE3LjM4LDcuMzgsMCwwLDEsMTE1LDMzaC05LjVabTYuNjUtMS44N2E0LjYsNC42LDAsMCwwLS4yOS0xLjMsMy40OCwzLjQ4LDAsMCwwLS42NS0xLjA5LDMuMjIsMy4yMiwwLDAsMC0xLS43NSwzLDMsMCwwLDAtMS4zMS0uMjksMy40MywzLjQzLDAsMCwwLTEuMzYuMjYsMy4xMSwzLjExLDAsMCwwLTEsLjczLDMuNTksMy41OSwwLDAsMC0uNywxLjA5LDMuOCwzLjgsMCwwLDAtLjI5LDEuMzVoNi42NVoiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik0xMjUuODgsMzAuMTVhMi42NywyLjY3LDAsMCwwLTEtMS44MSwzLjE0LDMuMTQsMCwwLDAtMi0uNjEsNC4xLDQuMSwwLDAsMC0xLjE4LjE5LDIuNzksMi43OSwwLDAsMC0xLjE1LjcsMy45MiwzLjkyLDAsMCwwLS44NywxLjQzLDYuNzgsNi43OCwwLDAsMC0uMzUsMi4zOSw3LDcsMCwwLDAsLjE5LDEuNiw0LjM2LDQuMzYsMCwwLDAsLjYsMS40MywzLjI0LDMuMjQsMCwwLDAsMS4wNiwxLDMsMywwLDAsMCwxLjU4LjM5LDIuODcsMi44NywwLDAsMCwyLjA2LS43NywzLjYsMy42LDAsMCwwLDEtMi4xOGgyLjg1YTYuMjYsNi4yNiwwLDAsMS0xLjkxLDMuODYsNS44Myw1LjgzLDAsMCwxLTQsMS4zNCw2LjYxLDYuNjEsMCwwLDEtMi42OS0uNTEsNS42OSw1LjY5LDAsMCwxLTItMS40LDYsNiwwLDAsMS0xLjIxLTIuMTEsOC4yNyw4LjI3LDAsMCwxLS40MS0yLjY1LDksOSwwLDAsMSwuNC0yLjcyLDYuMjMsNi4yMywwLDAsMSwxLjItMi4yMSw1LjYxLDUuNjEsMCwwLDEsMi0xLjQ3LDYuNyw2LjcsMCwwLDEsMi43OS0uNTQsNy44LDcuOCwwLDAsMSwyLjE0LjI5LDUuNjMsNS42MywwLDAsMSwxLjguODYsNC41OCw0LjU4LDAsMCwxLDEuMjksMS40NSw1LDUsMCwwLDEsLjYsMi4wN2gtMi44NVoiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik0xMzEuMTMsMjAuOUgxMzRWMzFsNS4xNS01LjIyaDMuNWwtNSw0Ljc1LDUuNDIsOC4xN2gtMy40N2wtNC02LjI3TDEzNCwzNC4xM3Y0LjYzaC0yLjg1VjIwLjlaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTUwLjE1LDI1LjgzaDIuMTNWMjQuNzVhNS41MSw1LjUxLDAsMCwxLC4zLTIsMi44MSwyLjgxLDAsMCwxLC44LTEuMTgsMi42MywyLjYzLDAsMCwxLDEuMTQtLjU1LDYuMzQsNi4zNCwwLDAsMSwxLjM0LS4xNCw4LjE2LDguMTYsMCwwLDEsMiwuMThWMjMuM2E0LjEsNC4xLDAsMCwwLS41OS0wLjExLDYuMzMsNi4zMywwLDAsMC0uNzQsMCwxLjc0LDEuNzQsMCwwLDAtMSwuMjcsMS4yMSwxLjIxLDAsMCwwLS40MSwxLjA4djEuMzNoMi40MlYyOGgtMi40MnYxMC44aC0yLjg1VjI4aC0yLjEyVjI1LjgzWiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTE2NS4yMywzOS4xYTcsNywwLDAsMS0yLjc2LS41MSw1Ljg4LDUuODgsMCwwLDEtMi0xLjQxQTYsNiwwLDAsMSwxNTkuMTQsMzVhOC43OCw4Ljc4LDAsMCwxLDAtNS40OCw2LDYsMCwwLDEsMS4yNy0yLjE1LDUuODksNS44OSwwLDAsMSwyLTEuNDFBNy43MSw3LjcxLDAsMCwxLDE2OCwyNmE1Ljg5LDUuODksMCwwLDEsMiwxLjQxLDYsNiwwLDAsMSwxLjI4LDIuMTUsOC43OCw4Ljc4LDAsMCwxLDAsNS40OEE2LDYsMCwwLDEsMTcwLDM3LjE3YTUuODgsNS44OCwwLDAsMS0yLDEuNDFBNyw3LDAsMCwxLDE2NS4yMywzOS4xWm0wLTIuMjVhMy4yNywzLjI3LDAsMCwwLDEuNjUtLjRBMy40OCwzLjQ4LDAsMCwwLDE2OCwzNS40YTQuNTYsNC41NiwwLDAsMCwuNjYtMS40Niw2LjU4LDYuNTgsMCwwLDAsMC0zLjMxLDQuNDEsNC40MSwwLDAsMC0uNjYtMS40NiwzLjUzLDMuNTMsMCwwLDAtMS4xNS0xLDMuNiwzLjYsMCwwLDAtMy4zLDAsMy41MywzLjUzLDAsMCwwLTEuMTUsMSw0LjQsNC40LDAsMCwwLS42NiwxLjQ2LDYuNTUsNi41NSwwLDAsMCwwLDMuMzEsNC41Niw0LjU2LDAsMCwwLC42NiwxLjQ2LDMuNDcsMy40NywwLDAsMCwxLjE1LDEuMDVBMy4yNiwzLjI2LDAsMCwwLDE2NS4yMywzNi44NVoiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik0xNzQuMTMsMjUuODNoMi42N3YyLjVoMGEyLjksMi45LDAsMCwxLC40OS0xLDQuNzQsNC43NCwwLDAsMSwuODgtMC45MSw0LjQsNC40LDAsMCwxLDEuMTQtLjY2LDMuNDEsMy40MSwwLDAsMSwxLjI4LS4yNSw2LjIxLDYuMjEsMCwwLDEsLjY5LDBsMC4zOSwwVjI4LjNsLTAuNjEtLjA5YTUuMTgsNS4xOCwwLDAsMC0uNjEsMCwzLjI4LDMuMjgsMCwwLDAtMS4zNi4yOSwzLjEzLDMuMTMsMCwwLDAtMS4xMS44NSw0LjE3LDQuMTcsMCwwLDAtLjc1LDEuMzksNiw2LDAsMCwwLS4yOCwxLjl2Ni4xNWgtMi44NVYyNS44M1oiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik0yMDEuMjIsMzguNzVoLTIuOFYzN2gwYTMuOTEsMy45MSwwLDAsMS0xLjU2LDEuNTYsNC4yNSw0LjI1LDAsMCwxLTIuMTEuNTlBNC43NCw0Ljc0LDAsMCwxLDE5MSwzNy44NCw1LjU0LDUuNTQsMCwwLDEsMTg5Ljg4LDM0di04LjJoMi44NXY3LjkyYTMuNSwzLjUsMCwwLDAsLjY1LDIuNCwyLjM3LDIuMzcsMCwwLDAsMS44My43LDMuNiwzLjYsMCwwLDAsMS41LS4yNywyLjY2LDIuNjYsMCwwLDAsMS0uNzQsMi44NCwyLjg0LDAsMCwwLC41NC0xLjExLDUuOCw1LjgsMCwwLDAsLjE2LTEuNHYtNy41aDIuODVWMzguNzVaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMjA0LjMsMjUuODNIMjA3djEuNzVoMEEzLjUyLDMuNTIsMCwwLDEsMjA4LjcyLDI2YTUuNTcsNS41NywwLDAsMSwyLjMzLS40OSw2LjE3LDYuMTcsMCwwLDEsMi42Ni41NCw1LjI1LDUuMjUsMCwwLDEsMS44OSwxLjQ3LDYuNDEsNi40MSwwLDAsMSwxLjEzLDIuMTksOS4yNyw5LjI3LDAsMCwxLC4zOCwyLjY4LDkuNDQsOS40NCwwLDAsMS0uMzQsMi41Miw2LjU2LDYuNTYsMCwwLDEtMSwyLjE2LDUsNSwwLDAsMS00LjIxLDIuMDYsNyw3LDAsMCwxLTEuMjUtLjExLDUuMzksNS4zOSwwLDAsMS0xLjItLjM2QTQuNzMsNC43MywwLDAsMSwyMDgsMzhhMy41NSwzLjU1LDAsMCwxLS44MS0wLjkxaDB2Ni40NUgyMDQuM1YyNS44M1ptMTAsNi40N2E2LjQxLDYuNDEsMCwwLDAtLjIzLTEuNyw0LjYsNC42LDAsMCwwLS42Ny0xLjQ2LDMuNDgsMy40OCwwLDAsMC0xLjEyLTEsMy4wNiwzLjA2LDAsMCwwLTEuNTUtLjM5QTMuMTQsMy4xNCwwLDAsMCwyMDgsMjksNS41Miw1LjUyLDAsMCwwLDIwNywzMi4zYTYuNjIsNi42MiwwLDAsMCwuMjQsMS44MSw0LjA2LDQuMDYsMCwwLDAsLjcxLDEuNDQsMy41NSwzLjU1LDAsMCwwLDEuMTQsMSwzLjI0LDMuMjQsMCwwLDAsMS41NC4zNSwzLjE4LDMuMTgsMCwwLDAsMS42NS0uNCwzLjQ5LDMuNDksMCwwLDAsMS4xMS0xLDQuMjIsNC4yMiwwLDAsMCwuNjMtMS40NUE3LjM3LDcuMzcsMCwwLDAsMjE0LjI1LDMyLjNaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMjMxLjY3LDM4Ljc1SDIyOVYzN2gwYTMuMzgsMy4zOCwwLDAsMS0xLjY3LDEuNjEsNS42Nyw1LjY3LDAsMCwxLTIuMzMuNDksNi4xNyw2LjE3LDAsMCwxLTIuNjYtLjU0LDUuMzEsNS4zMSwwLDAsMS0xLjg5LTEuNDYsNi4yNiw2LjI2LDAsMCwxLTEuMTItMi4xOSw5LjQ4LDkuNDgsMCwwLDEtLjM3LTIuNzEsOC42OCw4LjY4LDAsMCwxLC40Ny0zLDYuMDYsNi4wNiwwLDAsMSwxLjI2LTIuMSw0Ljg5LDQuODksMCwwLDEsMS44LTEuMjEsNS43NCw1Ljc0LDAsMCwxLDIuMDYtLjM5LDYuOTQsNi45NCwwLDAsMSwxLjIzLjExLDUuNDQsNS40NCwwLDAsMSwxLjIuMzYsNC43NCw0Ljc0LDAsMCwxLDEuMDYuNjQsMy41NiwzLjU2LDAsMCwxLC44MS45MWgwVjIwLjloMi44NVYzOC43NVptLTEwLTYuMzNhNi4zLDYuMywwLDAsMCwuMjEsMS42Myw0LjQ0LDQuNDQsMCwwLDAsLjY1LDEuNDMsMy4yOCwzLjI4LDAsMCwwLDEuMTEsMSwzLjI0LDMuMjQsMCwwLDAsMS42LjM4LDMuMiwzLjIsMCwwLDAsMS42NC0uNCwzLjQsMy40LDAsMCwwLDEuMTMtMS4wNSw0Ljc4LDQuNzgsMCwwLDAsLjY1LTEuNDYsNi41OSw2LjU5LDAsMCwwLC4yMS0xLjY2LDUuMjMsNS4yMywwLDAsMC0xLTMuMzUsMy4xNywzLjE3LDAsMCwwLTIuNjEtMS4yLDMuMjMsMy4yMywwLDAsMC0xLjY5LjQxLDMuNDgsMy40OCwwLDAsMC0xLjEyLDEuMDcsNC40OCw0LjQ4LDAsMCwwLS42MiwxLjVBNy44Miw3LjgyLDAsMCwwLDIyMS43MiwzMi40MloiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik0yNDUuNiwzNS44OGExLjUxLDEuNTEsMCwwLDAsLjE0Ljc1LDAuNTgsMC41OCwwLDAsMCwuNTQuMjNoMC4zYTEuODYsMS44NiwwLDAsMCwuNC0wLjA1djJsLTAuMzkuMTFMMjQ2LjEsMzlsLTAuNS4wOC0wLjQyLDBhMi43NSwyLjc1LDAsMCwxLTEuNDUtLjM1LDEuNzQsMS43NCwwLDAsMS0uNzUtMS4yMyw1LDUsMCwwLDEtMi4wOSwxLjIsOC4yMiw4LjIyLDAsMCwxLTIuMzkuMzgsNS44Niw1Ljg2LDAsMCwxLTEuNjctLjI0LDQuMzksNC4zOSwwLDAsMS0xLjQxLS43LDMuMzUsMy4zNSwwLDAsMS0xLTEuMTgsMy42MiwzLjYyLDAsMCwxLS4zNi0xLjY2LDMuODQsMy44NCwwLDAsMSwuNDQtMiwzLjI0LDMuMjQsMCwwLDEsMS4xNS0xLjE3LDUuMTksNS4xOSwwLDAsMSwxLjYtLjYxcTAuODktLjE5LDEuNzktMC4yOWExNC43NywxNC43NywwLDAsMSwxLjQ3LS4yMSw2LjksNi45LDAsMCwwLDEuMjQtLjIxLDEuOSwxLjksMCwwLDAsLjg1LTAuNDYsMS4yOCwxLjI4LDAsMCwwLC4zMS0wLjk0LDEuNDYsMS40NiwwLDAsMC0uMjYtMC45QTEuNzYsMS43NiwwLDAsMCwyNDIsMjhhMi44MSwyLjgxLDAsMCwwLS44Ni0wLjI1LDYuOTQsNi45NCwwLDAsMC0uOS0wLjA2LDMuNTgsMy41OCwwLDAsMC0yLC41LDIsMiwwLDAsMC0uODcsMS41NWgtMi44NWE0LjI5LDQuMjksMCwwLDEsLjYtMi4wNyw0LjE0LDQuMTQsMCwwLDEsMS4zNC0xLjMzLDUuNDgsNS40OCwwLDAsMSwxLjg0LS43LDExLDExLDAsMCwxLDIuMS0uMiw4Ljg5LDguODksMCwwLDEsMS44OC4yLDUuMzQsNS4zNCwwLDAsMSwxLjY2LjY1LDMuNiwzLjYsMCwwLDEsMS4xOSwxLjE2LDMuMTksMy4xOSwwLDAsMSwuNDUsMS43NHY2LjY1Wm0tMi44NS0zLjZhMy40NSwzLjQ1LDAsMCwxLTEuNi41MXEtMSwuMDktMS45LjI2YTYuMTIsNi4xMiwwLDAsMC0uODcuMjEsMi42NSwyLjY1LDAsMCwwLS43NS4zOCwxLjY0LDEuNjQsMCwwLDAtLjUxLjYzLDIuMTQsMi4xNCwwLDAsMC0uMTkuOTQsMS4xOSwxLjE5LDAsMCwwLC4yNy44LDIsMiwwLDAsMCwuNjYuNTEsMywzLDAsMCwwLC44NS4yNiw1LjI1LDUuMjUsMCwwLDAsLjg0LjA4LDQuNjMsNC42MywwLDAsMCwxLS4xMiwzLjQyLDMuNDIsMCwwLDAsMS0uNDMsMi43MywyLjczLDAsMCwwLC44MS0wLjc2LDEuOTMsMS45MywwLDAsMCwuMzItMS4xNFYzMi4yN1oiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik0yNDcuMzcsMjUuODNoMi4xNVYyMmgyLjg1djMuODhoMi41OFYyOGgtMi41OHY2LjlhNyw3LDAsMCwwLDAsLjc3LDEuMzQsMS4zNCwwLDAsMCwuMTcuNTUsMC44NCwwLjg0LDAsMCwwLC40MS4zNCwyLDIsMCwwLDAsLjc1LjExaDAuNmEyLjkzLDIuOTMsMCwwLDAsLjYtMC4wOXYyLjJsLTAuOTMuMWE4LjQsOC40LDAsMCwxLS45MiwwLDYuMzMsNi4zMywwLDAsMS0xLjgxLS4yMSwyLjQyLDIuNDIsMCwwLDEtMS4wOC0uNjIsMi4xNSwyLjE1LDAsMCwxLS41Mi0xLDcuNzgsNy43OCwwLDAsMS0uMTYtMS40MlYyOGgtMi4xNVYyNS44M1oiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik0yNTkuMjIsMzNhNSw1LDAsMCwwLC4yMSwxLjQ1LDMuNTYsMy41NiwwLDAsMCwuNjQsMS4yMywzLjA4LDMuMDgsMCwwLDAsMS4wOC44NCwzLjU0LDMuNTQsMCwwLDAsMS41NS4zMSwzLjQzLDMuNDMsMCwwLDAsMi0uNTQsMy4xOCwzLjE4LDAsMCwwLDEuMTQtMS42MWgyLjdhNS4zNSw1LjM1LDAsMCwxLTIuMSwzLjI2LDUuNzIsNS43MiwwLDAsMS0xLjc0Ljg1LDcsNywwLDAsMS0yLC4yOSw2Ljg1LDYuODUsMCwwLDEtMi43LS41LDUuNTgsNS41OCwwLDAsMS0yLTEuNEE1Ljk0LDUuOTQsMCwwLDEsMjU2Ljc5LDM1YTguNzUsOC43NSwwLDAsMS0uNDEtMi43NSw3Ljc3LDcuNzcsMCwwLDEsLjQ0LTIuNjEsNi42Nyw2LjY3LDAsMCwxLDEuMjUtMi4xNyw1Ljg2LDUuODYsMCwwLDEsNC41Ni0yLDUuNzksNS43OSwwLDAsMSwyLjc0LjY0LDYsNiwwLDAsMSwyLDEuNjksNi44Myw2LjgzLDAsMCwxLDEuMTYsMi40MSw3LjM4LDcuMzgsMCwwLDEsLjE5LDIuODFoLTkuNVptNi42NS0xLjg3YTQuNiw0LjYsMCwwLDAtLjI5LTEuMywzLjQ4LDMuNDgsMCwwLDAtLjY1LTEuMDksMy4yMiwzLjIyLDAsMCwwLTEtLjc1LDMsMywwLDAsMC0xLjMxLS4yOSwzLjQzLDMuNDMsMCwwLDAtMS4zNi4yNiwzLjExLDMuMTEsMCwwLDAtMSwuNzMsMy41OSwzLjU5LDAsMCwwLS43LDEuMDksMy44LDMuOCwwLDAsMC0uMjksMS4zNWg2LjY1WiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTI3MywzNC42YTIuMTUsMi4xNSwwLDAsMCwuOTUsMS43NSwzLjc0LDMuNzQsMCwwLDAsMiwuNSw3LjY2LDcuNjYsMCwwLDAsLjkxLTAuMDYsMy45NCwzLjk0LDAsMCwwLDEtLjI0LDEuOCwxLjgsMCwwLDAsLjc0LTAuNTEsMS4yMywxLjIzLDAsMCwwLC4yNi0wLjg5LDEuMjYsMS4yNiwwLDAsMC0uNC0wLjksMi43OCwyLjc4LDAsMCwwLTEtLjU2LDkuMzIsOS4zMiwwLDAsMC0xLjM0LS4zNkwyNzQuNjIsMzNhMTQuMjIsMTQuMjIsMCwwLDEtMS41NC0uNDIsNC45NCw0Ljk0LDAsMCwxLTEuMzMtLjY4LDMuMTIsMy4xMiwwLDAsMS0uOTQtMS4wOSwzLjQ3LDMuNDcsMCwwLDEtLjM1LTEuNjQsMi45NCwyLjk0LDAsMCwxLC41MS0xLjc2LDMuOTEsMy45MSwwLDAsMSwxLjMtMS4xNSw1LjY2LDUuNjYsMCwwLDEsMS43NS0uNjEsMTAuMzIsMTAuMzIsMCwwLDEsMS44NC0uMTcsOC40Miw4LjQyLDAsMCwxLDEuOTEuMjEsNS4xOSw1LjE5LDAsMCwxLDEuNjUuNjksNCw0LDAsMCwxLDEuMjMsMS4yNCw0LjI5LDQuMjksMCwwLDEsLjYxLDEuODRoLTNhMS43OCwxLjc4LDAsMCwwLS45NC0xLjM3LDMuODksMy44OSwwLDAsMC0xLjY5LS4zNSw2LjA3LDYuMDcsMCwwLDAtLjcxLDAsMy4zNCwzLjM0LDAsMCwwLS43OC4xOSwxLjY0LDEuNjQsMCwwLDAtLjYxLjQsMSwxLDAsMCwwLS4yNS42OSwxLjA5LDEuMDksMCwwLDAsLjM2Ljg1LDIuODcsMi44NywwLDAsMCwxLC41NCw5LjI5LDkuMjksMCwwLDAsMS4zNC4zNmwxLjU1LDAuMzNxMC43NywwLjE4LDEuNTMuNDJhNC45Myw0LjkzLDAsMCwxLDEuMzQuNjgsMy4yOSwzLjI5LDAsMCwxLDEsMS4wNywzLjI1LDMuMjUsMCwwLDEsLjM2LDEuNiwzLjQ4LDMuNDgsMCwwLDEtLjUyLDIsNC4xNSw0LjE1LDAsMCwxLTEuMzYsMS4zLDYuMTksNi4xOSwwLDAsMS0xLjg2LjczLDkuNDMsOS40MywwLDAsMS0yLC4yMyw4LjgyLDguODIsMCwwLDEtMi4yNi0uMjcsNS4yNyw1LjI3LDAsMCwxLTEuOC0uODQsNCw0LDAsMCwxLTEuMi0xLjQsNC40NSw0LjQ1LDAsMCwxLS40Ni0ySDI3M1oiLz48cG9seWdvbiBjbGFzcz0iY2xzLTMiIHBvaW50cz0iMjQuOTQgNDEuNzQgNDMuMDYgMjkuNjYgNDMuMDYgMTUuMTYgMjQuOTQgMTUuMTYgMjQuOTQgNDEuNzQiLz48cG9seWdvbiBjbGFzcz0iY2xzLTQiIHBvaW50cz0iNDMuMDYgNDEuNzQgMjQuOTQgMjkuNjYgMjQuOTQgMTUuMTYgNDMuMDYgMTUuMTYgNDMuMDYgNDEuNzQiLz48cGF0aCBjbGFzcz0iY2xzLTUiIGQ9Ik0zNCwxMkEyMCwyMCwwLDEsMCw1NCwzMiwyMCwyMCwwLDAsMCwzNCwxMlptMCwzNS4xQTE1LjEsMTUuMSwwLDEsMSw0OS4xLDMyLDE1LjEsMTUuMSwwLDAsMSwzNCw0Ny4xWiIvPjxwYXRoIGNsYXNzPSJjbHMtNiIgZD0iTTQ1LjA5LDQyLjIzQTE1LjA5LDE1LjA5LDAsMCwxLDIwLDI2LjM4TDE1LjgsMjMuNzRBMjAsMjAsMCwwLDAsNDkuMjksNDQuODhaIi8+PC9zdmc+",
+        "alt":  "Check for updates using Crossmark",
+        "width":  300,
+        "height":  65,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_011_Check_for_updates_using_Crossmark.svg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "Equation (1)",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_013_Equation_(1).png",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "Figure 1. Refer to the following caption and surrounding text.",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_014_Figure_1._Refer_to_the_following_caption_and_surrounding_text..png",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "Equation (2)",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_015_Equation_(2).png",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "Equation (3)",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_016_Equation_(3).png",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "Figure 2. Refer to the following caption and surrounding text.",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_017_Figure_2._Refer_to_the_following_caption_and_surrounding_text..png",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "Equation (4)",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_018_Equation_(4).png",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "$n$",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_019_$n$.png",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "${x_i}$",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_020_${x_i}$.png",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "$\\bar x$",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_021_$_bar_x$.png",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "Figure 3. Refer to the following caption and surrounding text.",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_022_Figure_3._Refer_to_the_following_caption_and_surrounding_text..png",
+        "error":  ""
+    },
+    {
+        "index":  23,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "Figure 4. Refer to the following caption and surrounding text.",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_023_Figure_4._Refer_to_the_following_caption_and_surrounding_text..png",
+        "error":  ""
+    },
+    {
+        "index":  24,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "Figure 5. Refer to the following caption and surrounding text.",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_024_Figure_5._Refer_to_the_following_caption_and_surrounding_text..png",
+        "error":  ""
+    },
+    {
+        "index":  25,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "Figure 6. Refer to the following caption and surrounding text.",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_025_Figure_6._Refer_to_the_following_caption_and_surrounding_text..png",
+        "error":  ""
+    },
+    {
+        "index":  26,
+        "src":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+        "alt":  "Figure 7. Refer to the following caption and surrounding text.",
+        "width":  1,
+        "height":  1,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_026_Figure_7._Refer_to_the_following_caption_and_surrounding_text..png",
+        "error":  ""
+    },
+    {
+        "index":  27,
+        "src":  "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjEuNjE4IiBoZWlnaHQ9IjIzIiB2aWV3Qm94PSIwIDAgMTYxLjYxOCAyMyI+PGRlZnM+PHN0eWxlPi5hLC5je2ZpbGw6Izk0NjBhNDt9LmEsLmJ7ZmlsbC1ydWxlOmV2ZW5vZGQ7fTwvc3R5bGU+PC9kZWZzPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgLTEwLjgpIj48cGF0aCBjbGFzcz0iYSIgZD0iTTIyOC42NjksMjRWMjAuOTU5YTMuMDQ2LDMuMDQ2LDAsMCwwLS4zOC0xLjQyNiwyLjgxMywyLjgxMywwLDAsMC0yLjY2MS0xLjljLTIuNjYxLDAtMi45NDYsMy4zMjYtMi45NDYsNS4zMjIsMCwyLjA5MS4yMzgsNS41MTIsMy4wODksNS41MTJhMi42NTMsMi42NTMsMCwwLDAsMS43NTgtLjYxOEMyMjguNjY5LDI2LjksMjI4LjY2OSwyNS40MjYsMjI4LjY2OSwyNFptMiw1Ljg0NWgtMS44MDZ2LTEuOUEzLjgyOSwzLjgyOSwwLDAsMSwyMjUuMiwzMC4xM2MtMy44LDAtNC44LTMuOC00LjgtNi45MzgsMC0zLjA4OSwxLjA0NS03LjI3MSw0Ljg0Ny03LjI3MWEzLjQ2NSwzLjQ2NSwwLDAsMSwzLjQyMiwyLjEzOFYxMi41aDJWMjkuODQ1WiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTExNS42NjQgLTAuODkyKSIvPjxwYXRoIGNsYXNzPSJiIiBkPSJNMTAuOTc3LDI2Ljc5MWMwLTIuOC0uNzYtNi44OTEtNC4zNzItNi44OTEtMS42MTYsMC0yLjMyOS45NS0zLjA4OSwyLjIzM1YyMC4wOUgwVjM4LjMzOEgzLjc1NFYzMi43MzFhMy4yMjIsMy4yMjIsMCwwLDAsMi42MTQsMS4yMzZDMTAuMTY5LDMzLjkxOSwxMC45NzcsMjkuODMyLDEwLjk3NywyNi43OTFabS0zLjk0NC0uMWMwLDEsLjA0OCwzLjA4OS0uNTIzLDMuOTQ0YTEuMTg0LDEuMTg0LDAsMCwxLTEuMTg4LjYxOGMtMS43NTgsMC0xLjYxNi0xLjcxMS0xLjYxNi0yLjk5NFYyNC45MzdjMC0xLjE0LjI4NS0yLjUxOSwxLjcxMS0yLjUxOSwxLjc1OCwwLDEuNjE2LDIuOSwxLjYxNiw0LjA4N0M3LjAzMywyNi41MDUsNy4wMzMsMjYuNyw3LjAzMywyNi43WiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAtNC43NzYpIi8+PHBhdGggY2xhc3M9ImIiIGQ9Ik0zNS4zNSwyOS44NDVWMjAuNzY5YzAtMi41MTktLjI4NS00Ljg0Ny0zLjQyMS00Ljg0N0EzLjUsMy41LDAsMCwwLDI4LjYsMTcuNjMyVjEyLjVIMjQuOFYyOS44NDVoMy44VjIxLjJjMC0xLjIzNi4xNDMtMi4yODEsMS42MTYtMi4yODEsMS40MjYsMCwxLjMzMSwxLjA0NSwxLjMzMSwyLjIzM3Y4LjdaIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTMuMDE1IC0wLjg5MikiLz48cGF0aCBjbGFzcz0iYiIgZD0iTTU3LjY5MiwyMC4zSDU0LjQxM2wtMS43NTgsOC4zMTZMNTAuOCwyMC4zSDQ3bDMuOSwxMy40Yy0uNDI4LDEuNDczLS42NjUsMS45NDgtMi4yMzMsMS45NDhhNy44LDcuOCwwLDAsMS0xLjA5My0uMXYyLjk5NGE2LjY0Nyw2LjY0NywwLDAsMCwxLjYxNi4yMzhjMy4wODksMCwzLjY1OS0yLjEzOCw0LjQxOS00LjYxWiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTI0LjY2NSAtNC45ODYpIi8+PHBhdGggY2xhc3M9ImIiIGQ9Ik03OC41NjQsMjkuNDQyYzAtMi42NjEtMS45LTMuNDIxLTQuMDM5LTQuMTgyYTguNzIsOC43MiwwLDAsMS0xLjcxMS0uNzEzLDEuMywxLjMsMCwwLDEtLjU3LTEuMTQsMS4xMjIsMS4xMjIsMCwwLDEsMS4xODgtMS4xODhjMS4xODgsMCwxLjY2My44NTUsMiwxLjg1M2wyLjcwOS0uODA4YTQuNDI2LDQuNDI2LDAsMCwwLTQuNjEtMy41NjRjLTIuNjE0LDAtNC44NDcsMS41NjgtNC44NDcsNC4zMjQsMCwyLjU2NiwxLjksMy41NjQsNC4wODcsNC4yNzdhNi44MTYsNi44MTYsMCwwLDEsMS42MTYuNjY1LDEuMiwxLjIsMCwwLDEsLjU3LDEuMTRjMCwuOS0uNzEzLDEuMjM2LTEuNDczLDEuMjM2LTEuMzMxLDAtMS45LS44MDgtMi4xODYtMi4wNDNsLTIuOTk0LjQ3NWMuNDI4LDIuOSwyLjI4MSw0LjAzOSw1LjEzMiw0LjAzOUM3Ni4xNDEsMzMuOTA5LDc4LjU2NCwzMi4zODgsNzguNTY0LDI5LjQ0MloiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0zNS44NDMgLTQuNjcxKSIvPjxyZWN0IHdpZHRoPSIzLjgwMiIgaGVpZ2h0PSIxMy42MzgiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQzLjUyOSAxNS4zMTQpIi8+PHJlY3Qgd2lkdGg9IjMuODAyIiBoZWlnaHQ9IjIuNTE5IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0My41MjkgMTEuNjA4KSIvPjxwYXRoIGNsYXNzPSJiIiBkPSJNMTEyLjQ4NywyOC41MzlsLTMuNTY0LS4yMzhjLS4wNDgsMS4wNDUtLjIzOCwyLjUxOS0xLjU2OCwyLjUxOS0xLjg1MywwLTEuODA2LTIuOTQ2LTEuODA2LTQuMTgyLDAtMS4yODMuMDQ4LTQuMDg3LDEuOS00LjA4NywxLjI4MywwLDEuNDI2LDEuNjE2LDEuNDczLDIuNTY2bDMuNTY0LS4xNDNjLS4xNDMtMS42MTYtLjI4NS0yLjcwOS0xLjQ3My0zLjlhNC43OSw0Ljc5LDAsMCwwLTMuNjU5LTEuMzc4Yy00LjIyOSwwLTUuNjU1LDMuMzI2LTUuNjU1LDcuMDgxLDAsMy42NTksMS4yMzYsNy4xMjgsNS40NjUsNy4xMjhDMTEwLjYzNCwzMy45MDksMTEyLjEwNywzMS44MTgsMTEyLjQ4NywyOC41MzlaIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNTMuMzcxIC00LjY3MSkiLz48cGF0aCBjbGFzcz0iYiIgZD0iTTEzNS4yNjQsMjkuNDQyYzAtMi42NjEtMS45LTMuNDIxLTQuMDM5LTQuMTgyYTguNzIxLDguNzIxLDAsMCwxLTEuNzExLS43MTMsMS4zLDEuMywwLDAsMS0uNTctMS4xNCwxLjEyMiwxLjEyMiwwLDAsMSwxLjE4OC0xLjE4OGMxLjE4OCwwLDEuNjYzLjg1NSwyLDEuODUzbDIuNzA5LS44MDhhNC40MjYsNC40MjYsMCwwLDAtNC42MS0zLjU2NGMtMi42MTQsMC00Ljg0NywxLjU2OC00Ljg0Nyw0LjMyNCwwLDIuNTY2LDEuOSwzLjU2NCw0LjA4Nyw0LjI3N2E2LjgxNiw2LjgxNiwwLDAsMSwxLjYxNi42NjUsMS4yLDEuMiwwLDAsMSwuNTcsMS4xNGMwLC45LS43MTMsMS4yMzYtMS40NzMsMS4yMzYtMS4zMzEsMC0xLjktLjgwOC0yLjE4Ni0yLjA0M0wxMjUsMjkuNzc0Yy40MjgsMi45LDIuMjgxLDQuMDM5LDUuMTMyLDQuMDM5QzEzMi44NDEsMzMuOTA5LDEzNS4yNjQsMzIuMzg4LDEzNS4yNjQsMjkuNDQyWiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTY1LjU5OSAtNC42NzEpIi8+PHBhdGggY2xhc3M9ImEiIGQ9Ik0xNjAuNTc5LDIwLjNoLTEuNjYzbC0yLjQ3MSwxMC4zNkwxNTMuOTI2LDIwLjNoLTEuNDczbC0yLjI4MSwxMC4yMTdMMTQ3LjgsMjAuM2gtMmwzLjM3NCwxMy42MzhoMS44NTNsMi4xODYtOS42LDIuMzI5LDkuNmgxLjcxMVoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC03Ni41MTUgLTQuOTg2KSIvPjxwYXRoIGNsYXNzPSJhIiBkPSJNMTg2Ljg1NSwyNi44NjZjMC0zLjUxNy0xLTcuMzY2LTUuMjI3LTcuMzY2LTQuMTM0LDAtNS4yMjcsMy43NTQtNS4yMjcsNy4yMjNzMS4wOTMsNy4xNzYsNS4xOCw3LjE3NlMxODYuODU1LDMwLjMzNSwxODYuODU1LDI2Ljg2NlptLTIuMjMzLS4xNDNjMCwxLjk0OC0uMjg1LDUuNDY1LTIuOTk0LDUuNDY1cy0yLjk5NC0zLjUxNy0yLjk5NC01LjUxMi4zMzMtNS40NjUsMi45OTQtNS40NjVDMTg0LjMzNiwyMS4yMTEsMTg0LjYyMSwyNC43MjcsMTg0LjYyMSwyNi43MjNaIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtOTIuNTczIC00LjU2NikiLz48cGF0aCBjbGFzcz0iYSIgZD0iTTIwNi4xLDIxLjgyOVYxOS41NDhhMS40NjUsMS40NjUsMCwwLDAtLjQ3NS0uMDQ4LDMuMTQxLDMuMTQxLDAsMCwwLTEuOTQ4LjgwOCw1LjMxNyw1LjMxNywwLDAsMC0xLjQ3MywyLjQyNFYxOS44OEgyMDAuNFYzMy41MTloMi4wNDNWMjYuNDg2YzAtMi4wOTEuNjE4LTQuNywzLjE4NC00LjdBMS43ODMsMS43ODMsMCwwLDEsMjA2LjEsMjEuODI5WiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEwNS4xNjggLTQuNTY2KSIvPjxyZWN0IGNsYXNzPSJjIiB3aWR0aD0iMi4wNDMiIGhlaWdodD0iMTcuMzQ1IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDEuODg1IDExLjYwOCkiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTkuMjMgMTEuNjA4KSI+PHJlY3Qgd2lkdGg9IjAuNDc1IiBoZWlnaHQ9IjIxLjA1MiIvPjwvZz48cGF0aCBkPSJNMjU5Ljk2OCwzMy41NTJhNS42OSw1LjY5LDAsMCwxLTEuNTY4LS4yMzhWMzEuNjUxYTQuNjY2LDQuNjY2LDAsMCwwLDEuMzc4LjIzOGMxLjU2OCwwLDEuNTY4LTEuMDkzLDEuNTY4LTIuMzI5VjE2LjQ5MmgydjExLjg4QzI2My4zOSwzMC45MzgsMjYzLjM0MiwzMy41NTIsMjU5Ljk2OCwzMy41NTJaTTI2MS4zLDE0Ljg3NlYxMi41aDIuMTg2djIuMzc2WiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEzNS42MDYgLTAuODkyKSIvPjxwYXRoIGQ9Ik0yNzcuMjgsMzQuNWMtNC4wODcsMC01LjE4LTMuNzA3LTUuMTgtNy4xNzZzMS4wOTMtNy4yMjMsNS4yMjctNy4yMjNjNC4yMjksMCw1LjIyNywzLjgsNS4yMjcsNy4zNjZDMjgyLjUwNywzMC44ODcsMjgxLjMxOSwzNC41LDI3Ny4yOCwzNC41Wm0wLTEyLjY4OGMtMi42NjEsMC0yLjk5NCwzLjQ2OS0yLjk5NCw1LjQ2NXMuMjg1LDUuNTEyLDIuOTk0LDUuNTEyYzIuNjYxLDAsMi45OTQtMy41MTcsMi45OTQtNS40NjVDMjgwLjI3NCwyNS4zMjcsMjc5Ljk4OCwyMS44MTEsMjc3LjI4LDIxLjgxMVoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0xNDIuNzk2IC00Ljg4MSkiLz48cGF0aCBkPSJNMzAxLjgzNywyOS41MjNjLTEuODUzLDAtMi42MTQtLjU3LTMuNDY5LTIuMTg2LS4xOS42MTgtLjMzMywxLjI4My0uNTIzLDEuOUgyOTYuOFYxMC44aDJ2Ni42MDVhMy44MDUsMy44MDUsMCwwLDEsMy40NjktMi4wOTFjMy44LDAsNC43NTIsMy45NDQsNC43NTIsNy4wMzNDMzA3LjAxNywyNS44MTcsMzA1LjkyNCwyOS41MjMsMzAxLjgzNywyOS41MjNabS4wNDgtMTIuNWMtMi4yMzMsMC0zLjA0MSwyLjQyNC0zLjA0MSw0LjMyNHYyLjA5MWMwLDIuMDkxLjQyOCw0LjQxOSwyLjk5NCw0LjQxOSwyLjg1MSwwLDIuOTQ2LTMuNDY5LDIuOTQ2LTUuNTZDMzA0Ljc4MywyMC4xNjIsMzA0LjY4OCwxNy4wMjUsMzAxLjg4NSwxNy4wMjVaIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTU1Ljc1OCkiLz48cGF0aCBkPSJNMzI0LjE5NSwzNC41NTFjLTIuNzA5LDAtNC4zMjQtMS4yMzYtNC44OTUtMy45bDEuOS0uNDI4YTIuODc5LDIuODc5LDAsMCwwLDMuMTM2LDIuNjE0YzEuMzMxLDAsMi43NTYtLjcxMywyLjc1Ni0yLjIzMywwLTIuNDcxLTQuMzcyLTIuMjgxLTYuMDgzLTMuOGEzLjM4NywzLjM4NywwLDAsMS0xLjE0MS0yLjUxOSw0LjIwOCw0LjIwOCwwLDAsMSw0LjQ2Ny00LjA4Nyw0LjQ0NSw0LjQ0NSwwLDAsMSwzLjI3OSwxLjMzMSw0LjY5Miw0LjY5MiwwLDAsMSwxLDIuMTM4bC0xLjc1OC40MjhhMi43LDIuNywwLDAsMC0yLjY2MS0yLjE4NkEyLjEzOSwyLjEzOSwwLDAsMCwzMjEuODY2LDI0YzAsMS4wOTMuODA4LDEuNjE2LDEuNzU4LDEuOTQ4LDIuMzI4LjcxMyw1LjU2LDEuMzMxLDUuNTYsNC40NjdDMzI5LjEzNywzMy4xMjYsMzI2LjcxMywzNC41NTEsMzI0LjE5NSwzNC41NTFaIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTY3LjU2NiAtNC45MzMpIi8+PC9nPjwvc3ZnPg==",
+        "alt":  "Physics World Jobs",
+        "width":  162,
+        "height":  23,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_027_Physics_World_Jobs.svg",
+        "error":  ""
+    },
+    {
+        "index":  28,
+        "src":  "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDE4LjEuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAxOTAuNyAyOS44IiBlbmFibGUtYmFja2dyb3VuZD0ibmV3IDAgMCAxOTAuNyAyOS44IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHBhdGggZmlsbD0iI2ViMWIyNCIgZD0iTTAsMjMuM1YwLjNoNy4xdjIyLjlIMHoiLz4KPHBhdGggZmlsbD0iI2ViMWIyNCIgZD0iTTIwLjUsMjMuNmMtNi45LDAtMTAuOS01LjItMTAuOS0xMS44YzAtNi43LDQtMTEuOCwxMS0xMS44YzYuOSwwLDEwLjgsNSwxMC44LDExLjYKCUMzMS40LDE4LjIsMjcuNSwyMy42LDIwLjUsMjMuNnogTTIwLjYsNS4yYy0zLjIsMC0zLjUsNC41LTMuNSw2LjhjMCwyLjMsMC4yLDYuNCwzLjQsNi40YzMuMywwLDMuMy00LjIsMy4zLTYuNXYtMC4yCglDMjMuOCw5LjQsMjMuOCw1LjIsMjAuNiw1LjJ6Ii8+CjxwYXRoIGZpbGw9IiNlYjFiMjQiIGQ9Ik00NSwxNWgtNHY4LjNoLTcuMVYwLjNoOS44YzIuNSwwLDUuMiwwLjIsNy4yLDEuOGMxLjcsMS40LDIuNSwzLjMsMi41LDUuNUM1My40LDEyLjUsNDkuNSwxNSw0NSwxNXoKCSBNNDMuNSw1LjZoLTIuNlYxMGgyLjRjMS42LDAsMy4xLTAuMywzLjEtMi4zQzQ2LjMsNiw0NSw1LjYsNDMuNSw1LjZ6Ii8+CjxnPgoJPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTcyLjUsMTMuNGMtMiwwLjctNC4zLDAuNS02LjQsMC41djkuM2gtMi44VjAuM2g0LjljMi40LDAsNC44LDAuMiw2LjYsMmMxLjIsMS4zLDEuOCwzLjEsMS44LDQuOAoJCUM3Ni42LDEwLjEsNzUuMywxMi41LDcyLjUsMTMuNHogTTY5LjcsMi42aC0zLjZ2OWgyLjFjMy4zLDAsNS40LTAuNiw1LjQtNC40QzczLjcsNC43LDcyLjQsMi42LDY5LjcsMi42eiIvPgoJPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTg4LjUsMjMuM3YtMi41Yy0xLDItMi4xLDMtNC40LDNjLTEuMiwwLTIuNS0wLjMtMy4zLTEuM2MtMS4zLTEuNC0xLjItMy43LTEuMi01LjVWNi4zaDIuNXYxMS4zCgkJYzAsMiwwLDQsMi42LDRjMS44LDAsMi44LTEuMywzLjMtMi45YzAuNS0xLjUsMC40LTMuMSwwLjQtNC43VjYuM2gyLjV2MTYuOUg4OC41eiIvPgoJPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTEwMS43LDIzLjZjLTIuMywwLTMuMy0wLjctNC4zLTIuN2MtMC4yLDAuOC0wLjQsMS42LTAuNywyLjRoLTEuM1YwLjNoMi41djguMkM5OSw2LjksMTAwLjIsNiwxMDIuMiw2CgkJYzQuNywwLDUuOSw0LjksNS45LDguN0MxMDguMSwxOSwxMDYuNywyMy42LDEwMS43LDIzLjZ6IE0xMDEuNyw4LjFjLTIuOCwwLTMuOCwzLTMuOCw1LjRWMTZjMCwyLjYsMC42LDUuNSwzLjcsNS41CgkJYzMuNSwwLDMuNy00LjMsMy43LTYuOUMxMDUuMywxMiwxMDUuMiw4LjEsMTAxLjcsOC4xeiIvPgoJPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTExMS44LDIzLjNWMC4zaDIuNXYyMi45SDExMS44eiIvPgoJPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTExOC43LDMuM3YtM2gyLjh2M0gxMTguN3ogTTExOC44LDIzLjNWNi4zaDIuNXYxNi45SDExOC44eiIvPgoJPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTEzMC4yLDIzLjdjLTMuNCwwLTUuNC0xLjUtNi4xLTQuOGwyLjMtMC41YzAuNCwyLjIsMS43LDMuMiwzLjksMy4yYzEuNywwLDMuNC0wLjksMy40LTIuOAoJCWMwLTMuMS01LjQtMi44LTcuNi00LjdjLTAuOS0wLjgtMS40LTItMS40LTMuMmMwLTMuMSwyLjYtNS4xLDUuNS01LjFjMS41LDAsMywwLjUsNC4xLDEuN2MwLjcsMC44LDEsMS42LDEuMywyLjZsLTIuMiwwLjYKCQlDMTMyLjksOS4xLDEzMiw4LDEzMC4yLDhjLTEuNSwwLTIuOSwwLjktMi45LDIuNmMwLDEuNCwxLDIsMi4yLDIuNGMyLjksMC45LDYuOSwxLjcsNi45LDUuNkMxMzYuNCwyMS45LDEzMy40LDIzLjcsMTMwLjIsMjMuN3oiLz4KCTxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Ik0xNDguMSwyMy4zVjEyLjdjMC0yLDAuMS00LjgtMi43LTQuOGMtMy4yLDAtMy41LDQuMi0zLjUsNi41djguOGgtMi41VjAuM2gyLjV2OC42YzAuOC0yLDIuMS0zLjEsNC4yLTMuMQoJCWMxLjIsMCwyLjUsMC40LDMuNCwxLjNjMS4zLDEuNCwxLjIsMy43LDEuMiw1LjZ2MTAuNUgxNDguMXoiLz4KCTxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Ik0xNTUsMy4zdi0zaDIuOHYzSDE1NXogTTE1NS4xLDIzLjNWNi4zaDIuNXYxNi45SDE1NS4xeiIvPgoJPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTE3MC45LDIzLjNWMTIuOGMwLTIuMSwwLjItNC44LTIuNi00LjhjLTMuMywwLTMuNiwzLjctMy42LDYuMnY5LjFoLTIuNVY2LjNoMi4zVjkKCQljMC45LTIuMSwyLjEtMy4xLDQuNC0zLjFjMS4zLDAsMi43LDAuNCwzLjUsMS41YzEuMSwxLjQsMSwzLjUsMSw1LjJ2MTAuOEgxNzAuOXoiLz4KCTxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Ik0xODMuNSwyOS44Yy0yLjksMC02LjgtMC44LTYuOC00LjVjMC0xLjcsMC43LTIuOCwyLjMtMy40Yy0xLTAuNy0xLjYtMS4zLTEuNi0yLjZjMC0xLjUsMC44LTIuNSwyLjItMy4xCgkJYy0xLjMtMS4zLTEuOS0yLjUtMS45LTQuNWMwLTMuMiwyLjQtNS45LDUuNy01LjljMS4yLDAsMS44LDAuMiwyLjgsMC44YzAuNC0yLjMsMS4zLTIuOSwzLjYtMi45aDAuNHYyLjJjLTAuMiwwLTAuNC0wLjEtMC43LTAuMQoJCWMtMS4zLDAtMS43LDEtMS44LDIuMWMwLjksMS4yLDEuMywyLjMsMS4zLDMuOGMwLDMuMy0yLjQsNS44LTUuNyw1LjhjLTAuNywwLTEuNC0wLjEtMi4xLTAuM2MtMC44LDAuMy0xLjQsMC42LTEuNCwxLjUKCQljMCwxLjUsMS41LDEuNiwyLjYsMS43YzAuNiwwLDEuMiwwLDEuOCwwLjFjMy4yLDAuMiw2LjUsMC4zLDYuNSw0LjNDMTkwLjcsMjguOCwxODYuNywyOS44LDE4My41LDI5Ljh6IE0xODQuMiwyMi42CgkJYy0xLjIsMC0yLjMsMC0zLjUtMC4xYy0wLjksMC41LTEuNCwxLjItMS40LDIuM2MwLDIuNSwyLjMsMi45LDQuNCwyLjljMS45LDAsNC40LTAuNCw0LjQtMi44QzE4OC4xLDIyLjcsMTg1LjgsMjIuNywxODQuMiwyMi42egoJCSBNMTgzLjIsOGMtMi4yLDAtMywxLjktMywzLjhjMCwxLjksMC45LDMuNywzLDMuN2MyLjEsMCwzLjEtMS45LDMuMS0zLjdDMTg2LjQsOS43LDE4NS41LDgsMTgzLjIsOHoiLz4KPC9nPgo8L3N2Zz4K",
+        "alt":  "IOP Publishing",
+        "width":  300,
+        "height":  47,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Environmental Research Letters\\uncertainty_analysis_of_potential_population_exposure_within_the_coastal_lowlands_of_mainland_china\\img_028_IOP_Publishing.svg",
+        "error":  ""
+    }
+]

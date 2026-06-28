@@ -1,0 +1,62 @@
+﻿[
+    {
+        "index":  3,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378016X00076-cov150h.gif",
+        "alt":  "Global Environmental Change",
+        "width":  111,
+        "height":  150,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Global Environmental Change\\understanding_scientists_computational_modeling_decisions_about_climate_risk_management_strategies_using_values_informed\\img_003_Global_Environmental_Change.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378016306197-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  565,
+        "height":  253,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Global Environmental Change\\understanding_scientists_computational_modeling_decisions_about_climate_risk_management_strategies_using_values_informed\\img_004_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378016306197-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  489,
+        "height":  498,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Global Environmental Change\\understanding_scientists_computational_modeling_decisions_about_climate_risk_management_strategies_using_values_informed\\img_005_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378016306197-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  565,
+        "height":  447,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Global Environmental Change\\understanding_scientists_computational_modeling_decisions_about_climate_risk_management_strategies_using_values_informed\\img_006_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0959378016306197-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  565,
+        "height":  447,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Global Environmental Change\\understanding_scientists_computational_modeling_decisions_about_climate_risk_management_strategies_using_values_informed\\img_007_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Global Environmental Change\\understanding_scientists_computational_modeling_decisions_about_climate_risk_management_strategies_using_values_informed\\img_011_Feedback.bin",
+        "error":  ""
+    }
+]

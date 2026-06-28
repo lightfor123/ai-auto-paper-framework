@@ -1,0 +1,82 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275119X00098-cov200h.gif",
+        "alt":  "Cities",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Cities\\does_exposure_to_richer_and_poorer_neighborhoods_influence_wellbeing\\img_002_Cities.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118305018-gr1.sml",
+        "alt":  "Fig. 1. Expected relationships for life satisfaction (top) and episode-level emotional wellbeing (bottom).",
+        "width":  104,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Cities\\does_exposure_to_richer_and_poorer_neighborhoods_influence_wellbeing\\img_004_Fig._1._Expected_relationships_for_life_satisfaction_(top)_and_e.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118305018-gr2.sml",
+        "alt":  "Fig. 2. Spatial distribution of respondents against median monthly household income of grouped DCCAs.",
+        "width":  219,
+        "height":  154,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Cities\\does_exposure_to_richer_and_poorer_neighborhoods_influence_wellbeing\\img_005_Fig._2._Spatial_distribution_of_respondents_against_median_month.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118305018-gr3.sml",
+        "alt":  "Fig. 3. Estimated probabilities of activity episodes being pleasurable, according to activity type and relative income.",
+        "width":  203,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Cities\\does_exposure_to_richer_and_poorer_neighborhoods_influence_wellbeing\\img_006_Fig._3._Estimated_probabilities_of_activity_episodes_being_pleas.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118305018-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  390,
+        "height":  611,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Cities\\does_exposure_to_richer_and_poorer_neighborhoods_influence_wellbeing\\img_007_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118305018-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  803,
+        "height":  564,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Cities\\does_exposure_to_richer_and_poorer_neighborhoods_influence_wellbeing\\img_008_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118305018-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  516,
+        "height":  417,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Cities\\does_exposure_to_richer_and_poorer_neighborhoods_influence_wellbeing\\img_009_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Cities\\does_exposure_to_richer_and_poorer_neighborhoods_influence_wellbeing\\img_013_Feedback.bin",
+        "error":  ""
+    }
+]

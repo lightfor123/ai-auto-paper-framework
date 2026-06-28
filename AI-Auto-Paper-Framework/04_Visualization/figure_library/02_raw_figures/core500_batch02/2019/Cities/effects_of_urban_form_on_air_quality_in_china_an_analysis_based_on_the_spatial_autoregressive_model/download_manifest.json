@@ -1,0 +1,102 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275119X00037-cov200h.gif",
+        "alt":  "Cities",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\effects_of_urban_form_on_air_quality_in_china_an_analysis_based_on_the_spatial_autoregressive_model\\img_002_Cities.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118310916-gr1.sml",
+        "alt":  "Fig. 1. Framework for urban form influence on air quality.",
+        "width":  219,
+        "height":  132,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\effects_of_urban_form_on_air_quality_in_china_an_analysis_based_on_the_spatial_autoregressive_model\\img_004_Fig._1._Framework_for_urban_form_influence_on_air_quality..jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118310916-gr2.sml",
+        "alt":  "Fig. 2. Study area and two geographical regions in China.",
+        "width":  219,
+        "height":  118,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\effects_of_urban_form_on_air_quality_in_china_an_analysis_based_on_the_spatial_autoregressive_model\\img_005_Fig._2._Study_area_and_two_geographical_regions_in_China..jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118310916-gr3.sml",
+        "alt":  "Fig. 3. Process of selecting a superior spatial econometric model.",
+        "width":  219,
+        "height":  66,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\effects_of_urban_form_on_air_quality_in_china_an_analysis_based_on_the_spatial_autoregressive_model\\img_006_Fig._3._Process_of_selecting_a_superior_spatial_econometric_mode.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118310916-gr4.sml",
+        "alt":  "Fig. 4. Spatial distribution of air pollutants in 2015.",
+        "width":  176,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\effects_of_urban_form_on_air_quality_in_china_an_analysis_based_on_the_spatial_autoregressive_model\\img_007_Fig._4._Spatial_distribution_of_air_pollutants_in_2015..jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118310916-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  750,
+        "height":  450,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\effects_of_urban_form_on_air_quality_in_china_an_analysis_based_on_the_spatial_autoregressive_model\\img_008_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118310916-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  798,
+        "height":  431,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\effects_of_urban_form_on_air_quality_in_china_an_analysis_based_on_the_spatial_autoregressive_model\\img_009_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118310916-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  627,
+        "height":  190,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\effects_of_urban_form_on_air_quality_in_china_an_analysis_based_on_the_spatial_autoregressive_model\\img_010_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118310916-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  792,
+        "height":  737,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\effects_of_urban_form_on_air_quality_in_china_an_analysis_based_on_the_spatial_autoregressive_model\\img_011_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\effects_of_urban_form_on_air_quality_in_china_an_analysis_based_on_the_spatial_autoregressive_model\\img_015_Feedback.bin",
+        "error":  ""
+    }
+]

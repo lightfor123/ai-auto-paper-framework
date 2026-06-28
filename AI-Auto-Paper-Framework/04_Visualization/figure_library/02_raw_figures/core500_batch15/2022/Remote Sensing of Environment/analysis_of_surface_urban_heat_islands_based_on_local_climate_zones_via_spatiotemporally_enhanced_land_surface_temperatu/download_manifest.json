@@ -1,0 +1,232 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722X00047-cov200h.gif",
+        "alt":  "Remote Sensing of Environment",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_002_Remote_Sensing_of_Environment.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr1.sml",
+        "alt":  "Fig. 1. Study area. (a) The land cover map obtained from the MODIS yearly land cover product in 2017; (b) the elevation of the study area.",
+        "width":  219,
+        "height":  95,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_004_Fig._1._Study_area._(a)_The_land_cover_map_obtained_from_the_MOD.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr2.sml",
+        "alt":  "Fig. 2. Flowchart of classification of LCZs.",
+        "width":  127,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_005_Fig._2._Flowchart_of_classification_of_LCZs..jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr3.sml",
+        "alt":  "Fig. 3. Flowchart of generating daily 100×100m resolution LSTs. (a) preprocess of VIIRS LSTs to obtain gap-filled LSTs; (b) process of spatial downscaling of LSTs; (c) process of temporal interpolation of dow...",
+        "width":  219,
+        "height":  129,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_006_Fig._3._Flowchart_of_generating_daily_100×100m_resolution_LSTs._.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr4.sml",
+        "alt":  "Fig. 4. Classification results of LCZs after majority filter, morphological filter and artificial correction. (a): 100m; (b): 1000m.",
+        "width":  219,
+        "height":  97,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_007_Fig._4._Classification_results_of_LCZs_after_majority_filter,_mo.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr5.sml",
+        "alt":  "Fig. 5. Proportions of the 100m-resolution LCZ in the 1000m-resolution LCZ data. The gray patch is the LCZ at 100m resolution.",
+        "width":  219,
+        "height":  143,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_008_Fig._5._Proportions_of_the_100m-resolution_LCZ_in_the_1000m-reso.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr6.sml",
+        "alt":  "Fig. 6. SUHIIs and mean LSTs of reference areas. (a)-(b): SUHIIs in the daytime; (c)-(d): SUHIIs in the nighttime. “DLST” indicate the SUHII of downscaled LST in the bar chart.",
+        "width":  208,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_009_Fig._6._SUHIIs_and_mean_LSTs_of_reference_areas._(a)-(b)__SUHIIs.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  800,
+        "height":  346,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  624,
+        "height":  804,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  667,
+        "height":  394,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  800,
+        "height":  354,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  800,
+        "height":  523,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  800,
+        "height":  631,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  800,
+        "height":  597,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  668,
+        "height":  732,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  667,
+        "height":  728,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  667,
+        "height":  192,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_019_Fig._10.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr11.jpg",
+        "alt":  "Fig. 11",
+        "width":  667,
+        "height":  234,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_020_Fig._11.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr12.jpg",
+        "alt":  "Fig. 12",
+        "width":  713,
+        "height":  736,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_021_Fig._12.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr13.jpg",
+        "alt":  "Fig. 13",
+        "width":  667,
+        "height":  579,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_022_Fig._13.jpg",
+        "error":  ""
+    },
+    {
+        "index":  23,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr14.jpg",
+        "alt":  "Fig. 14",
+        "width":  800,
+        "height":  193,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_023_Fig._14.jpg",
+        "error":  ""
+    },
+    {
+        "index":  24,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425722000864-gr15.jpg",
+        "alt":  "Fig. 15",
+        "width":  800,
+        "height":  400,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_024_Fig._15.jpg",
+        "error":  ""
+    },
+    {
+        "index":  28,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\analysis_of_surface_urban_heat_islands_based_on_local_climate_zones_via_spatiotemporally_enhanced_land_surface_temperatu\\img_028_Feedback.bin",
+        "error":  ""
+    }
+]

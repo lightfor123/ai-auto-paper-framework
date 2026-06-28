@@ -1,0 +1,62 @@
+﻿[
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr1.jpg",
+        "alt":  "Fig 1",
+        "width":  565,
+        "height":  454,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch22\\2025\\Sustainable Cities and Society\\nature_based_solutions_as_urban_adaptation_to_climate_risk_framework_for_economic_evaluation_as_decision_support_tool\\img_009_Fig_1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr2.jpg",
+        "alt":  "Fig 2",
+        "width":  527,
+        "height":  444,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch22\\2025\\Sustainable Cities and Society\\nature_based_solutions_as_urban_adaptation_to_climate_risk_framework_for_economic_evaluation_as_decision_support_tool\\img_010_Fig_2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr3.jpg",
+        "alt":  "Fig 3",
+        "width":  376,
+        "height":  457,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch22\\2025\\Sustainable Cities and Society\\nature_based_solutions_as_urban_adaptation_to_climate_risk_framework_for_economic_evaluation_as_decision_support_tool\\img_011_Fig_3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr4.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  753,
+        "height":  526,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch22\\2025\\Sustainable Cities and Society\\nature_based_solutions_as_urban_adaptation_to_climate_risk_framework_for_economic_evaluation_as_decision_support_tool\\img_012_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr5.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr5.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S221067072400859X-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  753,
+        "height":  504,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch22\\2025\\Sustainable Cities and Society\\nature_based_solutions_as_urban_adaptation_to_climate_risk_framework_for_economic_evaluation_as_decision_support_tool\\img_013_Fig._5.jpg",
+        "error":  ""
+    }
+]

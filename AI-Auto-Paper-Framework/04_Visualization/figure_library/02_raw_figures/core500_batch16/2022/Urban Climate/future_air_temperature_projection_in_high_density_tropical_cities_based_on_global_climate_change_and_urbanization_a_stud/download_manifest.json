@@ -1,0 +1,192 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522X00023-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr1.sml",
+        "alt":  "Fig. 1. Locations and elevations of 19 meteorological stations in this study. Three weather stations, i.e., Changi, Pulau Ubin, and Newton, are highlighted. DSM: Digital Surface Model. Source: National Enviro...",
+        "width":  219,
+        "height":  156,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_004_Fig._1._Locations_and_elevations_of_19_meteorological_stations_i.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr2.sml",
+        "alt":  "Fig. 2. Trends of annual mean air temperature at Newton (well-developed urban area), Changi (newly developed urban area), and Pulau Ubin (undeveloped rural area) in the 2010s.",
+        "width":  219,
+        "height":  133,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_005_Fig._2._Trends_of_annual_mean_air_temperature_at_Newton_(well-de.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr3.sml",
+        "alt":  "Fig. 3. Demonstration of the QM approach: The cumulative distribution of historical regional scale simulated daily mean temperature (green) was shifted towards the cumulative distribution of the observations ...",
+        "width":  219,
+        "height":  142,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_006_Fig._3._Demonstration_of_the_QM_approach__The_cumulative_distrib.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr4.sml",
+        "alt":  "Fig. 4. Temperature trend in the rural area (Pulau Ubin) based on the simulation data downscaled from three RCMs outputs under the RCP8.5 scenario.",
+        "width":  219,
+        "height":  133,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_007_Fig._4._Temperature_trend_in_the_rural_area_(Pulau_Ubin)_based_o.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr5.sml",
+        "alt":  "Fig. 5. Averaged annual cycle values for observation (blue), raw RCM outputs (black), and quantile mapping (QM) downscaling results (red) for the calibration period from 2010 to 2019. (For interpretation of t...",
+        "width":  219,
+        "height":  156,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_008_Fig._5._Averaged_annual_cycle_values_for_observation_(blue),_raw.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr6.sml",
+        "alt":  "Fig. 6. Building distribution near part of weather stations in 2015.We performed multiple linear regression to estimate the relationship between ∆T in 2015 and urban morphology indices, which were calculated ...",
+        "width":  219,
+        "height":  138,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_009_Fig._6._Building_distribution_near_part_of_weather_stations_in_2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  580,
+        "height":  413,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  714,
+        "height":  434,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  536,
+        "height":  348,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  803,
+        "height":  489,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  714,
+        "height":  510,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  803,
+        "height":  506,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  491,
+        "height":  737,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  384,
+        "height":  239,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  802,
+        "height":  568,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  535,
+        "height":  359,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_019_Fig._10.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000335-gr11.jpg",
+        "alt":  "Fig. 11",
+        "width":  714,
+        "height":  506,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_020_Fig._11.jpg",
+        "error":  ""
+    },
+    {
+        "index":  24,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\future_air_temperature_projection_in_high_density_tropical_cities_based_on_global_climate_change_and_urbanization_a_stud\\img_024_Feedback.bin",
+        "error":  ""
+    }
+]

@@ -1,0 +1,172 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718X00054-cov200h.gif",
+        "alt":  "Remote Sensing of Environment",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_002_Remote_Sensing_of_Environment.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr1.sml",
+        "alt":  "Fig. 1. Total population (a) versus population density (b) in the year 2010.",
+        "width":  219,
+        "height":  85,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_004_Fig._1._Total_population_(a)_versus_population_density_(b)_in_th.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr2.sml",
+        "alt":  "Fig. 2. Night-light data from (a) F142000, (b) F152000, and (c) composited dataset of 2000.",
+        "width":  215,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_005_Fig._2._Night-light_data_from_(a)_F142000,_(b)_F152000,_and_(c)_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr3.sml",
+        "alt":  "Fig. 3. Land use/cover datasets from (NLUD-C) for 2010: (a) urban land, (b) rural settlements, and (c) industry-traffic land.",
+        "width":  210,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_006_Fig._3._Land_use_cover_datasets_from_(NLUD-C)_for_2010__(a)_urba.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr4.sml",
+        "alt":  "Fig. 4. Flowchart of population spatialization process employed in the study.",
+        "width":  187,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_007_Fig._4._Flowchart_of_population_spatialization_process_employed_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr5.sml",
+        "alt":  "Fig. 5. Comparison of the relationships between the total population and light information in 2010, including light emission, mean light emission, lit area, and proportion of the lit area.",
+        "width":  219,
+        "height":  152,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_008_Fig._5._Comparison_of_the_relationships_between_the_total_popula.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr6.sml",
+        "alt":  "Fig. 6. Overlay analysis of land use/cover data and night-light data.",
+        "width":  219,
+        "height":  144,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_009_Fig._6._Overlay_analysis_of_land_use_cover_data_and_night-light_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  803,
+        "height":  310,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  714,
+        "height":  544,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  803,
+        "height":  627,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  803,
+        "height":  705,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  803,
+        "height":  556,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  389,
+        "height":  255,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  802,
+        "height":  589,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  803,
+        "height":  596,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718301007-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  802,
+        "height":  604,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\mapping_population_density_in_china_between_1990_and_2010_using_remote_sensing\\img_022_Feedback.bin",
+        "error":  ""
+    }
+]

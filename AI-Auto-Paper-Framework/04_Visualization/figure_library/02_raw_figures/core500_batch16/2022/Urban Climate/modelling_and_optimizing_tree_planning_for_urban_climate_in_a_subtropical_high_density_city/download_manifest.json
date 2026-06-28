@@ -1,0 +1,232 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522X00035-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr1.sml",
+        "alt":  "Fig. 1. (a) A revised schematic illustration of the urban temperature-moisture coupled model (Wang et al., 2020), with addition of a tree sub-model. (b) A schematic illustration of energy exchange processes i...",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_004_Fig._1._(a)_A_revised_schematic_illustration_of_the_urban_temper.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr2.sml",
+        "alt":  "Fig. 2. The schematic illustration of sparse planting pattern and dense planting pattern.",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_005_Fig._2._The_schematic_illustration_of_sparse_planting_pattern_an.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr3.sml",
+        "alt":  "Fig. 3. Hong Kong territory and the locations of the five weather stations used in this study. The Hong Kong Observatory Headquarters station (HKO) is the urban station and Sha Tin station (SHA), Tseung Kwan ...",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_006_Fig._3._Hong_Kong_territory_and_the_locations_of_the_five_weathe.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr4.sml",
+        "alt":  "Fig. 4. The schematic workflow of this study.",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_007_Fig._4._The_schematic_workflow_of_this_study..jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr5.sml",
+        "alt":  "Fig. 5. Comparison of the computed evapotranspiration rates by the vegetation model, Penman–Monteith (P–M) method and measured data obtained by Zhao et al. (2020).",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_008_Fig._5._Comparison_of_the_computed_evapotranspiration_rates_by_t.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr6.sml",
+        "alt":  "Fig. 6. Comparison of the diurnal (a) urban temperature and (b) moisture profiles simulated by the tree-coupled model and the original model with observed data in the urban station and surrounding suburban st...",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_009_Fig._6._Comparison_of_the_diurnal_(a)_urban_temperature_and_(b)_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  579,
+        "height":  734,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-fx1.jpg",
+        "alt":  "Image 1",
+        "width":  172,
+        "height":  128,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_011_Image_1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-fx2.jpg",
+        "alt":  "Image 2",
+        "width":  102,
+        "height":  135,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_012_Image_2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-fx3.jpg",
+        "alt":  "Image 3",
+        "width":  92,
+        "height":  116,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_013_Image_3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-fx4.jpg",
+        "alt":  "Image 4",
+        "width":  96,
+        "height":  121,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_014_Image_4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-fx5.jpg",
+        "alt":  "Image 5",
+        "width":  152,
+        "height":  112,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_015_Image_5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-fx6.jpg",
+        "alt":  "Image 6",
+        "width":  96,
+        "height":  130,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_016_Image_6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  406,
+        "height":  169,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_017_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  720,
+        "height":  369,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_018_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  533,
+        "height":  562,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_019_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  389,
+        "height":  284,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_020_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  712,
+        "height":  310,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_021_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  546,
+        "height":  711,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_022_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  23,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  728,
+        "height":  251,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_023_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  24,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_024_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  25,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000591-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Urban Climate\\modelling_and_optimizing_tree_planning_for_urban_climate_in_a_subtropical_high_density_city\\img_025_Fig._10.jpg",
+        "error":  ""
+    }
+]

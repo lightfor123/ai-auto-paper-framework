@@ -1,0 +1,122 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518X00054-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr1.sml",
+        "alt":  "Fig. 1. Topography map, boundaries for 14 municipalities of Metropolitan Area of San Salvador (MASS) and its urban sprawl on year 2015.",
+        "width":  219,
+        "height":  152,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_004_Fig._1._Topography_map,_boundaries_for_14_municipalities_of_Metr.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr2.sml",
+        "alt":  "Fig. 2. Histograms of urban LST anomalies in dry and wet season for year 2015.",
+        "width":  219,
+        "height":  81,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_005_Fig._2._Histograms_of_urban_LST_anomalies_in_dry_and_wet_season_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr3.sml",
+        "alt":  "Fig. 3. Spatial distribution of warmest, coldest and intermediate areas in MASS for wet (a) and dry (b) season in year 2015.",
+        "width":  115,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_006_Fig._3._Spatial_distribution_of_warmest,_coldest_and_intermediat.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr4.sml",
+        "alt":  "Fig. 4. Relationship between the percentage of highly vegetated areas and the percentage of coldest areas in each municipality of MASS for the wet and dry season in year 2015.",
+        "width":  219,
+        "height":  152,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_007_Fig._4._Relationship_between_the_percentage_of_highly_vegetated_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr5.sml",
+        "alt":  "Fig. 5. Relationship between SUHI during the mid-morning warming up phase and mean NDVI in each municipality of MASS for the wet and dry season in year 2015.",
+        "width":  219,
+        "height":  153,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_008_Fig._5._Relationship_between_SUHI_during_the_mid-morning_warming.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  627,
+        "height":  434,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_009_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  714,
+        "height":  265,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_010_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  687,
+        "height":  978,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_011_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  536,
+        "height":  371,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_012_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518301500-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  536,
+        "height":  375,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_013_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Urban Climate\\influence_of_vegetation_on_the_morning_land_surface_temperature_in_a_tropical_humid_urban_area\\img_017_Feedback.bin",
+        "error":  ""
+    }
+]

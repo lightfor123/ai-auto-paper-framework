@@ -1,0 +1,372 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518X00066-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr1.sml",
+        "alt":  "Fig. 1. Location of the São Paulo metropolitan region and its 39 municipalities.",
+        "width":  219,
+        "height":  155,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_004_Fig._1._Location_of_the_São_Paulo_metropolitan_region_and_its_39.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr2.sml",
+        "alt":  "Fig. 2. LCZ map of the SPMR (Ferreira et al., 2017).",
+        "width":  219,
+        "height":  150,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_005_Fig._2._LCZ_map_of_the_SPMR_(Ferreira_et_al.,_2017)..jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr3.sml",
+        "alt":  "Fig. 3. Flowchart of the methodology applied to this study.",
+        "width":  219,
+        "height":  144,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_006_Fig._3._Flowchart_of_the_methodology_applied_to_this_study..jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr4.sml",
+        "alt":  "Fig. 4. Mean annual daytime (13h30) LST map.",
+        "width":  219,
+        "height":  126,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_007_Fig._4._Mean_annual_daytime_(13h30)_LST_map..jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr5.sml",
+        "alt":  "Fig. 5. Mean annual nighttime (01h30) LST map.",
+        "width":  219,
+        "height":  126,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_008_Fig._5._Mean_annual_nighttime_(01h30)_LST_map..jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr6.sml",
+        "alt":  "Fig. 6. Boxplot with daytime and nighttime LST by LCZ classes. The bottom of the box indicates the first quartile and the top of the box, the third quartile. The line within the box indicates the median.",
+        "width":  219,
+        "height":  130,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_009_Fig._6._Boxplot_with_daytime_and_nighttime_LST_by_LCZ_classes._T.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  722,
+        "height":  511,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  722,
+        "height":  495,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-t1.jpg",
+        "alt":  "Table 2",
+        "width":  712,
+        "height":  677,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_012_Table_2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  722,
+        "height":  474,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_013_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  722,
+        "height":  416,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_014_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  722,
+        "height":  415,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_015_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  722,
+        "height":  430,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_016_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  723,
+        "height":  269,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_017_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  529,
+        "height":  278,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_018_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  722,
+        "height":  417,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_019_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  723,
+        "height":  417,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_020_Fig._10.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr11.jpg",
+        "alt":  "Fig. 11",
+        "width":  722,
+        "height":  471,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_021_Fig._11.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr12.jpg",
+        "alt":  "Fig. 12",
+        "width":  722,
+        "height":  472,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_022_Fig._12.jpg",
+        "error":  ""
+    },
+    {
+        "index":  23,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr13.jpg",
+        "alt":  "Fig. 13",
+        "width":  361,
+        "height":  256,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_023_Fig._13.jpg",
+        "error":  ""
+    },
+    {
+        "index":  24,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr14.jpg",
+        "alt":  "Fig. 14",
+        "width":  361,
+        "height":  262,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_024_Fig._14.jpg",
+        "error":  ""
+    },
+    {
+        "index":  25,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr15.jpg",
+        "alt":  "Fig. 15",
+        "width":  361,
+        "height":  276,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_025_Fig._15.jpg",
+        "error":  ""
+    },
+    {
+        "index":  26,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr16.jpg",
+        "alt":  "Fig. 16",
+        "width":  361,
+        "height":  286,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_026_Fig._16.jpg",
+        "error":  ""
+    },
+    {
+        "index":  27,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr17.jpg",
+        "alt":  "Fig. 17",
+        "width":  361,
+        "height":  267,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_027_Fig._17.jpg",
+        "error":  ""
+    },
+    {
+        "index":  28,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr18.jpg",
+        "alt":  "Fig. 18",
+        "width":  361,
+        "height":  267,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_028_Fig._18.jpg",
+        "error":  ""
+    },
+    {
+        "index":  29,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr19.jpg",
+        "alt":  "Fig. 19",
+        "width":  361,
+        "height":  267,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_029_Fig._19.jpg",
+        "error":  ""
+    },
+    {
+        "index":  30,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr20.jpg",
+        "alt":  "Fig. 20",
+        "width":  361,
+        "height":  267,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_030_Fig._20.jpg",
+        "error":  ""
+    },
+    {
+        "index":  31,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr21.jpg",
+        "alt":  "Fig. 21",
+        "width":  361,
+        "height":  262,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_031_Fig._21.jpg",
+        "error":  ""
+    },
+    {
+        "index":  32,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr22.jpg",
+        "alt":  "Fig. 22",
+        "width":  361,
+        "height":  262,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_032_Fig._22.jpg",
+        "error":  ""
+    },
+    {
+        "index":  33,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr23.jpg",
+        "alt":  "Fig. 23",
+        "width":  361,
+        "height":  262,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_033_Fig._23.jpg",
+        "error":  ""
+    },
+    {
+        "index":  34,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr24.jpg",
+        "alt":  "Fig. 24",
+        "width":  361,
+        "height":  262,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_034_Fig._24.jpg",
+        "error":  ""
+    },
+    {
+        "index":  35,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr25.jpg",
+        "alt":  "Fig. 25",
+        "width":  361,
+        "height":  270,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_035_Fig._25.jpg",
+        "error":  ""
+    },
+    {
+        "index":  36,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr26.jpg",
+        "alt":  "Fig. 26",
+        "width":  361,
+        "height":  265,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_036_Fig._26.jpg",
+        "error":  ""
+    },
+    {
+        "index":  37,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr27.jpg",
+        "alt":  "Fig. 27",
+        "width":  361,
+        "height":  265,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_037_Fig._27.jpg",
+        "error":  ""
+    },
+    {
+        "index":  38,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518303389-gr28.jpg",
+        "alt":  "Fig. 28",
+        "width":  361,
+        "height":  265,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_038_Fig._28.jpg",
+        "error":  ""
+    },
+    {
+        "index":  42,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Urban Climate\\exploring_the_relationship_between_urban_form_land_surface_temperature_and_vegetation_indices_in_a_subtropical_megacity\\img_042_Feedback.bin",
+        "error":  ""
+    }
+]

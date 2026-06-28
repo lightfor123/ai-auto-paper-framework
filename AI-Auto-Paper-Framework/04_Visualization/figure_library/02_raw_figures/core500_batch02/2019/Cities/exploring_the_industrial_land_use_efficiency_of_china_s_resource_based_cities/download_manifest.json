@@ -1,0 +1,122 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275119X00062-cov200h.gif",
+        "alt":  "Cities",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities\\img_002_Cities.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118307480-gr1.sml",
+        "alt":  "Fig. 1. Theoretical framework for evaluating industrial land use efficiency.",
+        "width":  183,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities\\img_004_Fig._1._Theoretical_framework_for_evaluating_industrial_land_use.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118307480-gr2.sml",
+        "alt":  "Fig. 2. 109 resource-based cities in China.",
+        "width":  207,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities\\img_005_Fig._2._109_resource-based_cities_in_China..jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118307480-gr3.sml",
+        "alt":  "Fig. 3. Industrial land use efficiency (ILUE) in 2006, 2009, 2012 and 2015.",
+        "width":  200,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities\\img_006_Fig._3._Industrial_land_use_efficiency_(ILUE)_in_2006,_2009,_201.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118307480-gr4.sml",
+        "alt":  "Fig. 4. Industrial land use efficiency ILUE in different types of resource-based cities in different resource types in China from 2006 to 2015.",
+        "width":  219,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities\\img_007_Fig._4._Industrial_land_use_efficiency_ILUE_in_different_types_o.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118307480-gr5.sml",
+        "alt":  "Fig. 5. Variation of industrial land use efficiency in resource-based cities at different development stages in China from 2006 to 2015.",
+        "width":  219,
+        "height":  141,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities\\img_008_Fig._5._Variation_of_industrial_land_use_efficiency_in_resource-.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118307480-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  533,
+        "height":  478,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities\\img_009_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118307480-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  580,
+        "height":  458,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities\\img_010_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118307480-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  803,
+        "height":  659,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities\\img_011_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118307480-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  390,
+        "height":  291,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities\\img_012_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275118307480-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  390,
+        "height":  251,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities\\img_013_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch02\\2019\\Cities\\exploring_the_industrial_land_use_efficiency_of_china_s_resource_based_cities\\img_017_Feedback.bin",
+        "error":  ""
+    }
+]

@@ -1,0 +1,38 @@
+﻿[
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S019739752100093X-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S019739752100093X-gr1.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 1",
+        "width":  811,
+        "height":  396,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch14\\2021\\Habitat International\\does_regional_economic_integration_promote_urban_land_use_efficiency_evidence_from_the_yangtze_river_delta_china\\img_007_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S019739752100093X-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S019739752100093X-gr2.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 2",
+        "width":  811,
+        "height":  501,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch14\\2021\\Habitat International\\does_regional_economic_integration_promote_urban_land_use_efficiency_evidence_from_the_yangtze_river_delta_china\\img_008_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S019739752100093X-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S019739752100093X-gr3.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 3",
+        "width":  811,
+        "height":  663,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch14\\2021\\Habitat International\\does_regional_economic_integration_promote_urban_land_use_efficiency_evidence_from_the_yangtze_river_delta_china\\img_009_Fig._3.jpg",
+        "error":  ""
+    }
+]

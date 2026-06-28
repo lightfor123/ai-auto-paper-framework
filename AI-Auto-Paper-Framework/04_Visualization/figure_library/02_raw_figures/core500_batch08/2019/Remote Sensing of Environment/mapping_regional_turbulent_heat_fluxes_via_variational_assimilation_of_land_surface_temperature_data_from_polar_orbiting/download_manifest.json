@@ -1,0 +1,222 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718X00169-cov200h.gif",
+        "alt":  "Remote Sensing of Environment",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_002_Remote_Sensing_of_Environment.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr1.sml",
+        "alt":  "Fig. 1. The land cover map over the HRB.",
+        "width":  219,
+        "height":  153,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_004_Fig._1._The_land_cover_map_over_the_HRB..jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr2.sml",
+        "alt":  "Fig. 2. Measured evaporative fraction (EF) values by the 12 EC systems in the HRB (Table 1) versus environmental index (τ) for the cropland, grassland, forest, and barren land.",
+        "width":  193,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_005_Fig._2._Measured_evaporative_fraction_(EF)_values_by_the_12_EC_s.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr3.sml",
+        "alt":  "Fig. 3. Comparing the CHN estimates from the CS and DS VDA approaches. The color of the points is mapped to the value of fc.",
+        "width":  178,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_006_Fig._3._Comparing_the_CHN_estimates_from_the_CS_and_DS_VDA_appro.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr4.sml",
+        "alt":  "Fig. 4. Spatial patterns of the a priori EFS (top), a posteriori EFS (middle), and SMAP surface soil moisture (bottom) for DOYs 121, 153, 204, 257, and 273 over the HRB.",
+        "width":  218,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_007_Fig._4._Spatial_patterns_of_the_a_priori_EFS_(top),_a_posteriori.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr5.sml",
+        "alt":  "Fig. 5. Plot of estimated soil evaporative fraction (EFs), canopy evaporative fraction (EFc), and evaporative fraction (EF) values versus SMAP soil moisture for two LAI classes (i.e., LAI\u003c1 and 1\u003cLAI\u003c2) (top)...",
+        "width":  219,
+        "height":  113,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_008_Fig._5._Plot_of_estimated_soil_evaporative_fraction_(EFs),_canop.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr6.sml",
+        "alt":  "Fig. 6. Scatterplot of hourly sensible heat flux estimates from the CS (left) and DS (right) VDA schemes versus measurements at the Arou, Daman, and Sidaoqiao sites for DOYs 121–273 in 2015.",
+        "width":  121,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_009_Fig._6._Scatterplot_of_hourly_sensible_heat_flux_estimates_from_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  802,
+        "height":  561,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  625,
+        "height":  531,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  358,
+        "height":  330,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  802,
+        "height":  602,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  802,
+        "height":  414,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  558,
+        "height":  757,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  558,
+        "height":  773,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  500,
+        "height":  919,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  802,
+        "height":  590,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  802,
+        "height":  592,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_019_Fig._10.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr11.jpg",
+        "alt":  "Fig. 11",
+        "width":  389,
+        "height":  321,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_020_Fig._11.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr12.jpg",
+        "alt":  "Fig. 12",
+        "width":  714,
+        "height":  560,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_021_Fig._12.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr13.jpg",
+        "alt":  "Fig. 13",
+        "width":  714,
+        "height":  283,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_022_Fig._13.jpg",
+        "error":  ""
+    },
+    {
+        "index":  23,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718305339-gr14.jpg",
+        "alt":  "Fig. 14",
+        "width":  714,
+        "height":  281,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_023_Fig._14.jpg",
+        "error":  ""
+    },
+    {
+        "index":  27,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch08\\2019\\Remote Sensing of Environment\\mapping_regional_turbulent_heat_fluxes_via_variational_assimilation_of_land_surface_temperature_data_from_polar_orbiting\\img_027_Feedback.bin",
+        "error":  ""
+    }
+]

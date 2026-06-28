@@ -1,0 +1,142 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521X00148-cov200h.gif",
+        "alt":  "Habitat International",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_002_Habitat_International.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-ga1.sml",
+        "alt":  "Unlabelled figure",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_004_Unlabelled_figure.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-gr1.sml",
+        "alt":  "Fig. 1. Study area covering 466 global sample cities with million+population. Note: To make the figure more informative, we have also shown seven world sub-regions as proposed in the Sustianable Development G...",
+        "width":  219,
+        "height":  99,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_005_Fig._1._Study_area_covering_466_global_sample_cities_with_millio.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-gr2.sml",
+        "alt":  "Fig. 2. Delineation of city boundary based on the value of parameter D, computed after fitting inverse sigmoid curve (sample city of Chandigarh, India) (a) and graphical depiction of spatial rules for the ide...",
+        "width":  219,
+        "height":  142,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_006_Fig._2._Delineation_of_city_boundary_based_on_the_value_of_param.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-gr3.sml",
+        "alt":  "Fig. 3. Spatio-temporal distribution of NDEI across 466 sample cities.",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_007_Fig._3._Spatio-temporal_distribution_of_NDEI_across_466_sample_c.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-gr4.sml",
+        "alt":  "Fig. 4. Spatio-temporal distribution of urban density across 466 sample cities.",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_008_Fig._4._Spatio-temporal_distribution_of_urban_density_across_466.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-gr5.sml",
+        "alt":  "Figure: 5. Scatter plot of NDEI and annual change rate (ACR) of urban density for period – I (a) and period – II (b).",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_009_Figure__5._Scatter_plot_of_NDEI_and_annual_change_rate_(ACR)_of_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-ga1.jpg",
+        "alt":  "Image 1",
+        "width":  370,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_010_Image_1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  811,
+        "height":  367,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_011_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  533,
+        "height":  347,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_012_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  811,
+        "height":  783,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_013_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  691,
+        "height":  964,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_014_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-gr5.jpg",
+        "alt":  "Figure: 5",
+        "width":  691,
+        "height":  249,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_015_Figure__5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397521001922-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  388,
+        "height":  279,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\building_in_or_out_examining_urban_expansion_patterns_and_land_use_efficiency_across_the_global_sample_of_466_cities_wit\\img_016_Fig._6.jpg",
+        "error":  ""
+    }
+]

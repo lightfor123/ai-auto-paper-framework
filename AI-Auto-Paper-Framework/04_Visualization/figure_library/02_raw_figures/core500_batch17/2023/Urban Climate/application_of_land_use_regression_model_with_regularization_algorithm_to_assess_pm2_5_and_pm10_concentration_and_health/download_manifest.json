@@ -1,0 +1,122 @@
+﻿[
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-ga1.sml",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-ga1.sml",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-ga1.sml",
+        "alt":  "Unlabelled figure",
+        "width":  219,
+        "height":  90,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\application_of_land_use_regression_model_with_regularization_algorithm_to_assess_pm2_5_and_pm10_concentration_and_health\\img_004_Unlabelled_figure.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-ga1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-ga1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-ga1.jpg",
+        "alt":  "Unlabelled Image",
+        "width":  484,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\application_of_land_use_regression_model_with_regularization_algorithm_to_assess_pm2_5_and_pm10_concentration_and_health\\img_010_Unlabelled_Image.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  402,
+        "height":  520,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\application_of_land_use_regression_model_with_regularization_algorithm_to_assess_pm2_5_and_pm10_concentration_and_health\\img_011_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  712,
+        "height":  411,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\application_of_land_use_regression_model_with_regularization_algorithm_to_assess_pm2_5_and_pm10_concentration_and_health\\img_012_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  711,
+        "height":  434,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\application_of_land_use_regression_model_with_regularization_algorithm_to_assess_pm2_5_and_pm10_concentration_and_health\\img_013_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr4c.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr4c.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr4c.jpg",
+        "alt":  "Fig. 4",
+        "width":  622,
+        "height":  672,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\application_of_land_use_regression_model_with_regularization_algorithm_to_assess_pm2_5_and_pm10_concentration_and_health\\img_016_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr5.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr5.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  622,
+        "height":  308,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\application_of_land_use_regression_model_with_regularization_algorithm_to_assess_pm2_5_and_pm10_concentration_and_health\\img_019_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr6.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr6.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  727,
+        "height":  243,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\application_of_land_use_regression_model_with_regularization_algorithm_to_assess_pm2_5_and_pm10_concentration_and_health\\img_020_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr7.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr7.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  489,
+        "height":  322,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\application_of_land_use_regression_model_with_regularization_algorithm_to_assess_pm2_5_and_pm10_concentration_and_health\\img_021_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr8.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr8.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095523000676-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  727,
+        "height":  477,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\application_of_land_use_regression_model_with_regularization_algorithm_to_assess_pm2_5_and_pm10_concentration_and_health\\img_022_Fig._8.jpg",
+        "error":  ""
+    }
+]

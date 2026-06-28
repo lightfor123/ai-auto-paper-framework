@@ -1,0 +1,26 @@
+﻿[
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275116303158-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275116303158-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275116303158-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  538,
+        "height":  532,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Cities\\urban_climate_change_adaptation_exploring_the_implications_of_future_land_cover_scenarios\\img_006_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275116303158-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275116303158-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275116303158-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  619,
+        "height":  302,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Cities\\urban_climate_change_adaptation_exploring_the_implications_of_future_land_cover_scenarios\\img_007_Fig._2.jpg",
+        "error":  ""
+    }
+]

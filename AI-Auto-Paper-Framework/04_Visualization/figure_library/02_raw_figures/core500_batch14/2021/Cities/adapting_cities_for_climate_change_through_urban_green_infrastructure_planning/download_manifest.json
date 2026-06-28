@@ -1,0 +1,38 @@
+﻿[
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026427512100216X-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026427512100216X-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026427512100216X-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  535,
+        "height":  226,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch14\\2021\\Cities\\adapting_cities_for_climate_change_through_urban_green_infrastructure_planning\\img_007_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026427512100216X-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026427512100216X-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026427512100216X-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  535,
+        "height":  202,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch14\\2021\\Cities\\adapting_cities_for_climate_change_through_urban_green_infrastructure_planning\\img_008_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026427512100216X-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026427512100216X-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026427512100216X-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  625,
+        "height":  836,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch14\\2021\\Cities\\adapting_cities_for_climate_change_through_urban_green_infrastructure_planning\\img_009_Fig._3.jpg",
+        "error":  ""
+    }
+]

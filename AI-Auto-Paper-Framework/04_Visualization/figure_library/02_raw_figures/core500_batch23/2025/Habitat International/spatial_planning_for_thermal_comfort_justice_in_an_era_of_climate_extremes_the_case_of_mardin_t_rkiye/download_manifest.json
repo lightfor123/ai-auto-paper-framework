@@ -1,0 +1,26 @@
+﻿[
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525003169-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525003169-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525003169-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  535,
+        "height":  367,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch23\\2025\\Habitat International\\spatial_planning_for_thermal_comfort_justice_in_an_era_of_climate_extremes_the_case_of_mardin_t_rkiye\\img_006_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525003169-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525003169-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525003169-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  535,
+        "height":  407,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch23\\2025\\Habitat International\\spatial_planning_for_thermal_comfort_justice_in_an_era_of_climate_extremes_the_case_of_mardin_t_rkiye\\img_007_Fig._2.jpg",
+        "error":  ""
+    }
+]

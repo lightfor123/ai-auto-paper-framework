@@ -1,0 +1,213 @@
+﻿[
+    {
+        "batch":  "core500_batch05",
+        "start_index":  80,
+        "html_saved":  20,
+        "pdf_saved":  0,
+        "image_manifest_saved":  20,
+        "image_count_total":  223,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch06",
+        "start_index":  100,
+        "html_saved":  20,
+        "pdf_saved":  0,
+        "image_manifest_saved":  20,
+        "image_count_total":  393,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch07",
+        "start_index":  120,
+        "html_saved":  20,
+        "pdf_saved":  1,
+        "image_manifest_saved":  20,
+        "image_count_total":  246,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch08",
+        "start_index":  140,
+        "html_saved":  20,
+        "pdf_saved":  2,
+        "image_manifest_saved":  20,
+        "image_count_total":  303,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch09",
+        "start_index":  160,
+        "html_saved":  20,
+        "pdf_saved":  3,
+        "image_manifest_saved":  20,
+        "image_count_total":  205,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch10",
+        "start_index":  180,
+        "html_saved":  20,
+        "pdf_saved":  2,
+        "image_manifest_saved":  20,
+        "image_count_total":  240,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch11",
+        "start_index":  200,
+        "html_saved":  0,
+        "pdf_saved":  0,
+        "image_manifest_saved":  0,
+        "image_count_total":  0,
+        "failed_count":  20,
+        "status":  "error",
+        "error":  "Invalid object passed in, \u0027:\u0027 or \u0027}\u0027 expected. (4573): [\n  {\n    \"year\": 2020,\n    \"journal\": \"Remote Sensing of Environment\",\n    \"title\": \"Mitigating occlusion effects in Leaf Area Density estimates from Terrestrial LiDAR through a specific kriging method\",\n    \"slug\": \"mitigating_occlusion_effects_in_leaf_area_density_estimates_from_terrestrial_lidar_through_a_specific_kriging_method\",\n    \"article_url\": \"https://doi.org/10.1016/j.rse.2020.111836\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 35,\n    \"primary_domain\": \"natural_geography\",\n    \"primary_domain_label\": \"Natural Geography\",\n    \"primary_subtheme\": \"land_surface_remote_sensing\",\n    \"primary_subtheme_label\": \"Land Surface and Remote Sensing\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=35; source=RECENT10Y_SUPPLEMENT; batch_index=201.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Landscape and Urban Planning\",\n    \"title\": \"Application of airborne LiDAR and GIS in modeling trail erosion along the Appalachian Trail in New Hampshire, USA\",\n    \"slug\": \"application_of_airborne_lidar_and_gis_in_modeling_trail_erosion_along_the_appalachian_trail_in_new_hampshire_usa\",\n    \"article_url\": \"https://doi.org/10.1016/j.landurbplan.2020.103765\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 34,\n    \"primary_domain\": \"natural_geography\",\n    \"primary_domain_label\": \"Natural Geography\",\n    \"primary_subtheme\": \"land_surface_remote_sensing\",\n    \"primary_subtheme_label\": \"Land Surface and Remote Sensing\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=34; source=RECENT10Y_SUPPLEMENT; batch_index=202.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Environmental Research Letters\",\n    \"title\": \"Shifts in regional production as a driver of future global ocean production stoichiometry\",\n    \"slug\": \"shifts_in_regional_production_as_a_driver_of_future_global_ocean_production_stoichiometry\",\n    \"article_url\": \"https://doi.org/10.1088/1748-9326/abc4b0\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 34,\n    \"primary_domain\": \"natural_geography\",\n    \"primary_domain_label\": \"Natural Geography\",\n    \"primary_subtheme\": \"cryosphere_coast_ocean\",\n    \"primary_subtheme_label\": \"Cryosphere, Coast and Ocean\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=34; source=RECENT10Y_SUPPLEMENT; batch_index=203.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Environmental Research Letters\",\n    \"title\": \"Low threshold for nitrogen concentration saturation in headwaters increases regional and coastal delivery\",\n    \"slug\": \"low_threshold_for_nitrogen_concentration_saturation_in_headwaters_increases_regional_and_coastal_delivery\",\n    \"article_url\": \"https://doi.org/10.1088/1748-9326/ab751b\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 33,\n    \"primary_domain\": \"natural_geography\",\n    \"primary_domain_label\": \"Natural Geography\",\n    \"primary_subtheme\": \"cryosphere_coast_ocean\",\n    \"primary_subtheme_label\": \"Cryosphere, Coast and Ocean\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=33; source=RECENT10Y_SUPPLEMENT; batch_index=204.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Earth\u0027s Future\",\n    \"title\": \"Increased Transnational Sea Ice Transport Between Neighboring Arctic States in the 21\u003csup\u003est\u003c/sup\u003e Century\",\n    \"slug\": \"increased_transnational_sea_ice_transport_between_neighboring_arctic_states_in_the_21_sup_st_sup_century\",\n    \"article_url\": \"https://doi.org/10.1029/2019ef001284\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 20,\n    \"primary_domain\": \"natural_geography\",\n    \"primary_domain_label\": \"Natural Geography\",\n    \"primary_subtheme\": \"urban_transport_mobility\",\n    \"primary_subtheme_label\": \"Urban Transport and Mobility\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=20; source=RECENT10Y_SUPPLEMENT; batch_index=205.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Earth\u0027s Future\",\n    \"title\": \"鈥淐ertain Uncertainty: The Role of Internal Climate Variability in Projections of Regional Climate Change and Risk Management鈥?,\n    \"slug\": \"certain_uncertainty_the_role_of_internal_climate_variability_in_projections_of_regional_climate_change_and_risk_manageme\",\n    \"article_url\": \"https://doi.org/10.1029/2020ef001854\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 56,\n    \"primary_domain\": \"natural_geography\",\n    \"primary_domain_label\": \"Natural Geography\",\n    \"primary_subtheme\": \"climate_meteorology\",\n    \"primary_subtheme_label\": \"Climate and Meteorology\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=56; source=RECENT10Y_SUPPLEMENT; batch_index=206.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Remote Sensing of Environment\",\n    \"title\": \"Urbanization and climate change jointly shift land surface phenology in the northern mid-latitude large cities\",\n    \"slug\": \"urbanization_and_climate_change_jointly_shift_land_surface_phenology_in_the_northern_mid_latitude_large_cities\",\n    \"article_url\": \"https://doi.org/10.1016/j.rse.2019.111477\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 53,\n    \"primary_domain\": \"natural_geography\",\n    \"primary_domain_label\": \"Natural Geography\",\n    \"primary_subtheme\": \"climate_meteorology\",\n    \"primary_subtheme_label\": \"Climate and Meteorology\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=53; source=RECENT10Y_SUPPLEMENT; batch_index=207.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Nature Climate Change\",\n    \"title\": \"Wrong-way migrations of benthic species driven by ocean warming and larval transport\",\n    \"slug\": \"wrong_way_migrations_of_benthic_species_driven_by_ocean_warming_and_larval_transport\",\n    \"article_url\": \"https://www.nature.com/articles/s41558-020-0894-x\",\n    \"pdf_url\": \"https://www.nature.com/articles/s41558-020-0894-x.pdf\",\n    \"source_type\": \"html_and_pdf\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 53,\n    \"primary_domain\": \"natural_geography\",\n    \"primary_domain_label\": \"Natural Geography\",\n    \"primary_subtheme\": \"climate_meteorology\",\n    \"primary_subtheme_label\": \"Climate and Meteorology\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=53; source=RECENT10Y_SUPPLEMENT; batch_index=208.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Landscape and Urban Planning\",\n    \"title\": \"Heatwave-induced human health risk assessment in megacities based on heat stress-social vulnerability-human exposure framework\",\n    \"slug\": \"heatwave_induced_human_health_risk_assessment_in_megacities_based_on_heat_stress_social_vulnerability_human_exposure_fra\",\n    \"article_url\": \"https://doi.org/10.1016/j.landurbplan.2020.103907\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 49,\n    \"primary_domain\": \"natural_geography\",\n    \"primary_domain_label\": \"Natural Geography\",\n    \"primary_subtheme\": \"climate_meteorology\",\n    \"primary_subtheme_label\": \"Climate and Meteorology\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=49; source=RECENT10Y_SUPPLEMENT; batch_index=209.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Remote Sensing of Environment\",\n    \"title\": \"Satellite identification of atmospheric-surface-subsurface urban heat islands under clear sky\",\n    \"slug\": \"satellite_identification_of_atmospheric_surface_subsurface_urban_heat_islands_under_clear_sky\",\n    \"article_url\": \"https://doi.org/10.1016/j.rse.2020.112039\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 49,\n    \"primary_domain\": \"natural_geography\",\n    \"primary_domain_label\": \"Natural Geography\",\n    \"primary_subtheme\": \"climate_meteorology\",\n    \"primary_subtheme_label\": \"Climate and Meteorology\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=49; source=RECENT10Y_SUPPLEMENT; batch_index=210.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Environmental Research Letters\",\n    \"title\": \"Mapping the evidence of climate change adaptation policy instruments in Europe\",\n    \"slug\": \"mapping_the_evidence_of_climate_change_adaptation_policy_instruments_in_europe\",\n    \"article_url\": \"https://doi.org/10.1088/1748-9326/ab8fd1\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 48,\n    \"primary_domain\": \"natural_geography\",\n    \"primary_domain_label\": \"Natural Geography\",\n    \"primary_subtheme\": \"climate_meteorology\",\n    \"primary_subtheme_label\": \"Climate and Meteorology\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=48; source=RECENT10Y_SUPPLEMENT; batch_index=211.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Sustainable Cities and Society\",\n    \"title\": \"Evaluation of settlement textures in terms of building energy, economic performance, and outdoor thermal comfort\",\n    \"slug\": \"evaluation_of_settlement_textures_in_terms_of_building_energy_economic_performance_and_outdoor_thermal_comfort\",\n    \"article_url\": \"https://doi.org/10.1016/j.scs.2020.102110\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 70,\n    \"primary_domain\": \"urban_studies\",\n    \"primary_domain_label\": \"Urban Studies\",\n    \"primary_subtheme\": \"urban_climate_heat\",\n    \"primary_subtheme_label\": \"Urban Climate and Heat\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=70; source=RECENT10Y_SUPPLEMENT; batch_index=212.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Urban Climate\",\n    \"title\": \"Effects of landscape composition and patterns on land surface temperature: Urban heat island case study for Nigde, Turkey\",\n    \"slug\": \"effects_of_landscape_composition_and_patterns_on_land_surface_temperature_urban_heat_island_case_study_for_nigde_turkey\",\n    \"article_url\": \"https://doi.org/10.1016/j.uclim.2020.100688\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 61,\n    \"primary_domain\": \"urban_studies\",\n    \"primary_domain_label\": \"Urban Studies\",\n    \"primary_subtheme\": \"urban_climate_heat\",\n    \"primary_subtheme_label\": \"Urban Climate and Heat\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=61; source=RECENT10Y_SUPPLEMENT; batch_index=213.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Landscape and Urban Planning\",\n    \"title\": \"Effects of building density on land surface temperature in China: Spatial patterns and determinants\",\n    \"slug\": \"effects_of_building_density_on_land_surface_temperature_in_china_spatial_patterns_and_determinants\",\n    \"article_url\": \"https://doi.org/10.1016/j.landurbplan.2020.103794\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 58,\n    \"primary_domain\": \"urban_studies\",\n    \"primary_domain_label\": \"Urban Studies\",\n    \"primary_subtheme\": \"urban_form_built_environment\",\n    \"primary_subtheme_label\": \"Urban Form and Built Environment\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=58; source=RECENT10Y_SUPPLEMENT; batch_index=214.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Landscape and Urban Planning\",\n    \"title\": \"Integration of landslide hazard into urban planning across Europe\",\n    \"slug\": \"integration_of_landslide_hazard_into_urban_planning_across_europe\",\n    \"article_url\": \"https://doi.org/10.1016/j.landurbplan.2019.103740\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 52,\n    \"primary_domain\": \"urban_studies\",\n    \"primary_domain_label\": \"Urban Studies\",\n    \"primary_subtheme\": \"urban_planning_governance\",\n    \"primary_subtheme_label\": \"Urban Planning and Governance\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=52; source=RECENT10Y_SUPPLEMENT; batch_index=215.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Landscape and Urban Planning\",\n    \"title\": \"Remote sensing in urban planning: Contributions towards ecologically sound policies?\",\n    \"slug\": \"remote_sensing_in_urban_planning_contributions_towards_ecologically_sound_policies\",\n    \"article_url\": \"https://doi.org/10.1016/j.landurbplan.2020.103921\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 52,\n    \"primary_domain\": \"urban_studies\",\n    \"primary_domain_label\": \"Urban Studies\",\n    \"primary_subtheme\": \"urban_planning_governance\",\n    \"primary_subtheme_label\": \"Urban Planning and Governance\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=52; source=RECENT10Y_SUPPLEMENT; batch_index=216.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Cities\",\n    \"title\": \"Does the urban sprawl matter in Yangtze River Economic Belt, China? An integrated analysis with urban sprawl index and one scenario analysis model\",\n    \"slug\": \"does_the_urban_sprawl_matter_in_yangtze_river_economic_belt_china_an_integrated_analysis_with_urban_sprawl_index_and_one\",\n    \"article_url\": \"https://doi.org/10.1016/j.cities.2020.102611\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 50,\n    \"primary_domain\": \"urban_studies\",\n    \"primary_domain_label\": \"Urban Studies\",\n    \"primary_subtheme\": \"urban_form_built_environment\",\n    \"primary_subtheme_label\": \"Urban Form and Built Environment\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=50; source=RECENT10Y_SUPPLEMENT; batch_index=217.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Sustainable Cities and Society\",\n    \"title\": \"The potential impacts of different traffic management strategies on air pollution and public health for a more sustainable city: A modelling case study from Dublin, Ireland\",\n    \"slug\": \"the_potential_impacts_of_different_traffic_management_strategies_on_air_pollution_and_public_health_for_a_more_sustainab\",\n    \"article_url\": \"https://doi.org/10.1016/j.scs.2020.102229\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 49,\n    \"primary_domain\": \"urban_studies\",\n    \"primary_domain_label\": \"Urban Studies\",\n    \"primary_subtheme\": \"urban_transport_mobility\",\n    \"primary_subtheme_label\": \"Urban Transport and Mobility\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=49; source=RECENT10Y_SUPPLEMENT; batch_index=218.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Cities\",\n    \"title\": \"Comparison of the spatiotemporal mobility patterns among typical subgroups of the actual population with mobile phone data: A case study of Beijing\",\n    \"slug\": \"comparison_of_the_spatiotemporal_mobility_patterns_among_typical_subgroups_of_the_actual_population_with_mobile_phone_da\",\n    \"article_url\": \"https://doi.org/10.1016/j.cities.2020.102670\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 47,\n    \"primary_domain\": \"urban_studies\",\n    \"primary_domain_label\": \"Urban Studies\",\n    \"primary_subtheme\": \"urban_transport_mobility\",\n    \"primary_subtheme_label\": \"Urban Transport and Mobility\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=47; source=RECENT10Y_SUPPLEMENT; batch_index=219.\"\n  },\n  {\n    \"year\": 2020,\n    \"journal\": \"Habitat International\",\n    \"title\": \"Using DMSP/OLS nighttime light data and K鈥搈eans method to identify urban鈥搑ural fringe of megacities\",\n    \"slug\": \"using_dmsp_ols_nighttime_light_data_and_k_means_method_to_identify_urban_rural_fringe_of_megacities\",\n    \"article_url\": \"https://doi.org/10.1016/j.habitatint.2020.102227\",\n    \"pdf_url\": \"\",\n    \"source_type\": \"html_only\",\n    \"source_group\": \"RECENT10Y_SUPPLEMENT\",\n    \"source_priority\": \"R10\",\n    \"selection_score\": 46,\n    \"primary_domain\": \"urban_studies\",\n    \"primary_domain_label\": \"Urban Studies\",\n    \"primary_subtheme\": \"urban_remote_sensing_monitoring\",\n    \"primary_subtheme_label\": \"Urban Remote Sensing and Monitoring\",\n    \"deconstruction_md\": \"\",\n    \"notes\": \"core500 figure acquisition batch. score=46; source=RECENT10Y_SUPPLEMENT; batch_index=220.\"\n  }\n]"
+    },
+    {
+        "batch":  "core500_batch12",
+        "start_index":  220,
+        "html_saved":  20,
+        "pdf_saved":  1,
+        "image_manifest_saved":  20,
+        "image_count_total":  343,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch13",
+        "start_index":  240,
+        "html_saved":  20,
+        "pdf_saved":  3,
+        "image_manifest_saved":  20,
+        "image_count_total":  410,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch14",
+        "start_index":  260,
+        "html_saved":  20,
+        "pdf_saved":  0,
+        "image_manifest_saved":  18,
+        "image_count_total":  200,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch15",
+        "start_index":  280,
+        "html_saved":  20,
+        "pdf_saved":  7,
+        "image_manifest_saved":  20,
+        "image_count_total":  439,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch16",
+        "start_index":  300,
+        "html_saved":  20,
+        "pdf_saved":  0,
+        "image_manifest_saved":  20,
+        "image_count_total":  243,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch17",
+        "start_index":  320,
+        "html_saved":  20,
+        "pdf_saved":  6,
+        "image_manifest_saved":  20,
+        "image_count_total":  270,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch18",
+        "start_index":  340,
+        "html_saved":  20,
+        "pdf_saved":  1,
+        "image_manifest_saved":  20,
+        "image_count_total":  235,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch19",
+        "start_index":  360,
+        "html_saved":  20,
+        "pdf_saved":  6,
+        "image_manifest_saved":  20,
+        "image_count_total":  334,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch20",
+        "start_index":  380,
+        "html_saved":  20,
+        "pdf_saved":  0,
+        "image_manifest_saved":  20,
+        "image_count_total":  144,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch21",
+        "start_index":  400,
+        "html_saved":  20,
+        "pdf_saved":  2,
+        "image_manifest_saved":  20,
+        "image_count_total":  82,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch22",
+        "start_index":  420,
+        "html_saved":  20,
+        "pdf_saved":  4,
+        "image_manifest_saved":  20,
+        "image_count_total":  212,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch23",
+        "start_index":  440,
+        "html_saved":  20,
+        "pdf_saved":  2,
+        "image_manifest_saved":  20,
+        "image_count_total":  101,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch24",
+        "start_index":  460,
+        "html_saved":  20,
+        "pdf_saved":  6,
+        "image_manifest_saved":  20,
+        "image_count_total":  206,
+        "failed_count":  0,
+        "status":  "completed"
+    },
+    {
+        "batch":  "core500_batch25",
+        "start_index":  480,
+        "html_saved":  20,
+        "pdf_saved":  4,
+        "image_manifest_saved":  20,
+        "image_count_total":  90,
+        "failed_count":  0,
+        "status":  "completed"
+    }
+]

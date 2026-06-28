@@ -1,0 +1,62 @@
+﻿[
+    {
+        "journal":  "Habitat International",
+        "title":  "Watershed carbon compensation based on land use change: Evidence from the Yangtze River Economic Belt",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch17\\2022\\Habitat International\\watershed_carbon_compensation_based_on_land_use_change_evidence_from_the_yangtze_river_economic_belt",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2022\\Habitat International\\watershed_carbon_compensation_based_on_land_use_change_evidence_from_the_yangtze_river_economic_belt",
+        "downloaded":  1,
+        "failed":  5,
+        "source_image_count":  6
+    },
+    {
+        "journal":  "Sustainable Cities and Society",
+        "title":  "Using Local Climate Zones to investigate Spatio-temporal evolution of thermal environment at the urban regional level: A case study in Xi\u0027an, China",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch17\\2022\\Sustainable Cities and Society\\using_local_climate_zones_to_investigate_spatio_temporal_evolution_of_thermal_environment_at_the_urban_regional_level_a_",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2022\\Sustainable Cities and Society\\using_local_climate_zones_to_investigate_spatio_temporal_evolution_of_thermal_environment_at_the_urban_regional_level_a_",
+        "downloaded":  10,
+        "failed":  0,
+        "source_image_count":  10
+    },
+    {
+        "journal":  "Landscape and Urban Planning",
+        "title":  "Modeling present and future ecosystem services and environmental justice within an urban-coastal watershed",
+        "year":  2023,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch17\\2023\\Landscape and Urban Planning\\modeling_present_and_future_ecosystem_services_and_environmental_justice_within_an_urban_coastal_watershed",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Landscape and Urban Planning\\modeling_present_and_future_ecosystem_services_and_environmental_justice_within_an_urban_coastal_watershed",
+        "downloaded":  4,
+        "failed":  0,
+        "source_image_count":  4
+    },
+    {
+        "journal":  "Urban Climate",
+        "title":  "Application of land-use regression model with regularization algorithm to assess PM2.5 and PM10 concentration and health risk in Kolkata Metropolitan",
+        "year":  2023,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch17\\2023\\Urban Climate\\application_of_land_use_regression_model_with_regularization_algorithm_to_assess_pm2_5_and_pm10_concentration_and_health",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\application_of_land_use_regression_model_with_regularization_algorithm_to_assess_pm2_5_and_pm10_concentration_and_health",
+        "downloaded":  10,
+        "failed":  0,
+        "source_image_count":  10
+    },
+    {
+        "journal":  "Urban Climate",
+        "title":  "Contribution of future urbanization to summer regional warming in the Pearl River Delta",
+        "year":  2023,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch17\\2023\\Urban Climate\\contribution_of_future_urbanization_to_summer_regional_warming_in_the_pearl_river_delta",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\contribution_of_future_urbanization_to_summer_regional_warming_in_the_pearl_river_delta",
+        "downloaded":  5,
+        "failed":  0,
+        "source_image_count":  5
+    },
+    {
+        "journal":  "Urban Climate",
+        "title":  "Evaluating the contribution of climate change and urbanization to the reversal in maximum surface wind speed decline: Case study in the Yangtze River Economic Belt, China",
+        "year":  2023,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch17\\2023\\Urban Climate\\evaluating_the_contribution_of_climate_change_and_urbanization_to_the_reversal_in_maximum_surface_wind_speed_decline_cas",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch17\\2023\\Urban Climate\\evaluating_the_contribution_of_climate_change_and_urbanization_to_the_reversal_in_maximum_surface_wind_speed_decline_cas",
+        "downloaded":  11,
+        "failed":  0,
+        "source_image_count":  11
+    }
+]

@@ -1,0 +1,182 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123X00109-cov200h.gif",
+        "alt":  "Cities",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_002_Cities.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr1.sml",
+        "alt":  "Fig. 1. Housing density and accra key locations.",
+        "width":  160,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_004_Fig._1._Housing_density_and_accra_key_locations..jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr2.sml",
+        "alt":  "Fig. 2. The percent of households in an EA that are (a) poor, (b) middle income, and (c) affluent across Accra.",
+        "width":  219,
+        "height":  89,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_005_Fig._2._The_percent_of_households_in_an_EA_that_are_(a)_poor,_(b.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr3.sml",
+        "alt":  "Fig. 3. Segregation across Accra EAs. Panel A shows the ICE classification of each EA, and Panel B shows the EA percentage share of each SES group by ICE value. Black lines indicate tertile threshold boundari...",
+        "width":  219,
+        "height":  84,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_006_Fig._3._Segregation_across_Accra_EAs._Panel_A_shows_the_ICE_clas.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr4.sml",
+        "alt":  "Fig. 4. Average Marginal Effects (AMEs) for five household outcome themes. Each column shows the independent effect of an improved outcome as associated with household- or neighbourhood-level SES.",
+        "width":  73,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_007_Fig._4._Average_Marginal_Effects_(AMEs)_for_five_household_outco.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr5.sml",
+        "alt":  "Fig. 5. Average adjusted predictions for improved housing. Panel A: The predicted % of households with ‘improved’ measures for four housing-related variables for the affluent (solid line) vs poor (dashed line...",
+        "width":  82,
+        "height":  162,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_008_Fig._5._Average_adjusted_predictions_for_improved_housing._Panel.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr6.sml",
+        "alt":  "Fig. 6. Average adjusted predictions for improved energy. Panel A: The predicted % of households with ‘improved’ measures for lighting and cooking fuel for the affluent (solid line) vs poor (dashed lines) hou...",
+        "width":  82,
+        "height":  162,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_009_Fig._6._Average_adjusted_predictions_for_improved_energy._Panel_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  533,
+        "height":  545,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  630,
+        "height":  255,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  659,
+        "height":  254,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  383,
+        "height":  858,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  383,
+        "height":  758,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  383,
+        "height":  759,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  383,
+        "height":  759,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  383,
+        "height":  749,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  383,
+        "height":  759,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275123003967-fx1.jpg",
+        "alt":  "Table 2",
+        "width":  535,
+        "height":  424,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_019_Table_2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  23,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2023\\Cities\\strangers_in_a_strange_land_mapping_household_and_neighbourhood_associations_with_improved_wellbeing_outcomes_in_accra_g\\img_023_Feedback.bin",
+        "error":  ""
+    }
+]

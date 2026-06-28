@@ -1,0 +1,262 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095518X00030-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr1.sml",
+        "alt":  "Fig. 1. High-rise and high-density urban morphology in metropolitan areas of Hong Kong.",
+        "width":  219,
+        "height":  58,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_004_Fig._1._High-rise_and_high-density_urban_morphology_in_metropoli.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr2.sml",
+        "alt":  "Fig. 2. Workflow of this study.",
+        "width":  131,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_005_Fig._2._Workflow_of_this_study..jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr3.sml",
+        "alt":  "Fig. 3. Semivariogram modelling of building height.",
+        "width":  219,
+        "height":  117,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_006_Fig._3._Semivariogram_modelling_of_building_height..jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr4.sml",
+        "alt":  "Fig. 4. Nine kinds of different grid geolocation (a) eight shifted directions of grid center point, (b) example of moving grid center point towards north direction.",
+        "width":  219,
+        "height":  59,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_007_Fig._4._Nine_kinds_of_different_grid_geolocation_(a)_eight_shift.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr5.sml",
+        "alt":  "Fig. 5. Comparison of the original raster framework with eight shifted raster frameworks in the cumulative fraction of building height.",
+        "width":  219,
+        "height":  104,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_008_Fig._5._Comparison_of_the_original_raster_framework_with_eight_s.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr6.sml",
+        "alt":  "Fig. 6. Comparison of the original raster framework with eight shifted raster frameworks in the cumulative fraction of building surface fraction.",
+        "width":  219,
+        "height":  104,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_009_Fig._6._Comparison_of_the_original_raster_framework_with_eight_s.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  624,
+        "height":  165,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  389,
+        "height":  486,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  386,
+        "height":  206,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  513,
+        "height":  137,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  668,
+        "height":  317,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  668,
+        "height":  317,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  536,
+        "height":  294,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  602,
+        "height":  791,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  580,
+        "height":  530,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  669,
+        "height":  319,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_019_Fig._10.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr11.jpg",
+        "alt":  "Fig. 11",
+        "width":  580,
+        "height":  382,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_020_Fig._11.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr12.jpg",
+        "alt":  "Fig. 12",
+        "width":  602,
+        "height":  786,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_021_Fig._12.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr13.jpg",
+        "alt":  "Fig. 13",
+        "width":  563,
+        "height":  853,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_022_Fig._13.jpg",
+        "error":  ""
+    },
+    {
+        "index":  23,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr14.jpg",
+        "alt":  "Fig. 14",
+        "width":  557,
+        "height":  853,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_023_Fig._14.jpg",
+        "error":  ""
+    },
+    {
+        "index":  24,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr15.jpg",
+        "alt":  "Fig. 15",
+        "width":  560,
+        "height":  854,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_024_Fig._15.jpg",
+        "error":  ""
+    },
+    {
+        "index":  25,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr16.jpg",
+        "alt":  "Fig. 16",
+        "width":  566,
+        "height":  857,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_025_Fig._16.jpg",
+        "error":  ""
+    },
+    {
+        "index":  26,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr17.jpg",
+        "alt":  "Fig. 17",
+        "width":  560,
+        "height":  855,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_026_Fig._17.jpg",
+        "error":  ""
+    },
+    {
+        "index":  27,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095517300445-gr18.jpg",
+        "alt":  "Fig. 18",
+        "width":  563,
+        "height":  857,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_027_Fig._18.jpg",
+        "error":  ""
+    },
+    {
+        "index":  31,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Urban Climate\\gis_based_mapping_of_local_climate_zone_in_the_high_density_city_of_hong_kong\\img_031_Feedback.bin",
+        "error":  ""
+    }
+]

@@ -1,0 +1,122 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522X00035-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\identifying_the_effect_of_monsoon_floods_on_vegetation_and_land_surface_temperature_by_using_google_earth_engine\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000803-ga1.sml",
+        "alt":  "Unlabelled figure",
+        "width":  219,
+        "height":  99,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\identifying_the_effect_of_monsoon_floods_on_vegetation_and_land_surface_temperature_by_using_google_earth_engine\\img_004_Unlabelled_figure.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000803-gr1.sml",
+        "alt":  "Fig. 1. Study area of the research; (a) 15 countries where around 80% of population is exposed to flood(Source: World Resource Institute); (b) Area of Bangladesh; (c) total number of flood events and fataliti...",
+        "width":  135,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\identifying_the_effect_of_monsoon_floods_on_vegetation_and_land_surface_temperature_by_using_google_earth_engine\\img_005_Fig._1._Study_area_of_the_research;_(a)_15_countries_where_aroun.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000803-gr2.sml",
+        "alt":  "Fig. 2. Flood, NDVI, EVI and LST map of the study area.",
+        "width":  136,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\identifying_the_effect_of_monsoon_floods_on_vegetation_and_land_surface_temperature_by_using_google_earth_engine\\img_006_Fig._2._Flood,_NDVI,_EVI_and_LST_map_of_the_study_area..jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000803-gr3.sml",
+        "alt":  "Fig. 3. Yearly ups and downs of (a) Mean, Minimum and Maximum LST (b) total flooded area, and (c)NDVI and EVI.",
+        "width":  120,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\identifying_the_effect_of_monsoon_floods_on_vegetation_and_land_surface_temperature_by_using_google_earth_engine\\img_007_Fig._3._Yearly_ups_and_downs_of_(a)_Mean,_Minimum_and_Maximum_LS.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000803-gr4.sml",
+        "alt":  "Fig. 4. Grid based analysis. The data from 10,024 grids of each year has been represented in scatter plot. X-axis is the flooded area and Y-axis is the total EVI value for each grid; (a) 2015; (b) 2016; (c) 2...",
+        "width":  150,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\identifying_the_effect_of_monsoon_floods_on_vegetation_and_land_surface_temperature_by_using_google_earth_engine\\img_008_Fig._4._Grid_based_analysis._The_data_from_10,024_grids_of_each_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000803-ga1.jpg",
+        "alt":  "Unlabelled Image",
+        "width":  442,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\identifying_the_effect_of_monsoon_floods_on_vegetation_and_land_surface_temperature_by_using_google_earth_engine\\img_009_Unlabelled_Image.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000803-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  667,
+        "height":  808,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\identifying_the_effect_of_monsoon_floods_on_vegetation_and_land_surface_temperature_by_using_google_earth_engine\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000803-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  711,
+        "height":  858,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\identifying_the_effect_of_monsoon_floods_on_vegetation_and_land_surface_temperature_by_using_google_earth_engine\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000803-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  627,
+        "height":  853,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\identifying_the_effect_of_monsoon_floods_on_vegetation_and_land_surface_temperature_by_using_google_earth_engine\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095522000803-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  711,
+        "height":  777,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\identifying_the_effect_of_monsoon_floods_on_vegetation_and_land_surface_temperature_by_using_google_earth_engine\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\identifying_the_effect_of_monsoon_floods_on_vegetation_and_land_surface_temperature_by_using_google_earth_engine\\img_017_Feedback.bin",
+        "error":  ""
+    }
+]

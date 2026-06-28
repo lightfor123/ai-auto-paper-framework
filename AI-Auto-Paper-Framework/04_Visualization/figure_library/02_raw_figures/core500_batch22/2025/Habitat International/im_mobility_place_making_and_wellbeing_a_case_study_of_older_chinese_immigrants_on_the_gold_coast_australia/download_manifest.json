@@ -1,0 +1,38 @@
+﻿[
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525001584-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525001584-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525001584-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  691,
+        "height":  499,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch22\\2025\\Habitat International\\im_mobility_place_making_and_wellbeing_a_case_study_of_older_chinese_immigrants_on_the_gold_coast_australia\\img_007_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525001584-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525001584-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525001584-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  691,
+        "height":  484,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch22\\2025\\Habitat International\\im_mobility_place_making_and_wellbeing_a_case_study_of_older_chinese_immigrants_on_the_gold_coast_australia\\img_008_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525001584-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525001584-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397525001584-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  691,
+        "height":  516,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch22\\2025\\Habitat International\\im_mobility_place_making_and_wellbeing_a_case_study_of_older_chinese_immigrants_on_the_gold_coast_australia\\img_009_Fig._3.jpg",
+        "error":  ""
+    }
+]

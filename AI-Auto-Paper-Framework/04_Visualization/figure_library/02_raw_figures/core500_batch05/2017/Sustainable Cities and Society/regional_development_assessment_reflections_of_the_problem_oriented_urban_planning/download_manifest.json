@@ -1,0 +1,50 @@
+﻿[
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717304249-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717304249-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717304249-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  565,
+        "height":  516,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch05\\2017\\Sustainable Cities and Society\\regional_development_assessment_reflections_of_the_problem_oriented_urban_planning\\img_008_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717304249-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717304249-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717304249-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  715,
+        "height":  478,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch05\\2017\\Sustainable Cities and Society\\regional_development_assessment_reflections_of_the_problem_oriented_urban_planning\\img_009_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717304249-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717304249-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717304249-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  376,
+        "height":  233,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch05\\2017\\Sustainable Cities and Society\\regional_development_assessment_reflections_of_the_problem_oriented_urban_planning\\img_010_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717304249-gr4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717304249-gr4.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717304249-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  376,
+        "height":  287,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch05\\2017\\Sustainable Cities and Society\\regional_development_assessment_reflections_of_the_problem_oriented_urban_planning\\img_011_Fig._4.jpg",
+        "error":  ""
+    }
+]

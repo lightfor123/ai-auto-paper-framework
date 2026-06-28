@@ -1,0 +1,86 @@
+﻿[
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr1.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 1",
+        "width":  371,
+        "height":  252,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Sustainable Cities and Society\\the_impact_of_spatial_population_distribution_patterns_on_co2_emissions_and_infrastructure_costs_in_a_small_japanese_tow\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr2.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 2",
+        "width":  753,
+        "height":  543,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Sustainable Cities and Society\\the_impact_of_spatial_population_distribution_patterns_on_co2_emissions_and_infrastructure_costs_in_a_small_japanese_tow\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr3.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 3",
+        "width":  791,
+        "height":  414,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Sustainable Cities and Society\\the_impact_of_spatial_population_distribution_patterns_on_co2_emissions_and_infrastructure_costs_in_a_small_japanese_tow\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr4.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 4",
+        "width":  378,
+        "height":  458,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Sustainable Cities and Society\\the_impact_of_spatial_population_distribution_patterns_on_co2_emissions_and_infrastructure_costs_in_a_small_japanese_tow\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr5.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr5.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 5",
+        "width":  791,
+        "height":  320,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Sustainable Cities and Society\\the_impact_of_spatial_population_distribution_patterns_on_co2_emissions_and_infrastructure_costs_in_a_small_japanese_tow\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr6.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr6.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 6",
+        "width":  791,
+        "height":  319,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Sustainable Cities and Society\\the_impact_of_spatial_population_distribution_patterns_on_co2_emissions_and_infrastructure_costs_in_a_small_japanese_tow\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr7.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670718301707-gr7.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 7",
+        "width":  791,
+        "height":  245,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch01\\2018\\Sustainable Cities and Society\\the_impact_of_spatial_population_distribution_patterns_on_co2_emissions_and_infrastructure_costs_in_a_small_japanese_tow\\img_016_Fig._7.jpg",
+        "error":  ""
+    }
+]

@@ -1,0 +1,6 @@
+{
+  "profile_id": "current-user-edge",
+  "browser_exe": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+  "cdp_port": 9333,
+  "start_url": "https://www.sciencedirect.com/science/article/pii/S2212095523000615"
+}

@@ -1,0 +1,74 @@
+﻿[
+    {
+        "index":  1,
+        "src":  "https://media.springernature.com/full/nature-cms/uploads/product/natcities/header-a88afae88fa3420d5e5b375ac24be5e1.svg",
+        "original_src":  "https://media.springernature.com/full/nature-cms/uploads/product/natcities/header-a88afae88fa3420d5e5b375ac24be5e1.svg",
+        "preferred_src":  "",
+        "alt":  "Nature Cities",
+        "width":  211,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch25\\2026\\Nature Cities\\affordable_public_housing_and_intergenerational_mobility\\img_001_Nature_Cities.svg",
+        "error":  ""
+    },
+    {
+        "index":  2,
+        "src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1057%2Fs41599-024-03793-w/MediaObjects/41599_2024_3793_Fig1_HTML.png",
+        "original_src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1057%2Fs41599-024-03793-w/MediaObjects/41599_2024_3793_Fig1_HTML.png",
+        "preferred_src":  "",
+        "alt":  "",
+        "width":  215,
+        "height":  120,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch25\\2026\\Nature Cities\\affordable_public_housing_and_intergenerational_mobility\\img_002_image.png",
+        "error":  ""
+    },
+    {
+        "index":  3,
+        "src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41598-026-36201-1/MediaObjects/41598_2026_36201_Fig1_HTML.png",
+        "original_src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41598-026-36201-1/MediaObjects/41598_2026_36201_Fig1_HTML.png",
+        "preferred_src":  "",
+        "alt":  "",
+        "width":  215,
+        "height":  120,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch25\\2026\\Nature Cities\\affordable_public_housing_and_intergenerational_mobility\\img_003_image.png",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41893-024-01314-w/MediaObjects/41893_2024_1314_Fig1_HTML.png",
+        "original_src":  "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41893-024-01314-w/MediaObjects/41893_2024_1314_Fig1_HTML.png",
+        "preferred_src":  "",
+        "alt":  "",
+        "width":  215,
+        "height":  120,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch25\\2026\\Nature Cities\\affordable_public_housing_and_intergenerational_mobility\\img_004_image.png",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44284-025-00375-y/MediaObjects/44284_2025_375_Fig1_HTML.png",
+        "original_src":  "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44284-025-00375-y/MediaObjects/44284_2025_375_Fig1_HTML.png",
+        "preferred_src":  "",
+        "alt":  "Fig. 1: Joint density of housing consumption ranks of parents and children.",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch25\\2026\\Nature Cities\\affordable_public_housing_and_intergenerational_mobility\\img_005_Fig._1__Joint_density_of_housing_consumption_ranks_of_parents_an.png",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44284-025-00375-y/MediaObjects/44284_2025_375_Fig2_HTML.png",
+        "original_src":  "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44284-025-00375-y/MediaObjects/44284_2025_375_Fig2_HTML.png",
+        "preferred_src":  "",
+        "alt":  "Fig. 2: Correlation between intergenerational rank–rank coefficient and proportion of public housing at subzone level.",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch25\\2026\\Nature Cities\\affordable_public_housing_and_intergenerational_mobility\\img_006_Fig._2__Correlation_between_intergenerational_rank–rank_coeffici.png",
+        "error":  ""
+    }
+]

@@ -1,0 +1,62 @@
+﻿[
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  735,
+        "height":  391,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Habitat International\\spatiotemporal_analysis_of_regional_tourism_development_a_semiparametric_geographically_weighted_regression_model_approa\\img_009_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  357,
+        "height":  334,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Habitat International\\spatiotemporal_analysis_of_regional_tourism_development_a_semiparametric_geographically_weighted_regression_model_approa\\img_010_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  735,
+        "height":  772,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Habitat International\\spatiotemporal_analysis_of_regional_tourism_development_a_semiparametric_geographically_weighted_regression_model_approa\\img_011_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr4.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  735,
+        "height":  711,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Habitat International\\spatiotemporal_analysis_of_regional_tourism_development_a_semiparametric_geographically_weighted_regression_model_approa\\img_012_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr5.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr5.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397518311354-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  735,
+        "height":  706,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Habitat International\\spatiotemporal_analysis_of_regional_tourism_development_a_semiparametric_geographically_weighted_regression_model_approa\\img_013_Fig._5.jpg",
+        "error":  ""
+    }
+]

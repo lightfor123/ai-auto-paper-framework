@@ -1,0 +1,32 @@
+﻿[
+    {
+        "journal":  "Remote Sensing of Environment",
+        "title":  "Evaluating global and regional land warming trends in the past decades with both MODIS and ERA5-Land land surface temperature data",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch15\\2022\\Remote Sensing of Environment\\evaluating_global_and_regional_land_warming_trends_in_the_past_decades_with_both_modis_and_era5_land_land_surface_temper",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\evaluating_global_and_regional_land_warming_trends_in_the_past_decades_with_both_modis_and_era5_land_land_surface_temper",
+        "downloaded":  12,
+        "failed":  0,
+        "source_image_count":  12
+    },
+    {
+        "journal":  "Remote Sensing of Environment",
+        "title":  "From satellite interferometry displacements to potential damage maps: A tool for risk reduction and urban planning",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch15\\2022\\Remote Sensing of Environment\\from_satellite_interferometry_displacements_to_potential_damage_maps_a_tool_for_risk_reduction_and_urban_planning",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Remote Sensing of Environment\\from_satellite_interferometry_displacements_to_potential_damage_maps_a_tool_for_risk_reduction_and_urban_planning",
+        "downloaded":  9,
+        "failed":  0,
+        "source_image_count":  9
+    },
+    {
+        "journal":  "Urban Climate",
+        "title":  "Estimating the cooling effect magnitude of urban vegetation in different climate zones using multi-source remote sensing",
+        "year":  2022,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch15\\2022\\Urban Climate\\estimating_the_cooling_effect_magnitude_of_urban_vegetation_in_different_climate_zones_using_multi_source_remote_sensing",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch15\\2022\\Urban Climate\\estimating_the_cooling_effect_magnitude_of_urban_vegetation_in_different_climate_zones_using_multi_source_remote_sensing",
+        "downloaded":  6,
+        "failed":  0,
+        "source_image_count":  6
+    }
+]

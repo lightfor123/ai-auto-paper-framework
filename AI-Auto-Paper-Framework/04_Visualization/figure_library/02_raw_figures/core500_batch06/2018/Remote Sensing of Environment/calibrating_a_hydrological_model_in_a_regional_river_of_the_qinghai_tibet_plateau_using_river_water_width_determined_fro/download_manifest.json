@@ -1,0 +1,222 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718X00091-cov200h.gif",
+        "alt":  "Remote Sensing of Environment",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_002_Remote_Sensing_of_Environment.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr1.sml",
+        "alt":  "Fig. 1. Upstream region of the Yalongjiang Basin and its location in China.",
+        "width":  152,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_004_Fig._1._Upstream_region_of_the_Yalongjiang_Basin_and_its_locatio.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr2.sml",
+        "alt":  "Fig. 2. Comparison of the water surface area in the Ganzi region between a day in (a) the wet period and (b) the dry period. The river segment for which average water surface width was measured from the image...",
+        "width":  219,
+        "height":  96,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_005_Fig._2._Comparison_of_the_water_surface_area_in_the_Ganzi_region.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr3.sml",
+        "alt":  "Fig. 3. Plots of observed river water surface width derived from high resolution images in relation to observed daily streamflow on the same days, and the curve of best fit.",
+        "width":  219,
+        "height":  151,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_006_Fig._3._Plots_of_observed_river_water_surface_width_derived_from.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr4.sml",
+        "alt":  "Fig. 4. Scheme for calibrating HYMOD using river width observations from space.",
+        "width":  219,
+        "height":  68,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_007_Fig._4._Scheme_for_calibrating_HYMOD_using_river_width_observati.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr5.sml",
+        "alt":  "Fig. 5. Ensemble simulation of river width for 2009–2011, and satellite observations.",
+        "width":  219,
+        "height":  99,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_008_Fig._5._Ensemble_simulation_of_river_width_for_2009–2011,_and_sa.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr6.sml",
+        "alt":  "Fig. 6. Posterior distributions of model parameters conditioned using remote sensing observations (black lines).",
+        "width":  181,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_009_Fig._6._Posterior_distributions_of_model_parameters_conditioned_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  625,
+        "height":  672,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  713,
+        "height":  314,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  322,
+        "height":  222,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  625,
+        "height":  194,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  540,
+        "height":  244,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  714,
+        "height":  647,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  625,
+        "height":  265,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  624,
+        "height":  238,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  625,
+        "height":  429,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  625,
+        "height":  916,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_019_Fig._10.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr11.jpg",
+        "alt":  "Fig. 11",
+        "width":  625,
+        "height":  433,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_020_Fig._11.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr12.jpg",
+        "alt":  "Fig. 12",
+        "width":  625,
+        "height":  222,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_021_Fig._12.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr13.jpg",
+        "alt":  "Fig. 13",
+        "width":  624,
+        "height":  268,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_022_Fig._13.jpg",
+        "error":  ""
+    },
+    {
+        "index":  23,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425718302414-gr14.jpg",
+        "alt":  "Fig. 14",
+        "width":  624,
+        "height":  254,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_023_Fig._14.jpg",
+        "error":  ""
+    },
+    {
+        "index":  27,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch06\\2018\\Remote Sensing of Environment\\calibrating_a_hydrological_model_in_a_regional_river_of_the_qinghai_tibet_plateau_using_river_water_width_determined_fro\\img_027_Feedback.bin",
+        "error":  ""
+    }
+]

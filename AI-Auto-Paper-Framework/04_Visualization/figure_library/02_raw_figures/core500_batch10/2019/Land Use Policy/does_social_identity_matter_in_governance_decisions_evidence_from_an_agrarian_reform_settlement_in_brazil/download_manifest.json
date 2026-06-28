@@ -1,0 +1,42 @@
+﻿[
+    {
+        "index":  3,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837719X00022-cov150h.gif",
+        "alt":  "Land Use Policy",
+        "width":  113,
+        "height":  150,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Land Use Policy\\does_social_identity_matter_in_governance_decisions_evidence_from_an_agrarian_reform_settlement_in_brazil\\img_003_Land_Use_Policy.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837718307117-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  715,
+        "height":  682,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Land Use Policy\\does_social_identity_matter_in_governance_decisions_evidence_from_an_agrarian_reform_settlement_in_brazil\\img_004_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264837718307117-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  659,
+        "height":  259,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Land Use Policy\\does_social_identity_matter_in_governance_decisions_evidence_from_an_agrarian_reform_settlement_in_brazil\\img_005_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Land Use Policy\\does_social_identity_matter_in_governance_decisions_evidence_from_an_agrarian_reform_settlement_in_brazil\\img_009_Feedback.bin",
+        "error":  ""
+    }
+]

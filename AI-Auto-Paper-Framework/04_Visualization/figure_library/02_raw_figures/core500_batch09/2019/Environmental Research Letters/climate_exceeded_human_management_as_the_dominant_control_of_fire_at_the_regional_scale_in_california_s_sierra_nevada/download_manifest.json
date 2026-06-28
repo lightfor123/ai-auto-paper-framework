@@ -1,0 +1,50 @@
+﻿[
+    {
+        "index":  1,
+        "src":  "https://content.cld.iop.org/journals/1748-9326/14/10/104011/revision2/erlab4669f1_hr.jpg",
+        "original_src":  "https://content.cld.iop.org/journals/1748-9326/14/10/104011/revision2/erlab4669f1_hr.jpg",
+        "preferred_src":  "",
+        "alt":  "Figure 1. Map of study site. Swamp Lake is located in the Sierra Nevada Mountains of California. Red shading depicts areas burned between CE 1878–2018 (California’s Fire Perimeter dataset; available at: http://frap.fire.ca.gov/data/statewide/FGDC_metadata/fire15_1_metadata.xml). The inset shows Swamp Lake’s location within Yosemite National Park. Download figure: Standard imageHigh-resolution image",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch09\\2019\\Environmental Research Letters\\climate_exceeded_human_management_as_the_dominant_control_of_fire_at_the_regional_scale_in_california_s_sierra_nevada\\img_001_Figure_1._Map_of_study_site._Swamp_Lake_is_located_in_the_Sierra.jpg",
+        "error":  ""
+    },
+    {
+        "index":  3,
+        "src":  "https://content.cld.iop.org/journals/1748-9326/14/10/104011/revision2/erlab4669f2_hr.jpg",
+        "original_src":  "https://content.cld.iop.org/journals/1748-9326/14/10/104011/revision2/erlab4669f2_hr.jpg",
+        "preferred_src":  "",
+        "alt":  "Figure 2. Accumulation rates of charcoal particles (CHARs) 63–150 μm (A), and \u003e250 μm (C) preserved in the Swamp lake sediment core. (B). Correlations (200 year moving window) of these CHARs. Download figure: Standard imageHigh-resolution image",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch09\\2019\\Environmental Research Letters\\climate_exceeded_human_management_as_the_dominant_control_of_fire_at_the_regional_scale_in_california_s_sierra_nevada\\img_003_Figure_2._Accumulation_rates_of_charcoal_particles_(CHARs)_63–15.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://content.cld.iop.org/journals/1748-9326/14/10/104011/revision2/erlab4669f3_hr.jpg",
+        "original_src":  "https://content.cld.iop.org/journals/1748-9326/14/10/104011/revision2/erlab4669f3_hr.jpg",
+        "preferred_src":  "",
+        "alt":  "Figure 3. Swamp Lake fire history data and paleoclimatological and archaeological datasets. Correlation ((A); 200 year window) of smoothed CHARs (100 year lowess). Periods of spatial heterogeneity are depicted by gray shading. Millennial and centennial changes in temperature ((B); (Trouet et al 2013)) and aridity ((C); (Cook et al 1999, 2004)) generally correspond to variations in CHAR63–150 (D), and CHAR250 (E), which record fire history within 150 and 25 km, respectively. Changes in debitage-based population estimates ((F); (Hull 2009)) correspond to local fire history variations (\u003c25 km) and periods of spatial heterogeneity of fire history. Dashed vertical lines highlight periods of climate-controlled fire activity (red and brown for temperature and aridity, respectively). Download figure: Standard imageHigh-resolution image",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch09\\2019\\Environmental Research Letters\\climate_exceeded_human_management_as_the_dominant_control_of_fire_at_the_regional_scale_in_california_s_sierra_nevada\\img_005_Figure_3._Swamp_Lake_fire_history_data_and_paleoclimatological_a.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://content.cld.iop.org/journals/1748-9326/14/10/104011/revision2/erlab4669f4_hr.jpg",
+        "original_src":  "https://content.cld.iop.org/journals/1748-9326/14/10/104011/revision2/erlab4669f4_hr.jpg",
+        "preferred_src":  "",
+        "alt":  "Figure 4. Fire, climate, and population history of the last two centuries. Significant deviations of fire-climate relationships occurred during the period of federal fire suppression policy (gray box). Before fire suppression, decadal and annual changes in temperature ((A); (Trouet et al 2013, NOAA 2019)) and aridity ((B); (Cook et al 1999, 2004)) correspond to variations in regional (150 km) and local (25 km) area burned (CHAR63–150 (C) and CHAR250 (D)). Debitage-based population estimates ((E); (Hull 2009)) and the number of recreational visitors to Yosemite ((E); (National Park Service 2018)) correspond to local fire history variations (\u003c25 km). Download figure: Standard imageHigh-resolution image",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch09\\2019\\Environmental Research Letters\\climate_exceeded_human_management_as_the_dominant_control_of_fire_at_the_regional_scale_in_california_s_sierra_nevada\\img_007_Figure_4._Fire,_climate,_and_population_history_of_the_last_two_.jpg",
+        "error":  ""
+    }
+]

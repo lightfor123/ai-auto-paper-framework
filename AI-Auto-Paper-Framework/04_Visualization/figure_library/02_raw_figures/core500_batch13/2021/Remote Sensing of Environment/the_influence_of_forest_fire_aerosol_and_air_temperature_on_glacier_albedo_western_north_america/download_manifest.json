@@ -1,0 +1,172 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721X00144-cov200h.gif",
+        "alt":  "Remote Sensing of Environment",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_002_Remote_Sensing_of_Environment.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr1.sml",
+        "alt":  "Fig. 1. The glaciated regions of western North America contained in the Randolf Glacier Inventory zones 1 and 2 were delineated into 17 regions. The small glaciers in California and the glaciers furthest west...",
+        "width":  127,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_004_Fig._1._The_glaciated_regions_of_western_North_America_contained.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr2.sml",
+        "alt":  "Fig. 2. Comparison of MODIS daily snow albedo, version 6, captured by Terra and Aqua satellites between 2003 and 2019. The points are the monthly averages of all available albedo data for each of the Central ...",
+        "width":  82,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_005_Fig._2._Comparison_of_MODIS_daily_snow_albedo,_version_6,_captur.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr3.sml",
+        "alt":  "Fig. 3. Anomaly plots for Albedo, ERA temperature and AOD, where individual years are subtracted from the 20year average for each region. August average MOD10A1 albedo 2000 to 2019 time series (Panel A) for t...",
+        "width":  164,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_006_Fig._3._Anomaly_plots_for_Albedo,_ERA_temperature_and_AOD,_where.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr4.sml",
+        "alt":  "Fig. 4. August normalised amount of albedo grid cells which are not statistically significant (ns), statistically significant displaying a negative trend (sn) and statistically significant displaying a positi...",
+        "width":  162,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_007_Fig._4._August_normalised_amount_of_albedo_grid_cells_which_are_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr5.sml",
+        "alt":  "Fig. 5. Annual area of forest fires compared to JJA average aerosol optical depth displayed as log10. The two regions in the southern United States have been omitted. The area burned includes for the northern...",
+        "width":  165,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_008_Fig._5._Annual_area_of_forest_fires_compared_to_JJA_average_aero.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr6.sml",
+        "alt":  "Fig. 6. Annual area of forest fires compared to JJA average aerosol optical depth displayed as log10. The Central Rockies (CR) and Southern Rockies (SR) regions are compared to the amount of annual area burne...",
+        "width":  159,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_009_Fig._6._Annual_area_of_forest_fires_compared_to_JJA_average_aero.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  467,
+        "height":  600,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  387,
+        "height":  772,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  774,
+        "height":  771,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  387,
+        "height":  391,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  387,
+        "height":  385,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  387,
+        "height":  399,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  467,
+        "height":  632,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  329,
+        "height":  508,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425721004521-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  711,
+        "height":  620,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Remote Sensing of Environment\\the_influence_of_forest_fire_aerosol_and_air_temperature_on_glacier_albedo_western_north_america\\img_022_Feedback.bin",
+        "error":  ""
+    }
+]

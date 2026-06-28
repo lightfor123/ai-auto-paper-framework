@@ -1,0 +1,152 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717X00102-cov200h.gif",
+        "alt":  "Remote Sensing of Environment",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_002_Remote_Sensing_of_Environment.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr1.sml",
+        "alt":  "Fig. 1. Location of Cubit\u0027s Gap Subdelta and surrounding water bodies on Landsat OLI image bands 7, 5, 3 in RGB. Red squares are locations of field sites. Louisiana image is from USGS.",
+        "width":  185,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_004_Fig._1._Location_of_Cubit\u0027s_Gap_Subdelta_and_surrounding_water_b.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr2.sml",
+        "alt":  "Fig. 2. Natural Difference Water Index (NDWI): A) 2000 Landsat ETM NDWI of Bands 1 (blue) and 5. B) 2015 Landsat OLI NDWI of Bands 2 (blue) and 6.",
+        "width":  219,
+        "height":  97,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_005_Fig._2._Natural_Difference_Water_Index_(NDWI)__A)_2000_Landsat_E.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr3.sml",
+        "alt":  "Fig. 3. Natural Difference Water Index (NDWI): A) 2000 Landsat ETM NDWI of Bands 2 (green) and 5. B) 2015 Landsat OLI NDWI of Bands 3 (green) and 6.",
+        "width":  219,
+        "height":  97,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_006_Fig._3._Natural_Difference_Water_Index_(NDWI)__A)_2000_Landsat_E.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr4.sml",
+        "alt":  "Fig. 4. Zoomed in view of Landsat OLI NDWI values and water area (WC) percentage in the pixel: A) 2015 Landsat OLI NDWI of Bands 2 (blue) and 6. B) 2015 Landsat OLI NDWI of Bands 3 (green) and 6. C) SPOT-7 zo...",
+        "width":  180,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_007_Fig._4._Zoomed_in_view_of_Landsat_OLI_NDWI_values_and_water_area.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr5.sml",
+        "alt":  "Fig. 5. Landsat NDWI classified map: A) 2000 Landsat ETM+. B) 2015 Landsat OLI.",
+        "width":  219,
+        "height":  97,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_008_Fig._5._Landsat_NDWI_classified_map__A)_2000_Landsat_ETM+._B)_20.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr6.sml",
+        "alt":  "Fig. 6. Land loss and gain change map of the Cubit\u0027s Gap Subdelta (CGSD).",
+        "width":  184,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_009_Fig._6._Land_loss_and_gain_change_map_of_the_Cubit\u0027s_Gap_Subdelt.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr1.jpg",
+        "alt":  "Fig. 1:",
+        "width":  535,
+        "height":  473,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr2.jpg",
+        "alt":  "Fig. 2.",
+        "width":  802,
+        "height":  354,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_011_Fig._2..jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr3.jpg",
+        "alt":  "Fig. 3.",
+        "width":  802,
+        "height":  354,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_012_Fig._3..jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr4.jpg",
+        "alt":  "Fig. 4.",
+        "width":  802,
+        "height":  731,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_013_Fig._4..jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr5.jpg",
+        "alt":  "Fig. 5.",
+        "width":  802,
+        "height":  355,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_014_Fig._5..jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr6.jpg",
+        "alt":  "Fig. 6.",
+        "width":  535,
+        "height":  476,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_019_Fig._6..jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717302894-gr7.jpg",
+        "alt":  "Fig. 7:",
+        "width":  695,
+        "height":  1053,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_020_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  24,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\propensity_for_erosion_and_deposition_in_a_deltaic_wetland_complex_implications_for_river_management_and_coastal_restora\\img_024_Feedback.bin",
+        "error":  ""
+    }
+]

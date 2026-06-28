@@ -1,0 +1,26 @@
+﻿[
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026483772030627X-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026483772030627X-gr1.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 1",
+        "width":  659,
+        "height":  282,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch14\\2021\\Land Use Policy\\urban_resilience_in_climate_change_hotspot\\img_006_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026483772030627X-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S026483772030627X-gr2.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig. 2",
+        "width":  376,
+        "height":  357,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch14\\2021\\Land Use Policy\\urban_resilience_in_climate_change_hotspot\\img_007_Fig._2.jpg",
+        "error":  ""
+    }
+]

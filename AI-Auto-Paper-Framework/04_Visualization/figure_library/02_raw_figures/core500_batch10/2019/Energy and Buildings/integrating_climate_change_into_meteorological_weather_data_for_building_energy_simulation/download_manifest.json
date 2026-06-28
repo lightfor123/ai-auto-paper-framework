@@ -1,0 +1,262 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818X00218-cov200h.gif",
+        "alt":  "Energy and Buildings",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_002_Energy_and_Buildings.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr1.sml",
+        "alt":  "Fig. 1. Dry bulb temperature power spectrum.",
+        "width":  219,
+        "height":  102,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_004_Fig._1._Dry_bulb_temperature_power_spectrum..jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr2.sml",
+        "alt":  "Fig. 2. Comparison between Fourier Series model and original dry bulb temperature (daily average profile).",
+        "width":  219,
+        "height":  111,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_005_Fig._2._Comparison_between_Fourier_Series_model_and_original_dry.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr3.sml",
+        "alt":  "Fig. 3. Comparison between Fourier Series model and original dry bulb temperature (hourly profile for one week).",
+        "width":  219,
+        "height":  108,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_006_Fig._3._Comparison_between_Fourier_Series_model_and_original_dry.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr4.sml",
+        "alt":  "Fig. 4. Dry bulb temperature residuals of the Fourier Series.",
+        "width":  219,
+        "height":  108,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_007_Fig._4._Dry_bulb_temperature_residuals_of_the_Fourier_Series..jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr5.sml",
+        "alt":  "Fig. 5. Autocorrelation function of dry bulb temperature Fourier series residuals.",
+        "width":  219,
+        "height":  146,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_008_Fig._5._Autocorrelation_function_of_dry_bulb_temperature_Fourier.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr6.sml",
+        "alt":  "Fig. 6. Partial autocorrelation function of dry bulb temperature Fourier series residuals.",
+        "width":  219,
+        "height":  146,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_009_Fig._6._Partial_autocorrelation_function_of_dry_bulb_temperature.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  362,
+        "height":  169,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  455,
+        "height":  230,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  462,
+        "height":  229,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  449,
+        "height":  221,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  489,
+        "height":  326,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  489,
+        "height":  326,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  459,
+        "height":  230,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_016_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  449,
+        "height":  221,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_017_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  462,
+        "height":  230,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_018_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  459,
+        "height":  253,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_019_Fig._10.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr11.jpg",
+        "alt":  "Fig. 11",
+        "width":  460,
+        "height":  250,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_020_Fig._11.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr12.jpg",
+        "alt":  "Fig. 12",
+        "width":  574,
+        "height":  316,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_021_Fig._12.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr13.jpg",
+        "alt":  "Fig. 13",
+        "width":  566,
+        "height":  244,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_022_Fig._13.jpg",
+        "error":  ""
+    },
+    {
+        "index":  23,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr14.jpg",
+        "alt":  "Fig. 14",
+        "width":  567,
+        "height":  317,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_023_Fig._14.jpg",
+        "error":  ""
+    },
+    {
+        "index":  24,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr15.jpg",
+        "alt":  "Fig. 15",
+        "width":  566,
+        "height":  244,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_024_Fig._15.jpg",
+        "error":  ""
+    },
+    {
+        "index":  25,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr16.jpg",
+        "alt":  "Fig. 16",
+        "width":  524,
+        "height":  263,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_025_Fig._16.jpg",
+        "error":  ""
+    },
+    {
+        "index":  26,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr17.jpg",
+        "alt":  "Fig. 17",
+        "width":  577,
+        "height":  287,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_026_Fig._17.jpg",
+        "error":  ""
+    },
+    {
+        "index":  27,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0378778818323296-gr18.jpg",
+        "alt":  "Fig. 18",
+        "width":  577,
+        "height":  288,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_027_Fig._18.jpg",
+        "error":  ""
+    },
+    {
+        "index":  31,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch10\\2019\\Energy and Buildings\\integrating_climate_change_into_meteorological_weather_data_for_building_energy_simulation\\img_031_Feedback.bin",
+        "error":  ""
+    }
+]

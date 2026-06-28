@@ -1,0 +1,122 @@
+﻿[
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  313,
+        "height":  710,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch20\\2024\\Cities\\greening_the_compact_city_unarticulated_tensions_and_incremental_advances_in_municipal_climate_action_plans\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  745,
+        "height":  192,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch20\\2024\\Cities\\greening_the_compact_city_unarticulated_tensions_and_incremental_advances_in_municipal_climate_action_plans\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  536,
+        "height":  187,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch20\\2024\\Cities\\greening_the_compact_city_unarticulated_tensions_and_incremental_advances_in_municipal_climate_action_plans\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr4.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  595,
+        "height":  202,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch20\\2024\\Cities\\greening_the_compact_city_unarticulated_tensions_and_incremental_advances_in_municipal_climate_action_plans\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr5.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr5.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  722,
+        "height":  442,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch20\\2024\\Cities\\greening_the_compact_city_unarticulated_tensions_and_incremental_advances_in_municipal_climate_action_plans\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr6.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr6.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  489,
+        "height":  259,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch20\\2024\\Cities\\greening_the_compact_city_unarticulated_tensions_and_incremental_advances_in_municipal_climate_action_plans\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-fx1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-fx1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-fx1.jpg",
+        "alt":  "Appendix 1",
+        "width":  668,
+        "height":  612,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch20\\2024\\Cities\\greening_the_compact_city_unarticulated_tensions_and_incremental_advances_in_municipal_climate_action_plans\\img_016_Appendix_1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-fx2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-fx2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-fx2.jpg",
+        "alt":  "Appendix 2",
+        "width":  491,
+        "height":  293,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch20\\2024\\Cities\\greening_the_compact_city_unarticulated_tensions_and_incremental_advances_in_municipal_climate_action_plans\\img_017_Appendix_2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-fx3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-fx3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-fx3.jpg",
+        "alt":  "Appendix 3",
+        "width":  392,
+        "height":  249,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch20\\2024\\Cities\\greening_the_compact_city_unarticulated_tensions_and_incremental_advances_in_municipal_climate_action_plans\\img_018_Appendix_3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-fx4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-fx4.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0264275124004657-fx4.jpg",
+        "alt":  "Appendix 4",
+        "width":  392,
+        "height":  264,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch20\\2024\\Cities\\greening_the_compact_city_unarticulated_tensions_and_incremental_advances_in_municipal_climate_action_plans\\img_019_Appendix_4.jpg",
+        "error":  ""
+    }
+]

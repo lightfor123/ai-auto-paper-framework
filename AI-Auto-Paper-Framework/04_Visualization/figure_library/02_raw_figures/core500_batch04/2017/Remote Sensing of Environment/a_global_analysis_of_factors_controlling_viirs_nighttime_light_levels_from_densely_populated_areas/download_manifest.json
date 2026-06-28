@@ -1,0 +1,262 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425716X00168-cov200h.gif",
+        "alt":  "Remote Sensing of Environment",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_002_Remote_Sensing_of_Environment.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr1ab.sml",
+        "alt":  "Fig. 1. The distribution of the 4153 urban areas analyzed in this study, presenting mean VIIRS radiance values in January 2014 (a) and in July 2014 (b). Changes in brightness between the two months are given ...",
+        "width":  116,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_004_Fig._1._The_distribution_of_the_4153_urban_areas_analyzed_in_thi.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr2.sml",
+        "alt":  "Fig. 2. VIIRS radiance values in January 2014 (first and third row) and Landscan population density (per square kilometer; second and fourth row) in 2012 in six selected urban areas, ordered by their brightne...",
+        "width":  105,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_005_Fig._2._VIIRS_radiance_values_in_January_2014_(first_and_third_r.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr3.sml",
+        "alt":  "Fig. 3. VIIRS radiance values in January 2014 (first and third row) and Landscan population (per square kilometer, second and fourth row) in 2012 in six selected urban areas, ordered by their brightness from ...",
+        "width":  106,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_006_Fig._3._VIIRS_radiance_values_in_January_2014_(first_and_third_r.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr4.sml",
+        "alt":  "Fig. 4. Changes in VIIRS brightness values between January 2014 and July 2014, as a function of: (a) changes in NDVI values; (b) changes in snow cover values; (c) changes in cloud-free coverage. The largest 2...",
+        "width":  84,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_007_Fig._4._Changes_in_VIIRS_brightness_values_between_January_2014_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr5.sml",
+        "alt":  "Fig. 5. Mean VIIRS radiance values in January 2014 in the 200 largest urban areas, as a function of percent urban area.",
+        "width":  219,
+        "height":  144,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_008_Fig._5._Mean_VIIRS_radiance_values_in_January_2014_in_the_200_la.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr6.sml",
+        "alt":  "Fig. 6. Mean VIIRS radiance values in January 2014 in the 200 largest urban areas, as a function of mean NDVI values (a); Difference between January and July VIIRS brightness values in the largest 200 urban a...",
+        "width":  124,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_009_Fig._6._Mean_VIIRS_radiance_values_in_January_2014_in_the_200_la.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr1ab.jpg",
+        "alt":  "Fig. 1",
+        "width":  596,
+        "height":  839,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr1cd.jpg",
+        "alt":  "Fig. 1",
+        "width":  596,
+        "height":  840,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_011_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  678,
+        "height":  1055,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_012_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  686,
+        "height":  1057,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_013_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  512,
+        "height":  995,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_014_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  501,
+        "height":  330,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_015_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  16,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  518,
+        "height":  685,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_016_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr7.jpg",
+        "alt":  "Fig. 7",
+        "width":  512,
+        "height":  348,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_017_Fig._7.jpg",
+        "error":  ""
+    },
+    {
+        "index":  18,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr8.jpg",
+        "alt":  "Fig. 8",
+        "width":  514,
+        "height":  680,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_018_Fig._8.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr9.jpg",
+        "alt":  "Fig. 9",
+        "width":  390,
+        "height":  261,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_019_Fig._9.jpg",
+        "error":  ""
+    },
+    {
+        "index":  20,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr10.jpg",
+        "alt":  "Fig. 10",
+        "width":  625,
+        "height":  407,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_020_Fig._10.jpg",
+        "error":  ""
+    },
+    {
+        "index":  21,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr11.jpg",
+        "alt":  "Fig. 11",
+        "width":  669,
+        "height":  415,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_021_Fig._11.jpg",
+        "error":  ""
+    },
+    {
+        "index":  22,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr12.jpg",
+        "alt":  "Fig. 12",
+        "width":  519,
+        "height":  354,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_022_Fig._12.jpg",
+        "error":  ""
+    },
+    {
+        "index":  23,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr13.jpg",
+        "alt":  "Fig. 13",
+        "width":  515,
+        "height":  345,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_023_Fig._13.jpg",
+        "error":  ""
+    },
+    {
+        "index":  24,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr14.jpg",
+        "alt":  "Fig. 14",
+        "width":  534,
+        "height":  358,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_024_Fig._14.jpg",
+        "error":  ""
+    },
+    {
+        "index":  25,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr15.jpg",
+        "alt":  "Fig. 15",
+        "width":  536,
+        "height":  358,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_025_Fig._15.jpg",
+        "error":  ""
+    },
+    {
+        "index":  26,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr16.jpg",
+        "alt":  "Fig. 16",
+        "width":  535,
+        "height":  366,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_026_Fig._16.jpg",
+        "error":  ""
+    },
+    {
+        "index":  27,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0034425717300056-gr17.jpg",
+        "alt":  "Fig. 17",
+        "width":  358,
+        "height":  846,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_027_Fig._17.jpg",
+        "error":  ""
+    },
+    {
+        "index":  31,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch04\\2017\\Remote Sensing of Environment\\a_global_analysis_of_factors_controlling_viirs_nighttime_light_levels_from_densely_populated_areas\\img_031_Feedback.bin",
+        "error":  ""
+    }
+]

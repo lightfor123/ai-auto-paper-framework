@@ -1,0 +1,38 @@
+﻿[
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204621001328-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204621001328-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204621001328-gr1.jpg",
+        "alt":  "",
+        "width":  600,
+        "height":  799,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch14\\2021\\Landscape and Urban Planning\\the_influence_of_model_frameworks_in_spatial_planning_of_regional_climate_adaptive_connectivity_for_conservation_plannin\\img_007_image.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204621001328-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204621001328-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204621001328-gr2.jpg",
+        "alt":  "",
+        "width":  689,
+        "height":  876,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch14\\2021\\Landscape and Urban Planning\\the_influence_of_model_frameworks_in_spatial_planning_of_regional_climate_adaptive_connectivity_for_conservation_plannin\\img_008_image.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204621001328-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204621001328-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0169204621001328-gr3.jpg",
+        "alt":  "",
+        "width":  600,
+        "height":  683,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch14\\2021\\Landscape and Urban Planning\\the_influence_of_model_frameworks_in_spatial_planning_of_regional_climate_adaptive_connectivity_for_conservation_plannin\\img_009_image.jpg",
+        "error":  ""
+    }
+]

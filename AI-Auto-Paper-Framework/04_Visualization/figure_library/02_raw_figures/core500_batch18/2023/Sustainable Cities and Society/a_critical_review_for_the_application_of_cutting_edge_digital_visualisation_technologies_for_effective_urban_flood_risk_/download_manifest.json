@@ -1,0 +1,50 @@
+﻿[
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670723005693-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670723005693-gr1.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig 1",
+        "width":  792,
+        "height":  826,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch18\\2023\\Sustainable Cities and Society\\a_critical_review_for_the_application_of_cutting_edge_digital_visualisation_technologies_for_effective_urban_flood_risk_\\img_008_Fig_1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670723005693-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670723005693-gr2.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig 2",
+        "width":  809,
+        "height":  446,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch18\\2023\\Sustainable Cities and Society\\a_critical_review_for_the_application_of_cutting_edge_digital_visualisation_technologies_for_effective_urban_flood_risk_\\img_009_Fig_2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670723005693-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670723005693-gr3.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig 3",
+        "width":  715,
+        "height":  537,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch18\\2023\\Sustainable Cities and Society\\a_critical_review_for_the_application_of_cutting_edge_digital_visualisation_technologies_for_effective_urban_flood_risk_\\img_010_Fig_3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670723005693-gr4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670723005693-gr4.jpg",
+        "preferred_src":  "",
+        "alt":  "Fig 4",
+        "width":  601,
+        "height":  448,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch18\\2023\\Sustainable Cities and Society\\a_critical_review_for_the_application_of_cutting_edge_digital_visualisation_technologies_for_effective_urban_flood_risk_\\img_011_Fig_4.jpg",
+        "error":  ""
+    }
+]

@@ -1,0 +1,2314 @@
+﻿
+## 2026-06-02 core500 closed to 500/500
+
+- Continued from the verified `481 / 500` state with only:
+  - `core500_batch23` -> `1`
+  - `core500_batch21` -> `18`
+- First rechecked the last `batch23` blocker:
+  - `core500_447` / `10.1016/j.landusepol.2025.107554`
+  - live `Inspect-ElsevierPageViaCdp.mjs` on both `9332` and `9333` confirmed a full ScienceDirect article with real figure assets
+  - reran:
+    - `Capture-ElsevierPaperPackageViaCdp.mjs 9332 core500_447`
+    - success: `image_count = 23`
+  - then ran unrestricted raw download against that refreshed package
+    - result: `downloaded = 10`, `failed = 0`
+- Then bulk-cleared `core500_batch21`.
+- First pass on `9333` succeeded for most rows:
+  - `core500_403`
+  - `404`
+  - `406`
+  - `407`
+  - `408`
+  - `409`
+  - `410`
+  - `411`
+  - `413`
+  - `414`
+  - `415`
+  - `416`
+  - `417`
+  - `418`
+  - `420`
+- Fallback on `9332` then recovered:
+  - `core500_401`
+  - `core500_402`
+- The final stubborn row was:
+  - `core500_405` / `10.1016/j.habitatint.2024.103044`
+  - initial capture attempts still returned `challenge_or_empty_snapshot`
+  - direct live inspect on both `9332` and `9333` later showed a full ScienceDirect article with real figure assets
+  - reran:
+    - `Capture-ElsevierPaperPackageViaCdp.mjs 9332 core500_405`
+    - success: `image_count = 20`
+- Unrestricted raw downloads were then executed against:
+  - the refreshed `core500_447` package root
+  - all refreshed `core500_batch21` package roots
+- Representative raw results:
+  - `core500_447` -> `10`
+  - `core500_401` -> `19`
+  - `core500_402` -> `7`
+  - `core500_403` -> `10`
+  - `core500_404` -> `5`
+  - `core500_405` -> `7`
+  - `core500_406` -> `0` with `source_image_count = 0` and final zero-figure completion semantics
+  - `core500_407` -> `3`
+  - `core500_408` -> `5`
+  - `core500_409` -> `7`
+  - `core500_410` -> `12`
+  - `core500_411` -> `5`
+  - `core500_413` -> `12`
+  - `core500_414` -> `15`
+  - `core500_415` -> `9`
+  - `core500_416` -> `8`
+  - `core500_417` -> `10`
+  - `core500_418` -> `8`
+  - `core500_420` -> `9`
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Final verified truth:
+  - `downloaded = 500`
+  - `review_required = 0`
+  - `not_started = 0`
+  - `partial = 0`
+  - `manifest_only = 0`
+  - `acquired_papers = 489`
+  - `raw_downloaded_total = 3824`
+  - `raw_failed_total = 0`
+- Completion evidence:
+  - `paper_manifest_core500.csv` has no remaining non-downloaded rows
+  - `core500_figure_progress_data.js` overview now reports:
+    - `fully_downloaded_papers = 500`
+    - `review_required_papers = 0`
+    - `not_started_papers = 0`
+- Outcome:
+  - `core500_recent10y_with_a1` figure library is now fully closed again under the stricter high-res-original validation regime.
+
+## 2026-06-02 remaining not_started tail cleared
+
+- Continued directly from the verified post-`batch24` truth.
+- The remaining global `not_started` rows were:
+  - `core500_162` / `10.1088/1748-9326/ab4669` (`Environmental Research Letters`)
+  - `core500_163` / `10.1029/2019GL084367` (`Geophysical Research Letters`)
+  - `core500_164` / `10.1029/2019GL084101` (`Geophysical Research Letters`)
+- Built:
+  - `journal_access_lab/temp/core500_batch09_not_started_manifest.json`
+- Reacquired all three into the indexed `core500_batch09` package tree with:
+  - `Acquire-PaperPackage.ps1`
+  - current-user Edge profile config on `9333`
+- First reacquire pass results:
+  - `core500_162` -> `image_count = 17`
+  - `core500_163` -> stale Wiley shell only (`image_count = 2`)
+  - `core500_164` -> `image_count = 22`
+- Ran targeted figure recovery:
+  - `Download-WileyImagesViaCdp.mjs --port 9333 core500_163 core500_164`
+  - `Download-ErlImagesViaCdp.mjs --port 9333 core500_162`
+- First direct outcomes:
+  - `core500_164` downloaded figures successfully
+  - `core500_163` downloaded `0`
+  - `core500_162` downloaded `0`
+- Diagnosed both zero-download cases:
+  - `core500_163` still had a stale package manifest dominated by Wiley branding assets and needed another reacquire pass
+  - `core500_162` already had valid `content.cld.iop.org` figure URLs, but browser-side direct fetch still returned `no_network_response`
+- Retried `Acquire-PaperPackage.ps1` for the same 3-paper manifest on the alternate CDP profile, which fixed the GRL shell issue:
+  - `core500_163` -> upgraded to a real Wiley article package with `image_count = 23`
+  - `core500_162` -> refreshed to `image_count = 20`
+  - `core500_164` remained valid
+- Inspected `core500_163` and found its refreshed manifest now included the real figure assets (`grl59750-fig-0001-m.png` etc.).
+- Patched:
+  - `journal_access_lab/scripts/Download-WileyImagesViaCdp.mjs`
+    - now filters `bat.bing.com`, Twitter ads endpoints, and `*.cover.*` issue-cover artifacts so single-paper Wiley retries do not overcount junk payloads
+- Reran:
+  - `Download-WileyImagesViaCdp.mjs --port 9333 core500_163`
+  - result: `downloaded = 4`
+- For `core500_162`, bypassed the failing browser-fetch route and used unrestricted raw download from the refreshed ERL package manifest:
+  - `Download-ImageManifestToFigureLibrary.ps1`
+  - result: `downloaded = 4`, `failed = 0`
+- After rebuild:
+  - `core500_162` -> `downloaded`
+  - `core500_163` -> `downloaded`
+  - `core500_164` -> `downloaded`
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Final checked truth after clearing the global `not_started` tail:
+  - `acquired_papers = 479`
+  - `fully_downloaded_papers = 424`
+  - `review_required_papers = 76`
+  - `not_started_papers = 0`
+  - `partial_papers = 0`
+  - `manifest_only_papers = 0`
+  - `raw_downloaded_total = 3165`
+  - `raw_failed_total = 0`
+- Remaining incomplete work is now purely `review_required`, with the next smallest batch:
+  - `core500_batch09` -> `11`
+  - then `core500_batch11` -> `14`
+
+## 2026-06-02 core500_batch24 cleared
+
+- Continued directly from the verified post-`batch22` truth.
+- `core500_batch24` had `13` incomplete rows:
+  - `core500_462`
+  - `core500_463`
+  - `core500_467`
+  - `core500_469`
+  - `core500_471`
+  - `core500_473`
+  - `core500_474`
+  - `core500_475`
+  - `core500_476`
+  - `core500_477`
+  - `core500_478`
+  - `core500_479`
+  - `core500_480`
+- Split before repair:
+  - GRL `not_started`:
+    - `core500_467`
+    - `core500_469`
+  - Elsevier / ScienceDirect rows:
+    - `core500_462`
+    - `463`
+    - `471`
+    - `473`
+    - `474`
+    - `475`
+    - `476`
+    - `477`
+    - `478`
+    - `479`
+    - `480`
+- First rechecked the stale batch24 package tree against live paper roots and confirmed the break was not “no work happened”, but:
+  - refreshed package reacquire had happened for only part of the batch;
+  - raw download and rebuild had not followed through;
+  - old raw directories still only contained 3-logo challenge residues for most Elsevier rows.
+- Recovered Elsevier rows in stages:
+  - direct capture on `9332` succeeded for:
+    - `core500_462`
+    - `473`
+    - `479`
+  - direct capture on `9333` succeeded for:
+    - `core500_475`
+  - the originally stubborn pair was then resolved by fresh live CDP inspection:
+    - `core500_476` was confirmed as a full ScienceDirect article on both `9332` and `9333`
+    - `core500_480` was confirmed as a full ScienceDirect article on both `9332` and `9333`
+  - after that verification, recapturing on `9332` succeeded for:
+    - `core500_476`
+    - `core500_480`
+- Fresh Elsevier package image counts after recapture included:
+  - `core500_462` -> `21`
+  - `463` -> `28`
+  - `471` -> `30`
+  - `473` -> `23`
+  - `474` -> `28`
+  - `475` -> `30`
+  - `476` -> `19`
+  - `477` -> `20`
+  - `478` -> `15`
+  - `479` -> `17`
+  - `480` -> `19`
+- GRL `not_started` rows did not need a second raw repair pass:
+  - `core500_467`
+  - `core500_469`
+  already had valid refreshed package snapshots and Wiley-downloaded figure manifests in the indexed batch tree; once the global rebuild ran, both promoted cleanly to `downloaded`.
+- Then ran unrestricted raw figure download against the refreshed Elsevier package roots one paper at a time.
+- Successful raw totals included:
+  - `core500_462` -> `8`
+  - `463` -> `16`
+  - `471` -> `19`
+  - `473` -> `10`
+  - `474` -> `17`
+  - `475` -> `18`
+  - `476` -> `7`
+  - `477` -> `8`
+  - `478` -> `8`
+  - `479` -> `5`
+  - `480` -> `6`
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Also patched:
+  - `journal_access_lab/scripts/Download-ErlImagesViaCdp.mjs`
+    - now accepts `--port`
+    - now also accepts explicit `paper_id` targets even when rows are still `not_started`, matching the Wiley helper’s continuation behavior
+- Final checked truth after clearing `core500_batch24`:
+  - `acquired_papers = 476`
+  - `fully_downloaded_papers = 421`
+  - `review_required_papers = 76`
+  - `not_started_papers = 3`
+  - `partial_papers = 0`
+  - `manifest_only_papers = 0`
+  - `raw_downloaded_total = 3154`
+  - `raw_failed_total = 0`
+- Batch result:
+  - `core500_batch24` is now `20/20 downloaded`
+  - next smallest remaining incomplete batches are:
+    - `core500_batch09` -> `14`
+    - `core500_batch11` -> `14`
+    - `core500_batch25` -> `16`
+
+## 2026-06-01 core500_batch22 cleared
+
+- Continued directly from the verified post-`batch05` truth.
+- `core500_batch22` had `12` incomplete rows:
+  - `core500_424`
+  - `core500_426`
+  - `core500_430`
+  - `core500_432`
+  - `core500_433`
+  - `core500_434`
+  - `core500_435`
+  - `core500_436`
+  - `core500_437`
+  - `core500_438`
+  - `core500_439`
+  - `core500_440`
+- Split before repair:
+  - GRL `not_started`:
+    - `core500_424`
+    - `core500_426`
+  - Elsevier / ScienceDirect challenge rows:
+    - `core500_430`
+    - `432`
+    - `433`
+    - `434`
+    - `435`
+    - `436`
+    - `437`
+    - `438`
+    - `439`
+    - `440`
+- First fixed the GRL pair through the current-user Edge profile on `9333`:
+  - rebuilt `journal_access_lab/temp/core500_batch22_wiley_manifest.json`
+  - reacquired both packages into the indexed batch tree with:
+    - `Acquire-PaperPackage.ps1`
+    - `config_current_user_edge.json`
+  - then ran:
+    - `journal_access_lab/scripts/Download-WileyImagesViaCdp.mjs --port 9333 core500_424 core500_426`
+  - result:
+    - `core500_424` -> `downloaded = 4`
+    - `core500_426` -> `downloaded = 3`
+- For the 10 Elsevier rows, initial batch-local package truth was still the stale challenge signature:
+  - title `请稍候…`
+  - `image_count = 3`
+  - raw directories only held Elsevier / RELX logos
+- Repaired the batch in stages:
+  - direct capture succeeded immediately for:
+    - `core500_430`
+    - `434`
+    - `438`
+    - `439`
+    - `440`
+  - direct live inspection on `9332` then confirmed full ScienceDirect articles for:
+    - `core500_433`
+    - `436`
+    - `437`
+    and those were captured successfully on a second pass
+  - `core500_432` only stabilized under the current-user Edge CDP session on `9333`; recapturing there succeeded
+  - `core500_435` was the last stubborn row:
+    - repeated live `Inspect-ElsevierPageViaCdp.mjs` checks showed a full ScienceDirect article on both `9332` and `9333`
+    - but `Capture-ElsevierPaperPackageViaCdp.mjs` still rejected it under the older, narrower acceptance heuristic
+- Patched:
+  - `journal_access_lab/scripts/Capture-ElsevierPaperPackageViaCdp.mjs`
+    - increased retry window
+    - aligned the “usable article snapshot” test with the broader full-article heuristics already proven in `Repair-ElsevierPaperViaCdp.mjs`
+    - removed the extra hard failure on incidental challenge keywords once full article structure is proven
+- After that patch:
+  - `core500_435` captured successfully
+  - `image_count = 21`
+- Then ran unrestricted raw figure download for the refreshed Elsevier batch22 rows.
+- Successful raw totals included:
+  - `core500_430` -> `7`
+  - `432` -> `5`
+  - `433` -> `12`
+  - `434` -> `15`
+  - `435` -> `9`
+  - `436` -> `4`
+  - `437` -> `3`
+  - `438` -> `5`
+  - `439` -> `6`
+  - `440` -> `9`
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Final checked truth after clearing `core500_batch22`:
+  - `acquired_papers = 474`
+  - `fully_downloaded_papers = 408`
+  - `review_required_papers = 87`
+  - `not_started_papers = 5`
+  - `partial_papers = 0`
+  - `manifest_only_papers = 0`
+  - `raw_downloaded_total = 3024`
+  - `raw_failed_total = 0`
+- Batch result:
+  - `core500_batch22` is now `20/20 downloaded`
+  - next smallest remaining incomplete batches are:
+    - `core500_batch24` -> `13`
+    - `core500_batch09` -> `14`
+    - `core500_batch11` -> `14`
+
+## 2026-06-01 core500_batch05 cleared
+
+- Continued directly from the verified post-`batch18` truth.
+- `core500_batch05` had `12` incomplete rows:
+  - `core500_082`
+  - `core500_083`
+  - `core500_084`
+  - `core500_085`
+  - `core500_087`
+  - `core500_088`
+  - `core500_089`
+  - `core500_095`
+  - `core500_096`
+  - `core500_097`
+  - `core500_098`
+  - `core500_099`
+- Rebuilt:
+  - `journal_access_lab/temp/core500_batch05_repair_manifest.json`
+- A normal root-level reacquire on `9332` did not recover the batch:
+  - most rows stayed at `image_count = 3` / title `请稍候…`
+  - only partial skeleton directories were created for some papers.
+- Switched directly to current-user Edge CDP repair on `9333` with:
+  - `journal_access_lab/scripts/Capture-ElsevierPaperPackageViaCdp.mjs`
+- First pass on `9333` successfully recovered 11 of the 12 papers:
+  - `082` -> `image_count = 19`
+  - `083` -> `8`
+  - `084` -> `15`
+  - `085` -> `20`
+  - `087` -> `23`
+  - `088` -> `20`
+  - `089` -> `17`
+  - `095` -> `23`
+  - `096` -> `15`
+  - `097` -> `23`
+  - `099` -> `12`
+- `core500_098` was the outlier:
+  - the first bulk CDP capture still left it unresolved;
+  - direct verification with `journal_access_lab/scripts/Inspect-ElsevierPageViaCdp.mjs` on `9333` proved the live page was a full ScienceDirect article;
+  - reran:
+    - `journal_access_lab/scripts/Capture-ElsevierPaperPackageViaCdp.mjs 9333 core500_098`
+  - result:
+    - `core500_098` -> `image_count = 16`
+- Then ran unrestricted raw download for `core500_batch05`, which completed all refreshed figure URLs:
+  - `082` -> `8`
+  - `083` -> `1`
+  - `084` -> `4`
+  - `085` -> `7`
+  - `087` -> `10`
+  - `088` -> `7`
+  - `089` -> `5`
+  - `095` -> `10`
+  - `096` -> `4`
+  - `097` -> `10`
+  - `098` -> `5`
+  - `099` -> `3`
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Final checked truth after clearing `core500_batch05`:
+  - `acquired_papers = 472`
+  - `fully_downloaded_papers = 396`
+  - `review_required_papers = 97`
+  - `not_started_papers = 7`
+  - `partial_papers = 0`
+  - `manifest_only_papers = 0`
+  - `raw_downloaded_total = 2944`
+  - `raw_failed_total = 0`
+- Batch result:
+  - `core500_batch05` is now `20/20 downloaded`
+  - next smallest remaining incomplete batches are:
+    - `core500_batch22` -> `12`
+    - `core500_batch24` -> `13`
+    - `core500_batch09` -> `14`
+
+## 2026-06-01 core500_batch18 cleared
+
+- Continued directly from the verified `batch14` truth.
+- `core500_batch18` had `10` incomplete rows:
+  - `core500_343`
+  - `core500_344`
+  - `core500_345`
+  - `core500_347`
+  - `core500_349`
+  - `core500_350`
+  - `core500_352`
+  - `core500_356`
+  - `core500_359`
+  - `core500_360`
+- All 10 batch-local packages were still stale challenge snapshots (`请稍候…`, `image_count = 3`).
+- Rebuilt a live repair manifest from the index:
+  - `journal_access_lab/temp/core500_batch18_repair_manifest.json`
+- Root-level reacquire with `Acquire-PaperPackage.ps1` on `9332` recovered most papers into the year/journal package tree, including:
+  - `core500_343` -> `image_count = 23`
+  - `core500_344` -> `15`
+  - `core500_345` -> `18`
+  - `core500_347` -> `20`
+  - `core500_349` -> `17`
+  - `core500_350` -> `22`
+  - `core500_352` -> `27`
+- But three Elsevier rows remained stubborn under the normal reacquire chain:
+  - `core500_356`
+  - `core500_359`
+  - `core500_360`
+- Live CDP inspection on the current-user Edge profile (`9333`) proved those three did have full ScienceDirect article pages:
+  - `core500_356` -> useful images visible
+  - `core500_359` -> useful images visible
+  - `core500_360` -> useful images visible
+- To make that path reusable, I added:
+  - `journal_access_lab/scripts/Capture-ElsevierPaperPackageViaCdp.mjs`
+- Purpose:
+  - capture a full Elsevier article snapshot directly from CDP into the indexed batch package root;
+  - write:
+    - `page_snapshot.html`
+    - `image_manifest.json`
+    - refreshed `acquisition_status.json`
+  - without depending on the more brittle generic reacquire flow.
+- Also reused the earlier patch:
+  - `journal_access_lab/scripts/Download-WileyImagesViaCdp.mjs`
+    - now supports `--port`, which remained useful when targeting the current-user Edge session.
+- After the successful root-level reacquire, synced the recovered package files back into:
+  - `04_Visualization/figure_library/01_paper_packages/core500_batch18/...`
+  - and rewrote each copied `acquisition_status.json` so batch-local paths stayed authoritative.
+- Then ran batch18 raw figure download in two phases:
+  1. normal in-sandbox batch18 raw download:
+     - cleared the first 7 refreshed papers;
+  2. targeted unrestricted raw download for the remaining 3 blocked Elsevier papers:
+     - `core500_356` -> `downloaded = 9`
+     - `core500_359` -> `downloaded = 6`
+     - `core500_360` -> `downloaded = 6`
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Final checked truth after clearing `core500_batch18`:
+  - `acquired_papers = 472`
+  - `fully_downloaded_papers = 384`
+  - `review_required_papers = 109`
+  - `not_started_papers = 7`
+  - `partial_papers = 0`
+  - `manifest_only_papers = 0`
+  - `raw_downloaded_total = 2870`
+  - `raw_failed_total = 0`
+- Batch result:
+  - `core500_batch18` is now `20/20 downloaded`
+  - next smallest remaining incomplete batches are:
+    - `core500_batch05` -> `12`
+    - `core500_batch22` -> `12`
+    - `core500_batch24` -> `13`
+
+## 2026-06-01 core500_batch14 cleared
+
+- Continued from the live post-`batch10` truth instead of relying on stale batch manifests.
+- Found that `journal_access_lab/manifests/core500_figure_batches/core500_batch14.json` only contained `2` rows and was not usable for the real 10-paper repair tail.
+- Rebuilt a proper repair manifest from the live index:
+  - `journal_access_lab/temp/core500_batch14_repair_manifest.json`
+  - targets:
+    - `core500_262`
+    - `core500_263`
+    - `core500_264`
+    - `core500_265`
+    - `core500_267`
+    - `core500_270`
+    - `core500_274`
+    - `core500_275`
+    - `core500_279`
+    - `core500_280`
+- First reacquire pass with `Acquire-PaperPackage.ps1` succeeded, but I initially pointed `OutputRoot` at:
+  - `04_Visualization/figure_library/01_paper_packages`
+  - instead of:
+  - `04_Visualization/figure_library/01_paper_packages/core500_batch14`
+- Result:
+  - the refreshed real-article packages landed in the root-level year/journal tree rather than the indexed batch tree.
+  - live reacquire truth there was valid:
+    - `core500_262` -> `image_count = 13`
+    - `core500_263` -> `23`
+    - `core500_264` -> `11`
+    - `core500_265` -> `25`
+    - `core500_267` -> `21`
+    - `core500_270` -> `13`
+    - `core500_274` -> `19`
+    - `core500_275` -> `24`
+    - `core500_279` -> `17`
+    - `core500_280` -> `22`
+- Synced the refreshed package files back into the indexed batch paths under:
+  - `04_Visualization/figure_library/01_paper_packages/core500_batch14/...`
+  - and rewrote each copied `acquisition_status.json` so:
+    - `paper_root`
+    - `html_path`
+    - `image_manifest_path`
+    - `pdf_path`
+    all pointed at the batch-local package root.
+- Then ran:
+  - `journal_access_lab/scripts/Download-ImageManifestToFigureLibrary.ps1`
+  - against `core500_batch14`
+- Result:
+  - the 9 Elsevier / ScienceDirect tail papers all downloaded successfully from the refreshed manifests.
+  - `core500_280` still failed in the generic downloader because the Wiley images required browser-session fetch rather than raw requests.
+- Patched:
+  - `journal_access_lab/scripts/Download-WileyImagesViaCdp.mjs`
+    - added `--port <n>` support;
+    - removed the old top-level-await ending in favor of `main().catch(...)`, so the script can be rerun cleanly against alternate CDP ports.
+- Used the current-user Edge session on `9333` to finish `core500_280`:
+  - first corrected the batch-local `image_manifest.json` to the refreshed 22-image package snapshot;
+  - then ran:
+    - `node journal_access_lab/scripts/Download-WileyImagesViaCdp.mjs --port 9333 core500_280`
+  - final useful result after rebuild:
+    - `core500_280` -> `raw_downloaded_count = 4`
+    - `raw_failed_count = 0`
+    - `download_status = downloaded`
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Final checked truth after clearing `core500_batch14`:
+  - `acquired_papers = 472`
+  - `fully_downloaded_papers = 374`
+  - `review_required_papers = 119`
+  - `not_started_papers = 7`
+  - `partial_papers = 0`
+  - `manifest_only_papers = 0`
+  - `raw_downloaded_total = 2791`
+  - `raw_failed_total = 0`
+- Batch result:
+  - `core500_batch14` is now `20/20 downloaded`
+  - next smallest remaining incomplete batches are:
+    - `core500_batch18` -> `10`
+    - `core500_batch05` -> `12`
+    - `core500_batch22` -> `12`
+
+## 2026-06-01 core500_batch10 cleared
+
+- Re-checked the live truth instead of trusting stale `CURRENT_STATE.md` numbers.
+- Confirmed the real blocker was no longer package acquisition:
+  - `core500_batch10` paper packages had already been refreshed on `2026-05-31 22:55` to `23:00`;
+  - the chain had stopped between:
+    1. package reacquire
+    2. figure download
+    3. index/UI rebuild
+- Verified batch10 package truth paper by paper:
+  - real article packages already present for:
+    - `core500_188`
+    - `core500_189`
+    - `core500_190`
+    - `core500_192`
+    - `core500_193`
+    - `core500_194`
+    - `core500_198`
+    - `core500_199`
+    - `core500_200`
+  - only `core500_183` remained a true challenge-page package under the `9332` profile.
+- Patched two scripts before continuing:
+  - `journal_access_lab/scripts/Download-WileyImagesViaCdp.mjs`
+    - now accepts explicit `paper_id` targets even when the current row is still `not_started`;
+    - now prefers `preferred_src` and preserves `original_src` / `preferred_src` in the saved download manifest.
+  - `journal_access_lab/scripts/Repair-ElsevierPaperViaCdp.mjs`
+    - relaxed snapshot acceptance so a full Elsevier article page is not rejected merely because embedded page scripts contain incidental challenge keywords.
+- Result:
+  - the patched Elsevier CDP repair still remained unreliable on the live `9332` session for this batch;
+  - so I switched to the already-validated fallback pattern:
+    - use the refreshed package truth,
+    - then run unrestricted raw download directly against the package root.
+- Wiley / GRL repair:
+  - ran `journal_access_lab/scripts/Download-WileyImagesViaCdp.mjs core500_192 core500_199`
+  - result:
+    - `core500_192` -> `downloaded=5`
+    - `core500_199` -> `downloaded=4`
+- Elsevier / ScienceDirect raw download for already-refreshed batch10 packages:
+  - ran unrestricted `journal_access_lab/scripts/Download-ImageManifestToFigureLibrary.ps1`
+  - repaired:
+    - `core500_188` -> `downloaded=7`
+    - `core500_189` -> `downloaded=5`
+    - `core500_190` -> `downloaded=5`
+    - `core500_193` -> `downloaded=5`
+    - `core500_194` -> `downloaded=8`
+    - `core500_198` -> `downloaded=4`
+    - `core500_200` -> `downloaded=1`
+- `core500_183` required a different CDP profile:
+  - `9332` remained challenge-like for that paper in the reacquire flow;
+  - direct inspection on `9333` (`config_current_user_edge.json`) showed a real ScienceDirect article page with `usefulImageCount = 11`;
+  - then reacquired `core500_183` with:
+    - `journal_access_lab/scripts/Acquire-PaperPackage.ps1`
+    - `ConfigPath = journal_access_lab/config_current_user_edge.json`
+  - reacquire result:
+    - `image_count = 16`
+    - valid full-article snapshot saved
+  - then ran unrestricted raw download for that single paper:
+    - `core500_183` -> `downloaded=5`
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Final checked truth after clearing `core500_batch10`:
+  - `acquired_papers = 471`
+  - `fully_downloaded_papers = 364`
+  - `review_required_papers = 128`
+  - `not_started_papers = 8`
+  - `partial_papers = 0`
+  - `manifest_only_papers = 0`
+  - `raw_downloaded_total = 2727`
+  - `raw_failed_total = 0`
+- Batch result:
+  - `core500_batch10` is now `20/20 downloaded`
+  - next smallest remaining incomplete batches are:
+    - `core500_batch14` -> `10`
+    - `core500_batch18` -> `10`
+    - `core500_batch05` -> `12`
+
+## 2026-05-29 ERL false `review_required` fix
+
+- Re-checked the current post-repair truth instead of trusting older `499/500` / `500/500` notes.
+- Confirmed `core500_028` (`Environmental Research Letters`, DOI `10.1088/1748-9326/aabb37`) already has 5 saved raw figure files:
+  - `img_001_Figure_1...png`
+  - `img_002_Figure_2...png`
+  - `img_003_Figure_3...png`
+  - `img_004_Figure_4...png`
+  - `img_005_Figure_5...png`
+- The reason it still showed as `review_required` was not a missing download anymore:
+  - `image_manifest.json` stored challenge-page placeholder dimensions (`width = 1`, `height = 1`);
+  - the index/UI builders used manifest-derived useful-image count only;
+  - that forced `image_count = 0` and preserved a stale `cloudflare_challenge` paper status.
+- Fixed both builders:
+  - `journal_access_lab/scripts/Build-Core500FigureLibraryIndexes.mjs`
+  - `journal_access_lab/scripts/Build-Core500FigureProgressUiData.mjs`
+- New logic:
+  - if manifest-derived useful-image count is zero,
+  - fall back to saved `download_manifest.json` entries,
+  - dedupe them with the same canonical-key / preference-score logic,
+  - then classify paper status from the recovered useful-image count.
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Latest checked truth after rebuild:
+  - `acquired_papers = 461`
+  - `fully_downloaded_papers = 254`
+  - `partial_papers = 7`
+  - `review_required_papers = 200`
+  - `not_started_papers = 39`
+- Paper-level result:
+  - `core500_028` is now `downloaded`
+  - `image_count = 5`
+  - `raw_downloaded_count = 5`
+- Interpretation:
+  - this fixed one real false negative;
+  - it does **not** restore the old `500/500` story;
+  - older `499/500` and `500/500` notes in this file are pre-high-res-validation history and should not be used as the current truth.
+
+## 2026-05-29 IOP / ERL junk-asset filter fix
+
+- Continued auditing the remaining tail after `core500_028` was corrected.
+- Found another script-level misclassification:
+  - several 2024 `Environmental Research Letters` rows were still marked `partial`,
+  - but the saved/failed assets were not real figures;
+  - they were IOP page junk such as:
+    - `Check for updates using Crossmark`
+    - `IOP Publishing`
+    - `Physics World Jobs`
+    - `peer reviewer reports`
+    - `ERL banner`
+    - `cookie / consent` assets
+- Updated three scripts to treat those assets as non-figure junk:
+  - `journal_access_lab/scripts/Build-Core500FigureLibraryIndexes.mjs`
+  - `journal_access_lab/scripts/Build-Core500FigureProgressUiData.mjs`
+  - `journal_access_lab/scripts/Download-ImageManifestToFigureLibrary.ps1`
+- Also tightened the effective counting logic:
+  - `raw_downloaded_count` / `raw_failed_count` now count only useful deduplicated figure assets;
+  - a failed junk asset no longer forces a paper into `partial`;
+  - if manifest-derived useful-image count falls to zero, status falls back to useful saved downloads rather than stale page junk.
+- Rebuilt indexes/UI after the patch.
+- Latest checked truth after this round:
+  - `acquired_papers = 461`
+  - `fully_downloaded_papers = 257`
+  - `partial_papers = 4`
+  - `review_required_papers = 200`
+  - `not_started_papers = 39`
+- Tail interpretation now becomes clearer:
+  - ERL no longer has any `review_required` or `partial` tail caused by page junk;
+  - the remaining 4 `partial` papers are all real `Urban Climate` 2024 figure-download failures with useful figure URLs still blocked:
+    - `core500_385` / `10.1016/j.uclim.2024.101809`
+    - `core500_386` / `10.1016/j.uclim.2024.102199`
+    - `core500_388` / `10.1016/j.uclim.2024.102105`
+    - `core500_395` / `10.1016/j.uclim.2024.101886`
+
+## 2026-05-29 Urban Climate partial tail cleared via sandbox-external network
+
+- After isolating the last 4 `Urban Climate` partials, I tested one direct Elsevier image URL outside the sandbox:
+  - `https://ars.els-cdn.com/content/image/1-s2.0-S2212095524000051-gr1.jpg`
+  - result: successful download (`72,553` bytes)
+- This proved the tail was not caused by dead image URLs; it was caused by sandboxed network requests failing with:
+  - `基础连接已经关闭: 接收时发生错误。`
+- Then reran:
+  - `journal_access_lab/scripts/Download-ImageManifestToFigureLibrary.ps1`
+  - against:
+    - `04_Visualization/figure_library/01_paper_packages/core500_batch20`
+    - `04_Visualization/figure_library/02_raw_figures/core500_batch20`
+  - using sandbox-external network execution
+- Result for the former 4-paper Urban Climate tail:
+  - `core500_385` -> `downloaded` (`3/3`)
+  - `core500_386` -> `downloaded` (`10/10`)
+  - `core500_388` -> `downloaded` (`8/8`)
+  - `core500_395` -> `downloaded` (`14/14`)
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Latest checked truth after this round:
+  - `acquired_papers = 461`
+  - `fully_downloaded_papers = 256`
+  - `partial_papers = 2`
+  - `review_required_papers = 203`
+  - `not_started_papers = 39`
+- New tail structure:
+  - `Urban Climate` real partial tail -> cleared
+  - ERL acquisition tail unchanged:
+    - `core500_118` / `10.1088/1748-9326/aabf23` -> `not_started`
+    - `core500_162` / `10.1088/1748-9326/ab4669` -> `not_started`
+
+## 2026-05-29 Earth's Future partial tail cleared via CDP fallback
+
+- After the Urban Climate tail was cleared, 2 real `partial` papers remained, both in `Earth's Future`:
+  - `core500_381` / `10.1029/2023ef003982`
+  - `core500_382` / `10.1029/2023ef003975`
+- Reused the live CDP endpoint already listening on:
+  - `127.0.0.1:9332`
+- Ran:
+  - `journal_access_lab/scripts/Download-WileyImagesViaCdp.mjs core500_381 core500_382`
+- Result:
+  - `core500_381` -> `downloaded=7`
+  - `core500_382` -> `downloaded=7`
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Latest checked truth after this round:
+  - `acquired_papers = 461`
+  - `fully_downloaded_papers = 258`
+  - `partial_papers = 0`
+  - `review_required_papers = 203`
+  - `not_started_papers = 39`
+- Interpretation:
+  - the true `partial` tail has been cleared;
+  - the remaining incompleteness is now fully concentrated in:
+    - `review_required` papers
+    - `not_started` acquisition gaps
+
+## 2026-05-30 core500_batch01 follow-up + single-object manifest fix
+
+- Continued the validated high-res repair chain on `core500_batch01` using:
+  - `journal_access_lab/scripts/Repair-Core500HighResGaps.ps1 -BatchIds core500_batch01`
+- Direct repair result:
+  - `core500_010` / `10.1016/j.uclim.2017.02.003` -> `downloaded`
+  - raw dir now contains `15` saved figures and the rebuilt index reports `image_count = 15`.
+- While checking the remaining `review_required` rows in that batch, found a new script-level false-negative:
+  - some papers already had real saved figures,
+  - but `download_manifest.json` had been serialized as a single object instead of an array when exactly one figure existed,
+  - the builders only recognized array payloads and therefore ignored those saved downloads.
+- Fixed three scripts:
+  - `journal_access_lab/scripts/Download-ImageManifestToFigureLibrary.ps1`
+    - `Save-Json` now forces enumerable outputs to array form before `ConvertTo-Json`.
+  - `journal_access_lab/scripts/Build-Core500FigureLibraryIndexes.mjs`
+  - `journal_access_lab/scripts/Build-Core500FigureProgressUiData.mjs`
+    - both now normalize `download_manifest.json` as:
+      - array -> unchanged
+      - single object -> wrapped to one-entry array
+      - null / other -> empty array
+- Confirmed corrected false-negative rows:
+  - `core500_013`
+  - `core500_017`
+  - `core500_383`
+  - `core500_384`
+  - `core500_387`
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Latest checked truth after rebuild:
+  - `acquired_papers = 461`
+  - `fully_downloaded_papers = 268`
+  - `partial_papers = 0`
+  - `review_required_papers = 193`
+  - `not_started_papers = 39`
+  - `raw_downloaded_total = 2028`
+  - `raw_failed_total = 6`
+- Current tail interpretation after this round:
+  - the big remaining tail is no longer “saved figure exists but builder ignored it”;
+  - most remaining `review_required` rows are genuine challenge-page / reacquisition problems with `image_count = 0`.
+- Current highest-value next tail inside `core500_batch20`:
+  - `core500_399` / `10.1016/j.landurbplan.2023.104923`
+    - package contains real Elsevier `gr1`-`gr6` image URLs in `download_manifest.json`,
+    - all saves previously failed with `基础连接已经关闭: 接收时发生错误。`,
+    - this matches the earlier sandbox-network failure mode already proven recoverable for `Urban Climate`.
+  - `core500_397` / `10.1016/j.landurbplan.2023.104998`
+    - saved HTML is still a ScienceDirect challenge page (`<title>请稍候…</title>`),
+    - current manifest only reflects challenge-page assets,
+    - this one needs reacquisition / session-level recovery rather than simple raw image redownload.
+
+## 2026-05-30 core500_399 recovered via current-user Edge CDP
+
+- Continued from the `core500_batch20` 2-paper tail after state-file backfill.
+- First verified that a plain rerun of `Download-ImageManifestToFigureLibrary.ps1` against the `Landscape and Urban Planning` subdirectory did **not** recover `core500_399`:
+  - because the saved package still had challenge-page-only `image_manifest.json`,
+  - effective figure count collapsed to `0`,
+  - so raw redownload alone was no longer sufficient.
+- Switched reacquisition from the dedicated journal Edge profile (`config.json`, port `9332`) to the current-user Edge profile:
+  - `journal_access_lab/config_current_user_edge.json`
+  - CDP port `9333`
+- Re-ran:
+  - `journal_access_lab/scripts/Acquire-PaperPackage.ps1`
+  - for `core500_399`
+  - with `-ConfigPath ...\\config_current_user_edge.json`
+- Result:
+  - `core500_399` package `image_count` changed from `3` challenge assets to `18` article-page assets;
+  - `pdf_discovery_download_failed` still occurred, but this did not block figure extraction.
+- Then reran raw figure download for that single paper with sandbox-external network access.
+- Result for `core500_399`:
+  - `downloaded = 6`
+  - `failed = 0`
+  - `source_image_count = 6`
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Latest checked truth after rebuild:
+  - `acquired_papers = 461`
+  - `fully_downloaded_papers = 269`
+  - `partial_papers = 0`
+  - `review_required_papers = 192`
+  - `not_started_papers = 39`
+  - `raw_downloaded_total = 2034`
+  - `raw_failed_total = 0`
+- Paper-level result:
+  - `core500_399` -> `downloaded`
+  - `image_count = 6`
+  - `raw_downloaded_count = 6`
+- Also fixed one new script compatibility issue exposed during the same recovery:
+  - `journal_access_lab/scripts/Acquire-PaperPackage.ps1`
+  - `Ensure-CdpReady` no longer assumes `config.profile_dir` must exist;
+  - when `profile_dir` is absent, it now falls back to the current user's Edge data directory under:
+    - `C:\Users\<username>\AppData\Local\Microsoft\Edge\User Data`
+- Remaining direct tail in `core500_batch20` is now only:
+  - `core500_397` / `10.1016/j.landurbplan.2023.104998`
+- Current blocker on `core500_397`:
+  - reacquisition with current-user Edge no longer fails on missing `profile_dir`,
+  - but still ended with `html_snapshot_failed: Access is denied`,
+  - package files remained at the old challenge-page timestamps,
+  - so this paper still needs a more targeted CDP-level diagnosis rather than the normal reacquire path.
+
+## 2026-05-30 core500_397 resolved as full-article zero-figure case
+
+- Continued the last remaining `core500_batch20` tail item:
+  - `core500_397` / `10.1016/j.landurbplan.2023.104998`
+- First isolated the earlier failure mode:
+  - reacquiring this paper with `config_current_user_edge.json` still produced `html_snapshot_failed: Access is denied`;
+  - rerunning into a temporary output root reproduced the same error,
+  - which showed it was not caused by overwriting old package files.
+- Then directly inspected the live CDP page on the dedicated journal Edge profile (`config.json`, port `9332`) with a small one-off inspector script:
+  - `journal_access_lab/scripts/Inspect-ElsevierPageViaCdp.mjs`
+- Decisive live result:
+  - URL resolved to the full ScienceDirect article page:
+    - `https://www.sciencedirect.com/science/article/pii/S0169204623003171?via%3Dihub`
+  - `title` was the real article title, not a challenge page;
+  - `htmlLength` was about `1.34M`;
+  - article sections such as:
+    - `Data availability`
+    - `Declaration of competing interest`
+    - `References`
+    were present in the saved HTML;
+  - visible image inventory still contained only journal / branding assets:
+    - Elsevier logos
+    - journal cover GIF
+    - PlumX
+    - RELX
+    - feedback widget
+  - no real paper figure assets such as `-gr1`, `-gr2`, ... were present.
+- Re-ran `Acquire-PaperPackage.ps1` for `core500_397` with `config.json` and confirmed:
+  - `html_saved = true`
+  - `image_count = 7`
+  - all 7 are non-figure assets.
+- Root cause of the remaining false tail:
+  - the builder logic still forced some full-article / zero-figure pages into `review_required`,
+  - because the presence of generic challenge-related strings inside large production HTML/JS bundles caused `detectPageIssue()` to overfire.
+- Fixed both builders:
+  - `journal_access_lab/scripts/Build-Core500FigureLibraryIndexes.mjs`
+  - `journal_access_lab/scripts/Build-Core500FigureProgressUiData.mjs`
+- New logic:
+  - if HTML is large and structurally matches a real article page,
+  - treat it as a usable full article even if generic `cloudflare` / `turnstile` strings appear inside embedded scripts;
+  - if `html_saved = true`, `page_issue = ""`, and useful figure count is zero,
+  - classify the paper as a completed zero-figure case rather than `review_required`.
+- Rebuilt:
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- Latest checked truth after rebuild:
+  - `acquired_papers = 461`
+  - `fully_downloaded_papers = 270`
+  - `partial_papers = 0`
+  - `review_required_papers = 185`
+  - `not_started_papers = 39`
+  - `raw_downloaded_total = 2034`
+  - `raw_failed_total = 0`
+- Paper-level result:
+  - `core500_397` -> `downloaded`
+  - `figure_count = 0`
+  - `raw_downloaded_count = 0`
+  - this is a true zero-figure completion, not a repair failure.
+- Additional consequence of the builder fix:
+  - `review_required` dropped by more than one row (`192 -> 185`),
+  - which indicates other full-article / zero-figure papers had also been misclassified under the old heuristic.
+
+## 2026-05-29 Figure library high-res repair chain (core500)
+
+- 用户抽查 `core500_batch20` 的 `Habitat International` raw 目录后，确认旧链路存在大面积假成功：目录里只有 `Elsevier logo` / `RELX` 图标，而不是真实论文 figure。
+- 本轮新增并验证的修复方向：
+  - `Acquire-PaperPackage.ps1` 继续提供 richer image manifest；
+  - `Download-ImageManifestToFigureLibrary.ps1` 改为：
+    - high-res original priority,
+    - `.sml` vs `.jpg` dedupe,
+    - cover / logo / feedback filtering,
+    - stale `img_*` cleanup,
+    - per-paper progress output。
+  - `Build-Core500FigureLibraryIndexes.mjs` / `Build-Core500FigureProgressUiData.mjs`
+    - 同步改成按“有效高分辨率图”计数，而不是按原始 image manifest 生吞。
+- 新增脚本：
+  - `journal_access_lab/scripts/Repair-Core500HighResGaps.ps1`
+    - 用于逐篇精确修复：
+      - rebuild single-paper manifest,
+      - reacquire package,
+      - single-paper high-res download,
+      - Wiley / `Earth's Future` 走 `Download-WileyImagesViaCdp.mjs` fallback。
+- 已验证样本：
+  - `core500_batch20 / 2024 / Habitat International / has_urban_expansion_alleviated_working_residential_spaces_segregation_across_inner_outer_cities_a_multi_scale_study_with`
+  - raw 目录已从 3 个站点图标修正为 11 张真实 figure JPG。
+- `core500_batch20` 已进行一轮 live 修复：
+  - 先整批高分图重拉；
+  - 再逐篇补 `Earth's Future` / ERL / 其余尾巴。
+- 当前批次状态（latest checked）：
+  - `core500_batch20`
+    - `downloaded = 14`
+    - `partial = 4`
+    - `review_required = 2`
+- 当前全局真实索引口径（latest checked）：
+  - `acquired = 461`
+  - `downloaded = 256`
+  - `review_required = 201`
+  - `not_started = 39`
+  - `partial = 4`
+- 结论：
+  - 旧的 `500 downloaded` 已确认是错误口径；
+  - 新链路已打通，且能真实修复假成功条目；
+  - 当前仍在从 `core500_batch20` 扩展到其余 batch 的持续修复阶段。
+
+## 2026-05-19 论文拆解数据前置升级
+
+- 响应“论文里面自己会写明数据来源，这也是很重要的”这一要求，已将高质量论文流升级为数据前置。
+- 现在每篇论文拆解必须显式处理：
+  - 数据来源
+  - 空间尺度与时间跨度
+  - 变量构造
+  - 数据拼接与清洗
+  - `01_Data` 回填判断
+- 新增 `data_patterns_matrix.md`，后续可作为数据源与变量构造模式库继续扩展。
+## 2026-05-19 Gold refined 数据精修一轮
+
+- 对 9 篇 Gold refined 全部补做“数据来源与变量构造”精修。
+- 统一增强内容包括：
+  - 原始数据来源
+  - 时间跨度 / 空间尺度
+  - 核心变量与变量构造
+  - 多源拼接与清洗方式
+  - 数据限制与偏差
+  - `01_Data` 回填建议
+- 同步重写 data_patterns_matrix.md，将数据模式矩阵扩展为 9 条可复用模式。
+
+## 2026-05-19 Gold 数据回填扩容
+
+- 将 Gold 论文正式回填到 `01_Data` 的数据卡从 9 张扩展到 15 张。
+- 本轮新增的 6 张正式数据卡为：
+  - `PaperDerived_China_Rural_Energy_Transition_Emission_Impact_Chain.md`
+  - `PaperDerived_China_Agriculture_LandUse_Environmental_Intensity_Chain.md`
+  - `PaperDerived_Global_Urban_Transformation_Governance_Material_Chain.md`
+  - `PaperDerived_HongKong_LULC_LST_RemoteSensing_GWR_Chain.md`
+  - `PaperDerived_Microclimate_Monitoring_Urban_Morphology_Chain.md`
+  - `PaperDerived_Wetland_Cooling_RemoteSensing_Chain.md`
+- 重写：
+  - `01_Data/paper_derived_source_cards/README.md`
+  - `01_Data/paper_derived_gold_backfill_index.md`
+
+## 2026-05-19 A1 其余论文数据前置完成版
+
+- 新增脚本：
+  - `journal_access_lab/scripts/Build-A1RemainingDataFirstPackets.mjs`
+- 该脚本已基于 `A1_fulltext_round1` 与 Gold 集剔除结果，自动生成 A1 非 Gold 的 45 篇标准拆解包。
+- 输出目录：
+  - `08_Case_Deconstruction/high_quality_paper_flow/A1_remaining_data_first_packets`
+- 同步生成：
+  - `01_Data/paper_derived_remaining_candidate_backfill_index.md`
+- 当前口径：
+  - Gold 15 篇 -> refined + 正式数据卡
+  - 其余 45 篇 -> 数据前置标准拆解包 + 候选数据链索引
+
+## 2026-05-19 回填标记规则
+
+- 响应“论文的拆解结果回填时候要做好标记”的要求，新增：
+  - `08_Case_Deconstruction/high_quality_paper_flow/module_backfill_marker_spec.md`
+- 该规范定义了统一的 `[Backfill] ... [/Backfill]` 标记块。
+- 要求以后所有正式回填至少写明：
+  - 来源论文
+  - 期刊与年份
+  - 资产深度
+  - 拆解层级
+  - 回填模块与目标文件
+  - 回填类型
+  - 状态
+  - 置信度
+- 已同步改写：
+  - `module_backfill_checklist.md`
+  - `gold_deconstruction_packet_spec.md`
+  - `integrated_skills/paper-deconstruction-flow/SKILL.md`
+
+## 2026-05-19 数据卡第一轮回填标记
+
+- 已对 `01_Data/paper_derived_source_cards/` 下 15 张正式数据卡补入 `[Backfill] ... [/Backfill]` 标记块。
+- 每张卡当前都记录了：
+  - `backfill_id`
+  - `source_paper`
+  - `source_year`
+  - `source_journal`
+  - `source_asset_depth`
+  - `source_deconstruction_level`
+  - `target_module`
+  - `target_file`
+  - `backfill_type`
+  - `status`
+  - `confidence`
+  - `updated_on`
+- 新增脚本：
+  - `journal_access_lab/scripts/AddBackfillMarkersToPaperDerivedCards.mjs`
+
+## 2026-05-19 索引层回填标记
+
+- 已继续给索引层补可追溯标记：
+  - `01_Data/paper_derived_gold_backfill_index.md`
+  - `01_Data/paper_derived_remaining_candidate_backfill_index.md`
+- 当前区分策略：
+  - Gold 正式索引 -> `formal_backfilled`
+  - A1 其余候选索引 -> `candidate`
+- 这样后续即使知识库继续扩大，也能区分正式回填层和候选层。
+
+## 2026-05-19 第一轮闭环测试
+
+- 重新执行：
+  - `journal_access_lab/scripts/Build-A1RemainingDataFirstPackets.mjs`
+  - `journal_access_lab/scripts/AddBackfillMarkersToPaperDerivedCards.mjs`
+- 联调结果：
+  - 45 份 A1 非 Gold 标准拆解包可稳定重建
+  - 15 张正式数据卡全部保留标记
+  - 标记脚本重跑返回 `updated = 0`，说明已补内容不会重复污染
+- 当前可判定：
+  - 种子轮已经完成
+  - 第一轮可追溯论文拆解闭环测试通过
+
+## 2026-05-19 构成主义可视化 UI
+
+- 新增本地静态可视化页面：
+  - `00_Governance/framework_visual_ui/index.html`
+  - `00_Governance/framework_visual_ui/styles.css`
+  - `00_Governance/framework_visual_ui/app.js`
+  - `00_Governance/framework_visual_ui/README.md`
+- 页面当前用于直观看整个框架：
+  - 核心场景
+  - 主模块结构
+  - 论文流
+  - 可追溯层
+  - 高质量论文流
+  - 回填与标记
+  - 当前阶段状态
+- 同步修正总定位：
+  - 核心场景 = 地理研究 + 城市研究
+  - 城市与气候交叉 = 高频子方向，而不是并列一级领域
+
+## 2026-05-19 构成主义可视化 UI 大胆升级
+
+- 对 `00_Governance/framework_visual_ui/` 做了一轮重写式升级。
+- 重写文件：
+  - `index.html`
+  - `app.js`
+  - `README.md`
+- 升级后不再只是静态说明页，而是一个本地可直接打开的框架总控台，新增：
+  - Hero 阶段卡
+  - 核心场景与关键数字区
+  - 四视图切换：
+    - Overview
+    - Paper Flow
+    - Traceability
+    - Roadmap
+  - 可点击模块卡与联动详情区
+- 当前页面已统一采用构成主义海报风格：
+  - 红 / 黑 / 米色主色
+  - 强几何构图
+  - 强层级分区
+  - 强标题与状态感
+- 本轮还同步检查了前端脚本语法，确认 `framework_visual_ui/app.js` 可正常通过本地语法校验。
+
+## 2026-05-19 构成主义可视化 UI 第二轮升级
+
+- 继续把 UI 从“可点击总览页”推进到“总控台 + 模块二级 dossier”。
+- 重写：
+  - `00_Governance/framework_visual_ui/app.js`
+  - `00_Governance/framework_visual_ui/styles.css`
+  - `00_Governance/framework_visual_ui/README.md`
+- 新增的真实交互能力：
+  - 顶部导航与 `C / 视图切换` 现在完全同步
+  - 模块详情区新增 dossier 标签：
+    - Summary
+    - Assets
+    - Trace
+    - Next
+    - Files
+- 当前每个模块点进去，已经不再只是看一段介绍，而是进入二级结构化视图。
+
+## 2026-05-19 构成主义可视化 UI 首批真实二级页
+
+- 在 `00_Governance/framework_visual_ui/` 下新增：
+  - `data_module.html`
+  - `deconstruction_module.html`
+- 当前优先做成真实二级页的模块为：
+  - `01_Data`
+  - `08_Case_Deconstruction`
+- 这两个页面已经接入：
+  - 当前模块结构
+  - 关键资产 / 索引
+  - 追溯规则
+  - 下一步
+  - 关键文件入口
+- 同时已更新总控台 `app.js`，让模块 dossier 可直接链接到这两个二级页。
+
+## 2026-05-19 构成主义可视化 UI 扩展二级页
+
+- 继续新增：
+  - `methods_module.html`
+  - `writing_module.html`
+  - `standards_module.html`
+- 当前优先扩成真实二级页的模块已包括：
+  - `01_Data`
+  - `03_Methods`
+  - `05_Writing`
+  - `06_Standards`
+  - `08_Case_Deconstruction`
+- 已同步更新总控台 `app.js`，让：
+  - `03_Methods`
+  - `05_Writing`
+  - `06_Standards`
+  也可以从模块 dossier 直接跳转到二级页。
+
+## 2026-05-19 构成主义可视化 UI 核心模块覆盖
+
+- 继续新增：
+  - `story_module.html`
+  - `visualization_module.html`
+  - `scouting_module.html`
+- 当前已经做成真实二级页的核心模块扩展到：
+  - `01_Data`
+  - `02_Story`
+  - `03_Methods`
+  - `04_Visualization`
+  - `05_Writing`
+  - `06_Standards`
+  - `07_Scouting`
+  - `08_Case_Deconstruction`
+- 总控台 `app.js` 已同步更新，使：
+  - `02_Story`
+  - `04_Visualization`
+  - `07_Scouting`
+  也可以从模块 dossier 直接跳转到独立二级页。
+
+## 2026-05-19 构成主义可视化 UI 活数据升级
+
+- 新增活数据生成脚本：
+  - `journal_access_lab/scripts/Build-FrameworkVisualUiData.mjs`
+- 新增站点数据文件：
+  - `00_Governance/framework_visual_ui/data.js`
+- 新增模块页活数据脚本：
+  - `00_Governance/framework_visual_ui/module_pages.js`
+- 重写并清理：
+  - `00_Governance/framework_visual_ui/index.html`
+  - `00_Governance/framework_visual_ui/app.js`
+  - `00_Governance/framework_visual_ui/data_module.html`
+  - `00_Governance/framework_visual_ui/deconstruction_module.html`
+  - `00_Governance/framework_visual_ui/README.md`
+- 当前已接入真实数量：
+  - inventory 范围：`2018-2026`
+  - inventory 文件：`225`
+  - 正式获取队列：`206`
+  - A1 已获取：`60`
+  - A1 HTML：`60`
+  - A1 PDF：`15`
+  - Gold refined：`15`
+  - Remaining packets：`45`
+  - 正式 paper-derived 数据卡：`15`
+  - 已接入二级页模块：`8`
+- 本轮已确认：
+  - `app.js`
+  - `module_pages.js`
+  可通过本地语法检查。
+
+## 2026-05-19 构成主义可视化 UI 多模块活数据覆盖
+
+- 继续重写并接上活数据：
+  - `00_Governance/framework_visual_ui/story_module.html`
+  - `00_Governance/framework_visual_ui/methods_module.html`
+  - `00_Governance/framework_visual_ui/visualization_module.html`
+  - `00_Governance/framework_visual_ui/writing_module.html`
+  - `00_Governance/framework_visual_ui/standards_module.html`
+  - `00_Governance/framework_visual_ui/scouting_module.html`
+- 扩展：
+  - `journal_access_lab/scripts/Build-FrameworkVisualUiData.mjs`
+  - `00_Governance/framework_visual_ui/module_pages.js`
+- 当前新增的活数据页内真实数量包括：
+  - Story 类目：`5`
+  - Methods 主目录：`4`
+  - Visualization 模板文件：`49`
+  - Writing 主目录：`10`
+  - Standards 正式主池：`25`
+  - Scouting 外部归档文件：`22`
+  - Scouting 社媒分支文件：`13`
+- 至此，`framework_visual_ui` 下 8 个核心模块页都已经具备活数据接入能力。
+
+## 2026-05-19 构成主义可视化 UI 详情页层
+
+- 新增详情页批量生成脚本：
+  - `journal_access_lab/scripts/Build-FrameworkDetailPages.mjs`
+- 生成并落盘：
+  - `00_Governance/framework_visual_ui/data_cards_index.html`
+  - `00_Governance/framework_visual_ui/gold_index.html`
+  - `00_Governance/framework_visual_ui/remaining_index.html`
+- 生成详情页目录：
+  - `00_Governance/framework_visual_ui/data_cards/`（15 页）
+  - `00_Governance/framework_visual_ui/deconstruction_gold/`（15 页）
+  - `00_Governance/framework_visual_ui/deconstruction_remaining/`（45 页）
+- 重写并清理：
+  - `00_Governance/framework_visual_ui/data_module.html`
+  - `00_Governance/framework_visual_ui/deconstruction_module.html`
+  - `00_Governance/framework_visual_ui/README.md`
+  - `00_Governance/framework_visual_ui/styles.css`
+- 当前 `01_Data` 与 `08_Case_Deconstruction` 已从模块页扩展到可进入单卡 / 单篇详情的层级。
+
+## 2026-05-19 专用交接文档
+
+- 新增：
+  - `00_Governance/handoff_2026-05-19_framework_ui_and_paper_flow.md`
+- 该文档当前用于给下一个对话快速交接：
+  - 论文流现状
+  - UI 现状
+  - 活数据脚本
+  - 详情页脚本
+  - 继续工作的自然方向
+
+## 2026-05-21 方法链条脱困文档
+
+- 响应“公开数据研究容易陷入简单指标构建、重复回归和无限细分”的方法卡点，先做了一轮外部样本扫描，再把结果落到框架内部。
+- 新增文档：
+  - `03_Methods/general_research/method_chain_design_for_public_data_research.md`
+- 这份文档不再停留在“PCA / SEM / FE / DID 该怎么跑”，而是先回答：
+  - 新概念什么时候真的有必要
+  - 什么时候不该再造综合指数
+  - 公开数据研究的复杂度应该放到哪里
+  - 顶刊更常见的扎实方法链条是什么
+- 本轮总结出的 14 条高价值方法链条为：
+  - 机制变量链
+  - 暴露核算 + 驱动分解链
+  - 多维结构链
+  - 过程参数链
+  - 类型学 / 结构化映射链
+  - 强设计链
+  - 时序演化链
+  - 多尺度嵌套链
+  - 体验暴露链
+  - 网络可达与韧性链
+  - 文本抽取测量链
+  - 阈值与容量约束链
+  - 形态几何链
+  - 数据库构建 + 情景模拟链
+- 本轮作为样本锚点写入文档的代表期刊与文章包括：
+  - `Nature`
+  - `Science`
+  - `PNAS`
+  - `Nature Communications`
+  - `Nature Cities`
+  - `npj Urban Sustainability`
+  - `Nature Climate Change`
+  - `Nature Sustainability`
+  - `Communications Earth & Environment`
+  - `Remote Sensing of Environment`
+- 同步更新：
+  - `03_Methods/README.md`
+  - `03_Methods/method_seed_map.md`
+- 当前这条线的阶段结论不是“必须上复杂模型”，而是：
+  - 复杂度更应放在测量对象、分解结构、基线设计、敏感性分析和验证方案上
+  - 回归、PCA、SEM 只能处理已经测好的对象，不能替代对象定义本身
+
+## 2026-05-22 A2 Batch 07 获取 + 全文级拆解首轮
+
+- 正式重启论文获取与拆解轮次，未直接盲跑 A2 全量，而是先接一个更贴近“城市气候 / 热风险 / 适应”的批次：
+  - `journal_access_lab/manifests/a2_batches/A2_batch_07.json`
+- 本轮先补通获取链路的可复用入口：
+  - 新增 `journal_access_lab/scripts/Build-AcquisitionManifestByPriority.mjs`
+  - 新增 `journal_access_lab/scripts/Split-ManifestByBatch.mjs`
+- 本轮同时发现并修复获取层真实 bug：
+  - `Acquire-PaperPackage.ps1` 在默认 `ConfigPath=""` 时，`Ensure-CdpReady` 会因为空路径导致 HTML snapshot 失败
+  - 已修复为把实际 `config.json` 路径挂回 config 对象再读取
+  - 也把 Edge 启动改成隐藏窗口
+- 修复后重跑 `A2_batch_07`，当前获取结果：
+  - HTML：`10 / 10`
+  - PDF：`6 / 10`
+  - 资产已写入 `<PAPER_LIBRARY>`
+- 随后新增干净的通用全文级拆解生成器：
+  - `journal_access_lab/scripts/Build-FulltextRoundFromManifest.mjs`
+- 已生成新一轮全文级首版拆解包：
+  - `08_Case_Deconstruction/A2_batch_07_fulltext_round1`
+  - 共 `10` 篇
+  - 索引：`08_Case_Deconstruction/A2_batch_07_fulltext_round1/INDEX.md`
+  - 运行摘要：`08_Case_Deconstruction/A2_batch_07_fulltext_round1/RUN_SUMMARY.md`
+- 当前已验证拿到的高价值正文条目包括：
+  - `Nature Cities`:
+    - `Quantifying the decrease in heat exposure through adaptation and mitigation in twenty-first-century US cities`
+  - `Nature Climate Change`:
+    - `Regenerative living cities and the urban climate–biodiversity–wellbeing nexus`
+  - `npj Urban Sustainability`:
+    - `Decarbonization scenarios and carbon reduction potential for China’s road transportation by 2060`
+- 本轮质检同时发现：
+  - `Environmental Research Letters / Observational evidence of intensified nocturnal urban heat island during heatwaves in European cities`
+    - 当前抓到的是 `Radware Bot Manager Captcha`
+    - 不能当成可用正文
+  - `Global Environmental Change` / `Building and Environment` / `Remote Sensing of Environment`
+    - HTML 页面与图片清单已拿到
+    - PDF 自动发现下载仍可能被中断
+
+## 2026-05-22 补齐 2000-2017 inventory 并导出全量 CSV
+
+- 用户明确把 inventory 目标从“2018 年以来”扩展为“2000 年以来所有文章”。
+- 先确认旧状态：
+  - `2018-2026` 的 journal-year inventory 已存在
+  - 已有主题筛选与正式下载队列
+  - 但缺少 `2000-2017` 历史 inventory，以及可直接查看的全量 CSV
+- 本轮新增：
+  - `journal_access_lab/scripts/Build-JournalInventoryTargetsByRange.mjs`
+    - 用 `journal_inventory_targets_2018.json` 的期刊模板反推出任意年份区间的目标清单
+  - `journal_access_lab/scripts/Export-InventoryCsv.mjs`
+    - 把多段 inventory 树扁平化导出成一张 article-level CSV
+  - `journal_access_lab/scripts/Export-InventorySummaryCsv.mjs`
+    - 把多段 `inventory_master_summary.json` 合并成 summary CSV
+- 本轮生成：
+  - `journal_access_lab/manifests/journal_inventory_targets_2000_2017.json`
+    - `25` 个期刊
+    - `450` 个 journal-year 目标
+- 补跑历史 inventory 时发现并修复：
+  - `Build-JournalYearInventories.ps1` 在老年份部分 Crossref 记录上会因缺失 `title` 属性报错
+  - 已加兼容逻辑，允许 `title` 缺失或非数组
+- 修复后完成历史 inventory 写入：
+  - `journal_access_lab/inventories/2000_2017_all`
+  - `journal_access_lab/inventories/2000_2017_all/inventory_master_summary.json`
+- 随后合并导出三段 inventory：
+  - `2000_2017_all`
+  - `2018_all`
+  - `2019_2026_all`
+- 当前产物：
+  - article-level 总表：
+    - `journal_access_lab/inventories/inventory_all_articles_2000_2026.csv`
+    - `281735` 行
+    - `675` 个 inventory 文件来源
+  - summary 总表：
+    - `journal_access_lab/inventories/inventory_master_summary_2000_2026.csv`
+    - `675` 行
+- 在此基础上继续补了一层“每个期刊每年发文多少”的直接查看表：
+  - `journal_access_lab/scripts/Export-InventoryCountsMatrixCsv.mjs`
+  - 导出：
+    - `journal_access_lab/inventories/inventory_article_counts_by_journal_year_2000_2026.csv`
+    - `journal_access_lab/inventories/inventory_article_counts_long_2000_2026.csv`
+    - `journal_access_lab/inventories/inventory_article_counts_suspicious_2000_2026.csv`
+  - 当前范围：
+    - `25` 个期刊
+    - `27` 个年份（`2000-2026`）
+    - `675` 个 journal-year 计数点
+  - 当前 `suspicious_cap=true` 数量：
+    - `25`
+- 随后按用户要求对这 `25` 个 `suspicious_cap` journal-year 做了补录：
+  - 新增：
+    - `journal_access_lab/scripts/Backfill-SuspiciousInventories.mjs`
+    - `journal_access_lab/scripts/Build-InventoryOverview.mjs`
+  - 补录策略：
+    - 先按月拆分 Crossref 时间窗重抓
+    - 若月窗仍命中整千封顶，再继续二分时间窗
+    - 以 DOI / 标题+日期去重后回写原 inventory
+  - 补录报告：
+    - `journal_access_lab/inventories/suspicious_backfill_report_2000_2026.json`
+  - 处理结果：
+    - 已处理 `25` 个 suspicious journal-year
+    - 当前 unresolved window：`0`
+    - 当前 summary 里的 `suspicious_cap=true`：`0`
+  - 本轮计数修正总量：
+    - `50000 -> 105689`
+    - 净增 `55689`
+  - 代表性修正：
+    - `Nature 2000`: `2000 -> 3834`
+    - `Science 2001`: `2000 -> 4687`
+    - `PNAS 2006`: `2000 -> 3597`
+    - `Nature Communications 2017`: `2000 -> 4539`
+    - `Nature Communications 2026`: `2000 -> 5246`
+  - 随后已重建：
+    - `journal_access_lab/inventories/2000_2017_all/inventory_master_summary.json`
+    - `journal_access_lab/inventories/2019_2026_all/inventory_master_summary.json`
+    - `journal_access_lab/inventories/inventory_master_summary_2000_2026.csv`
+    - `journal_access_lab/inventories/inventory_all_articles_2000_2026.csv`
+    - `journal_access_lab/inventories/inventory_article_counts_by_journal_year_2000_2026.csv`
+    - `journal_access_lab/inventories/inventory_article_counts_long_2000_2026.csv`
+    - `journal_access_lab/inventories/inventory_article_counts_suspicious_2000_2026.csv`
+- 在完整 inventory 基础上继续启动大范围主题筛选，而不是只沿用旧的 2018-2026 城市气候 shortlist：
+  - 新增：
+    - `journal_access_lab/scripts/Build-GeographyThemeSelection.mjs`
+  - 目标范围：
+    - `Natural Geography`
+    - `Human Geography`
+    - `Urban Studies`
+  - 当前逻辑：
+    - 逐篇标题级筛选
+    - 多标签领域分类
+    - 子主题分类
+    - 地理核心期刊采用较宽口径保留
+    - 综合大刊仍要求标题证据
+  - 新产物：
+    - `journal_access_lab/selection/geography_theme_selection_2000_2026.json`
+    - `journal_access_lab/selection/geography_theme_selection_2000_2026.csv`
+    - `journal_access_lab/selection/natural_geography_selection_2000_2026.csv`
+    - `journal_access_lab/selection/human_geography_selection_2000_2026.csv`
+    - `journal_access_lab/selection/urban_studies_selection_2000_2026.csv`
+    - `journal_access_lab/selection/geography_theme_selection_2000_2026.md`
+  - 当前结果：
+    - inventory 文件：`675`
+    - 总筛出条目：`89399`
+    - `Natural Geography = 49487`
+    - `Human Geography = 28395`
+    - `Urban Studies = 32122`
+  - 当前高频子主题：
+    - `Climate and Meteorology`
+    - `Governance and Policy`
+    - `Land Surface and Remote Sensing`
+    - `Ecology and Biodiversity`
+    - `Housing, Community and Settlement`
+    - `Hazards and Environmental Change`
+- 当前这一步的结论：
+  - 已经拥有一张从 `2000` 到 `2026` 的全量 inventory 总表
+  - 它适合继续做：
+    - 主题二次筛选
+    - 期刊 / 年份统计
+    - 已下载状态回填
+  - 但它仍不是 abstract 级总表；若后续用户要摘要，需要另开一轮 enrichment
+
+- 用户随后要求把梳理结果做成树状图或网络图，最好是可点击 HTML：
+  - 新增：
+    - `journal_access_lab/scripts/Build-GeographyTaxonomyAndLineage.mjs`
+    - `journal_access_lab/scripts/Build-GeographyLineageUiData.mjs`
+  - 当前 taxonomy 包：
+    - `journal_access_lab/selection/geography_taxonomy_2000_2026`
+  - 当前新增核心文件：
+    - `taxonomy_overview.json`
+    - `domain_summary.csv`
+    - `subtheme_summary.csv`
+    - `corridor_summary.csv`
+    - `year_domain_summary.csv`
+    - `year_subtheme_summary.csv`
+    - `phase_summary.csv`
+    - `bridge_subthemes.csv`
+    - `subtheme_cooccurrence_top120.csv`
+  - 当前新增谱系文档：
+    - `AI-Auto-Paper-Framework/07_Scouting/geography_lineage_map_2000_2026.md`
+  - 当前新增本地可点击 HTML：
+    - `AI-Auto-Paper-Framework/00_Governance/framework_visual_ui/geography_lineage_map.html`
+    - `AI-Auto-Paper-Framework/00_Governance/framework_visual_ui/geography_lineage_data.js`
+  - 当前 HTML 组织方式：
+    - 左侧 SVG 结构图
+    - 领域 -> 走廊 -> 细主题 -> 阶段 的可点击节点
+    - bridge theme 用虚线连到阶段层
+    - 右侧详情面板显示计数、主导期刊、样例论文和 CSV 入口
+  - 当前规模：
+    - `3` 个领域
+    - `6` 条研究走廊
+    - `21` 个细主题
+    - `4` 个阶段
+
+## 2026-05-23 Geography Lineage Multi-View + Author Network
+
+- 用户进一步要求：
+  - `C / 树状图 + 网络图` 继续细分
+  - 确认是否存在作者信息和机构信息
+  - 若可行，换一版关系网络图
+- 先核实现有字段：
+  - `Build-JournalYearInventories.ps1` 仅持久化了 `author_names`
+  - 当前 inventory / selection / taxonomy 产物里没有 `institution` 或 `affiliation` 字段
+  - 结论：
+    - 作者网络可直接做
+    - 机构网络当前不能直接做，需要 enrichment
+- 通过 `geography_theme_selection_2000_2026.json` 实测作者覆盖：
+  - 总记录：`89399`
+  - 有作者名记录：`87275`
+  - 作者总提及：`426057`
+  - 唯一作者：`247551`
+  - 说明当前作者层足够支撑一版高频作者关系网
+- 重写并扩展：
+  - `journal_access_lab/scripts/Build-GeographyLineageUiData.mjs`
+    - 在原 lineage 数据基础上补入：
+      - metadata availability
+      - top author summary
+      - author-subtheme edges
+      - author-journal edges
+  - `AI-Auto-Paper-Framework/00_Governance/framework_visual_ui/geography_lineage_map.html`
+    - 从单一 SVG 谱系图改为三视图可切换：
+      - `Lineage Tree`
+      - `Subtheme Network`
+      - `Author Network`
+- 新导出：
+  - `journal_access_lab/selection/geography_taxonomy_2000_2026/author_summary_top120.csv`
+  - `journal_access_lab/selection/geography_taxonomy_2000_2026/author_subtheme_edges_top360.csv`
+  - `journal_access_lab/selection/geography_taxonomy_2000_2026/author_journal_edges_top300.csv`
+- 当前作者关系网配置：
+  - 高频作者节点：`120`
+  - 作者-细主题边：`360`
+  - 作者-期刊边：`300`
+- 当前 UI 侧落地结论：
+  - 已可在同一 HTML 内切换谱系树、细主题网络、作者关系网
+  - 右侧面板会根据作者 / 细主题 / 期刊节点联动显示详情
+  - 机构关系网仍需后续 enrichment 后再做
+
+## 2026-05-23 Research Clusters + Atlas UI Rebuild
+
+- 用户继续明确反馈两点：
+  - `21` 个 subthemes 太少，达不到“像在看某类课题组研究方向”的粒度
+  - 现有 `lineage tree / subtheme network / author network` 排版太粗糙，需要当成产品和游戏 UI 去重做，而不是继续维持 demo 感
+- 先处理 taxonomy 细度问题：
+  - 继续使用现有 `89399` 条 selection 记录
+  - 不回退到 abstract/fulltext，而是在 title-metadata 层继续细分
+  - 重写 `journal_access_lab/scripts/Build-GeographyLineageUiData.mjs`
+  - 在 `21` 个 subthemes 下继续拆出 `60` 个 `research clusters`
+- 当前新增 cluster 层导出：
+  - `journal_access_lab/selection/geography_taxonomy_2000_2026/research_cluster_summary.csv`
+  - `journal_access_lab/selection/geography_taxonomy_2000_2026/research_cluster_cooccurrence_top140.csv`
+  - `journal_access_lab/selection/geography_taxonomy_2000_2026/research_clusters/`
+- 同时把作者网络从 author-subtheme 升到 author-cluster：
+  - `journal_access_lab/selection/geography_taxonomy_2000_2026/author_summary_top140.csv`
+  - `journal_access_lab/selection/geography_taxonomy_2000_2026/author_cluster_edges_top520.csv`
+  - `journal_access_lab/selection/geography_taxonomy_2000_2026/author_journal_edges_top360.csv`
+- 当前规模变更：
+  - `Research Clusters = 60`
+  - `Top Authors = 140`
+  - `Author-Cluster Edges = 520`
+  - `Author-Journal Edges = 360`
+- 然后处理 UI 重构：
+  - 删除原本更像 poster/demo 的 `geography_lineage_map.html`
+  - 重写为更清晰的 `Geography Knowledge Atlas`
+  - 把三视图改为：
+    - `Lineage Atlas`
+    - `Cluster Network`
+    - `Author Network`
+- 这轮 UI 重构的主要目标不是“加元素”，而是：
+  - 降低一屏认知负担
+  - 让图谱和详情形成稳定的主副屏关系
+  - 把 `cluster` 变成真正可读的核心粒度
+  - 让作者网络也能对齐到 cluster，而不是停留在粗 subtheme 层
+- 当前状态：
+  - taxonomy 已明显超过 `21 subthemes` 的粗粒度阶段
+  - HTML 也已从“可点击演示图”进入“可持续使用的本地 atlas 页面”阶段
+
+## 2026-05-24 Geography Atlas BETA-03 HUD Rebuild
+
+- 用户继续要求把 geography atlas 推到更接近“游戏水准”的界面，而不是停留在 demo 感。
+- 先复查：
+  - `AI-Auto-Paper-Framework/CURRENT_STATE.md`
+  - `AI-Auto-Paper-Framework/WORKLOG.md`
+  - `AI-Auto-Paper-Framework/00_Governance/framework_visual_ui/geography_lineage_map.html`
+  - `AI-Auto-Paper-Framework/00_Governance/framework_visual_ui/geography_lineage_data.js`
+  - `journal_access_lab/scripts/Build-GeographyLineageUiData.mjs`
+- 发现上一版 atlas 的真实问题：
+  - `geography_lineage_map.html` 内联脚本存在编码损坏
+  - `refreshSidePanel()` 多处分支出现字符串断裂
+  - 静态检查时会导致 JS 语法失败
+- 本轮处理：
+  - 直接整页重写 `AI-Auto-Paper-Framework/00_Governance/framework_visual_ui/geography_lineage_map.html`
+  - 不再尝试在脏编码文本上做局部 patch
+- 当前新界面结构：
+  - 顶部 hero
+  - status rail
+  - `Snapshot`
+  - `Metadata Reality`
+  - `Command Deck`
+  - 左侧 `Atlas Stage`
+  - 右侧固定 `HUD`
+- 当前交互能力：
+  - `Lineage Atlas`
+  - `Cluster Network`
+  - `Author Network`
+  - search
+  - domain filter
+  - phase filter
+  - quick focus chips
+  - `Reset Focus`
+  - `Top Clusters`
+  - `Top Authors`
+  - 节点点击
+  - 边点击
+  - HUD 联动详情
+- 当前 HUD 可显示：
+  - 标题与说明
+  - 指标卡
+  - 时间轨迹
+  - cluster radar
+  - top links
+  - sample papers
+  - exports
+- 本轮验证：
+  - 从 HTML 中提取 inline script 到 `tmp_atlas_inline_check.js`
+  - 用 `F:\Program Files\nodejs\node.exe --check` 验证通过
+- 当前结论：
+  - BETA-03 已解决上一版脚本损坏问题
+  - atlas 已从“可点击 demo”继续推进到更像产品/HUD 的本地工作台
+  - institution enrichment 仍未开始，当前仍只有 author network
+
+## 2026-05-27 Core500 Recent10Y With A1
+
+- 用户先要求“从 `89399` 篇里筛出 `440` 篇，与 `A1` 的 `60` 篇组成一个新组”。
+- 随后用户补充硬约束：
+  - 年份必须是最近 `10` 年
+- 本轮按当前日期 `2026-05-27` 解释为：
+  - `2017-2026`
+- 先核实现状：
+  - `expanded_acquisition_queue_2018_2026.json` 中 `A1 = 60`
+  - `geography_theme_selection_2000_2026.json` 总数 `89399`
+  - 其中 `2017-2026` 共 `49387`
+  - 与现有 `A1` DOI 去重后 recent pool 约 `49330`
+- 新增脚本：
+  - `journal_access_lab/scripts/Build-Recent10yCore500.mjs`
+- 实际筛选规则：
+  - 保留 `A1` 原样不动
+  - 从 recent10y pool 中补 `440`
+  - 去重逻辑：
+    - 优先 DOI
+    - DOI 缺失时退回 `title + year + journal`
+  - 补充层采用均衡规则：
+    - 每年 `44`
+    - 每年按 domain 配额：
+      - `Natural Geography = 19`
+      - `Urban Studies = 14`
+      - `Human Geography = 11`
+    - 同一年内再加限制：
+      - 同期刊最多 `3`
+      - 同 primary subtheme 最多 `2`
+    - 若某年某域不足，则按 `selection_score` 回填
+- 生成产物：
+  - `journal_access_lab/selection/core440_recent10y_supplement_2017_2026.json`
+  - `journal_access_lab/selection/core440_recent10y_supplement_2017_2026.csv`
+  - `journal_access_lab/selection/core500_recent10y_with_a1.json`
+  - `journal_access_lab/selection/core500_recent10y_with_a1.csv`
+  - `journal_access_lab/selection/core500_recent10y_with_a1_summary.md`
+- 当前结果：
+  - supplemental selected: `440`
+  - combined total: `500`
+- 当前 `440` 补充层分布：
+  - `Natural Geography = 190`
+  - `Urban Studies = 140`
+  - `Human Geography = 110`
+- 当前 `440` 补充层高频期刊：
+  - `Landscape and Urban Planning = 65`
+  - `Sustainable Cities and Society = 51`
+  - `Habitat International = 48`
+  - `Urban Climate = 48`
+  - `Environmental Research Letters = 41`
+  - `Land Use Policy = 39`
+  - `Cities = 38`
+- 当前结论：
+  - 新核心池 `core500_recent10y_with_a1` 已落地
+  - 它可以直接作为后续下载 / 拆解 / 细化分批的基础清单
+
+## 2026-05-28 Figure Library Initialization
+
+- 用户要求：
+  - 删除 `hidden_shrinking_figure_output`
+  - 建立真正的图片积累库
+  - 后续把 `core500_recent10y_with_a1` 这 500 篇论文的图都下载放进去
+- 先核查：
+  - `04_Visualization/hidden_shrinking_figure_output` 当前为空目录
+  - `04_Visualization` 已有模板库、规则库、来源库，但没有真正的图片资产库
+- 已执行：
+  - 删除 `AI-Auto-Paper-Framework/04_Visualization/hidden_shrinking_figure_output`
+  - 新建 `AI-Auto-Paper-Framework/04_Visualization/figure_library`
+- 新图库目录结构：
+  - `00_inbox`
+  - `01_paper_packages`
+  - `02_raw_figures`
+  - `03_normalized_figures`
+  - `04_collections`
+  - `05_indexes`
+  - `06_review_sheets`
+- 已预建：
+  - `04_collections/core500_recent10y_with_a1`
+- 已新增文档：
+  - `04_Visualization/figure_library/README.md`
+  - `04_Visualization/figure_library/05_indexes/README.md`
+  - `04_Visualization/figure_library/04_collections/core500_recent10y_with_a1/README.md`
+- 当前结论：
+  - `04_Visualization` 从“绘图能力库”开始扩成“绘图能力库 + 图片资产库”
+  - 后续 500 篇论文图片可以统一沉淀到这个 figure library
+
+## 2026-05-28 Core500 Figure Download Kickoff
+
+- 用户继续要求：开始下载图片。
+- 先复用既有通路，而不是另起新炉灶：
+  - `journal_access_lab/scripts/Acquire-PaperPackage.ps1`
+- 为了把它接到新的 figure library，本轮新增：
+  - `journal_access_lab/scripts/Build-Core500FigureLibraryIndexes.mjs`
+  - `journal_access_lab/scripts/Build-Core500FigureAcquisitionBatch.mjs`
+  - `journal_access_lab/scripts/Summarize-Core500FigureBatch.mjs`
+- 已先生成图库索引：
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/figure_manifest_core500.csv`
+  - `04_Visualization/figure_library/05_indexes/collection_membership_core500.csv`
+- 已生成首批 manifest：
+  - `journal_access_lab/manifests/core500_figure_batches/core500_figures_batch_01.json`
+  - 当前批次大小 `20`
+- 首次运行时发现一个真实问题：
+  - `Acquire-PaperPackage.ps1` 在严格模式下要求 manifest 含 `deconstruction_md`
+  - 新批次 manifest 最初未带此字段
+  - 已修补 `Build-Core500FigureAcquisitionBatch.mjs`，补入空 `deconstruction_md`
+- 随后重新运行首批抓取：
+  - 输出目录：
+    - `AI-Auto-Paper-Framework/04_Visualization/figure_library/01_paper_packages/core500_batch01`
+- 首轮统计：
+  - `20` 篇进入抓取
+  - `html_saved = 6`
+  - `pdf_saved = 2`
+  - `image_manifest_saved = 6`
+  - `image_count_total = 58`
+- 首轮已拿到页面 / 图片清单的代表：
+  - `Urban Green Infrastructure as a tool for urban heat mitigation...` -> `12` images
+  - `Towards sustainable and resilient high density cities...` -> `20` images
+  - `Identifying effects of land use cover changes and climate change on terrestrial ecosystems and carbon stocks in Mexico` -> `17` images
+  - `The role of the private sector and citizens in urban climate change adaptation...` -> `3` images
+  - `Myths on local use of natural resources and social equity of land use governance...` -> `3` images
+  - `Sustainability impact assessment tools for land use policy advice...` -> `3` images
+- 首轮已拿到 PDF：
+  - `Diurnal interaction between urban expansion, climate change and adaptation in US cities`
+  - `Sustainable Development Goals and climate change adaptation in cities`
+- 当前主要问题：
+  - 多篇文章抓取时 CDP / WebSocket 不稳定
+  - 典型错误：
+    - `An internal WebSocket error occurred`
+    - `服务器关闭了本应保持活动状态的连接`
+- 当前结论：
+  - figure library 已经进入“真实下载期”
+  - 获取主路径是通的，但要继续提升稳定性，并把 image manifest 进一步转成真正的 raw figure 文件沉淀
+
+## 2026-05-28 Core500 Figure Download Stabilization + Overnight Continuation
+
+- 继续围绕 `core500_recent10y_with_a1` 的 500 篇论文图片库推进，不再只停留在 batch01 试跑。
+- 先核实了图库与批次状态：
+  - `04_Visualization/figure_library/01_paper_packages/`
+  - `04_Visualization/figure_library/02_raw_figures/`
+  - `journal_access_lab/manifests/core500_figure_batches/`
+- 发现/修复的真实问题：
+  1. `Run-Core500FigureDownloadPipeline.ps1` 写死了坏掉的根路径，真正批量跑时会报：
+     - `Access to the path 'figure_library' is denied`
+  2. 批量脚本把 `TotalCount` 当成结束索引，无法优雅从中间续跑
+  3. raw figure 下载对 `data:image/...;base64,...` 无法处理
+  4. 下载脚本没有重试 / referer / 更强过滤，容易被 logo / 小图标污染
+- 本轮实际修复：
+  - `journal_access_lab/scripts/Run-Core500FigureDownloadPipeline.ps1`
+    - 改为基于 `$PSScriptRoot` 自动反推项目根
+    - 改成 `StartIndex + TotalCount` 逻辑
+    - 支持 `-RefreshIndexes`
+  - `journal_access_lab/scripts/Download-ImageManifestToFigureLibrary.ps1`
+    - 加入图片下载重试
+    - 加入 `Referer` / `Accept`
+    - 支持 base64 data URI 落盘
+    - 跳过 logo / `Elsevier` / `RELX` / 极小图标
+    - 下载超时下调，避免长时间假死
+  - `journal_access_lab/scripts/Build-Core500FigureLibraryIndexes.mjs`
+    - 将真实状态回写到 `paper_manifest_core500.csv`
+- 已确认跑通并汇总：
+  - `core500_batch01`
+    - `html_saved = 20`
+    - `pdf_saved = 2`
+    - `image_manifest_saved = 20`
+    - `image_count_total = 237`
+  - `core500_batch02`
+    - `html_saved = 20`
+    - `pdf_saved = 8`
+    - `image_manifest_saved = 20`
+    - `image_count_total = 308`
+  - `core500_batch03`
+    - `html_saved = 20`
+    - `pdf_saved = 0`
+    - `image_manifest_saved = 20`
+    - `image_count_total = 196`
+    - 对应日志：
+      - `04_Visualization/figure_library/06_review_sheets/core500_pipeline_20260528_010414.log`
+      - 已记录 `DONE core500_batch03` 与 `PIPELINE_COMPLETE`
+- 刷新索引后当前 manifest 快照：
+  - `acquired + partial = 41`
+  - `acquired + downloaded = 17`
+  - `acquired + manifest_only = 2`
+  - `not_started = 440`
+- 即：
+  - 前 `60` 篇 paper package / image manifest 已拿到
+  - 但 raw figure 实体下载仍有较多 partial，需要继续批量消化
+- 已补写夜间状态文档：
+  - `04_Visualization/figure_library/06_review_sheets/core500_overnight_status_2026-05-28_0145.md`
+- 已启动剩余 `440` 篇后台续跑：
+  - `StartIndex = 60`
+  - `BatchSize = 20`
+  - `TotalCount = 440`
+- 已建立早晨回看 heartbeat：
+  - `core500-overnight-figure-follow-up`
+- 当前阶段判断：
+  - 核心问题已经从“路径和脚本不稳”转为“剩余大量批次继续跑 + 局部图片失败重试”
+  - 到这一刻为止，500 篇还没有全部下载完
+
+## 2026-05-28 Core500 Figure Progress UI Landed
+
+- 用户提出：最好有一个 HTML UI，能实时看 core500 图片下载进度、每篇文章图片数、下载进度和失败反馈。
+- 为此新增：
+  - `journal_access_lab/scripts/Build-Core500FigureProgressUiData.mjs`
+  - `AI-Auto-Paper-Framework/00_Governance/framework_visual_ui/core500_figure_progress.html`
+  - `AI-Auto-Paper-Framework/00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- 数据脚本当前从：
+  - `journal_access_lab/selection/core500_recent10y_with_a1.json`
+  - `04_Visualization/figure_library/01_paper_packages/.../acquisition_status.json`
+  - `04_Visualization/figure_library/02_raw_figures/.../download_manifest.json`
+  - `04_Visualization/figure_library/06_review_sheets/core500_pipeline_*.log`
+  聚合出 UI 用数据。
+- 当前 UI 提供：
+  - overall KPI
+  - batch overview table
+  - failure radar
+  - per-paper table
+  - `search / batch / acquisition / download` filters
+  - package/raw dir 链接
+  - auto refresh
+- 同步改了：
+  - `journal_access_lab/scripts/Run-Core500FigureDownloadPipeline.ps1`
+    - 在 refresh / batch done / batch error 后，自动重建：
+      - `paper_manifest_core500.csv`
+      - `core500_figure_progress_data.js`
+- 同步在：
+  - `00_Governance/framework_visual_ui/visualization_module.html`
+  挂入了新入口。
+- 本轮同时把下载推进到 `core500_batch04`：
+  - 实测前 `80` 篇当前状态：
+    - `html_saved = 80`
+    - `pdf_saved = 13`
+    - `downloaded = 32`
+    - `partial = 44`
+    - `manifest_only = 4`
+  - `core500_batch04` 结束日志：
+    - `DONE core500_batch04 html=20 pdf=3 image_manifests=19 images=360 failed=0`
+- 当前判断：
+  - 监控层已经真正落地
+  - 现在后续继续推进剩余批次时，终于不必只盯 CSV 和日志了
+
+## 2026-05-28 Core500 Figure Second-Pass Debug + Reindex
+
+- 用户进一步指出：progress UI 上仍然有很多 `RAW FAILED` / `manifest_only` / “看起来残缺”的论文，希望找出问题并自动补全。
+- 本轮先做了根因核查，确认不是单一下载失败，而是三类问题叠加：
+  1. `core500_batch11` 曾整批缺失，原因是 batch manifest 中个别标题含 HTML 标签与特殊字符，PowerShell `ConvertFrom-Json` 会直接报错。
+  2. `Build-Core500FigureLibraryIndexes.mjs` / `Build-Core500FigureProgressUiData.mjs` 与 acquisition manifest 的 slug 生成规则不一致，导致一些已经落盘的包在 UI 中被误判成 `not_started`。
+  3. 下载脚本把大量非正文图片也算进总量（如 `logo / banner / spinner / altmetric / QR / scite / pb-assets`），人为放大了失败数。
+- 本轮修复：
+  - `journal_access_lab/scripts/Build-Core500FigureAcquisitionBatch.mjs`
+    - 新增标题/notes 文本清洗：
+      - 去 HTML 标签
+      - 归一化智能引号 / 长破折号 / NBSP
+    - 直接修掉 batch11 manifest 解析炸点。
+  - `journal_access_lab/scripts/Build-Core500FigureLibraryIndexes.mjs`
+    - 改为与 acquisition batch 共用同一套标题清洗 + slug 逻辑。
+    - 若预期 slug 不存在，会自动扫描对应 `year/journal` 目录，按 `metadata.json` 标题或截断 slug 找回真实 paper root。
+    - `figure_count` 不再盲用 `status.image_count`，改为基于过滤后的有效图片统计。
+  - `journal_access_lab/scripts/Build-Core500FigureProgressUiData.mjs`
+    - 同步改成统一 slug 规则 + 目录回退匹配。
+    - UI 的 `image_count / progress_ratio` 现在基于过滤后的正文图片。
+  - `journal_access_lab/scripts/Download-ImageManifestToFigureLibrary.ps1`
+    - 新增 `Test-UsefulImage` 过滤：
+      - 跳过 `logo / journal-banners / pdf-icon / spinner / scite / altmetric / QR / pb-assets / releasedAssets` 等非正文资源。
+  - `journal_access_lab/scripts/Retry-Core500FigureGaps.ps1`
+    - 现在每个 batch 完成后都会自动重建：
+      - `paper_manifest_core500.csv`
+      - `core500_figure_progress_data.js`
+    - 同时写入 batch 完成日志，避免再次出现“后台其实卡住但 UI 不动”的假象。
+- 已验证的落地结果：
+  - `core500_batch11` 已补回：
+    - `20 / 20 acquired`
+    - raw second pass 后该批次当前状态：
+      - `downloaded = 18`
+      - `partial = 2`
+  - 重新跑索引与 UI 后，当前总表口径变为：
+    - `acquired = 500`
+    - `downloaded = 292`
+    - `partial = 35`
+    - `manifest_only = 173`
+    - `not_started = 0`
+- 这说明：
+  - 先前 UI 里相当一部分“未开始/失败”其实是索引误判，不是文件真的缺失。
+  - 第二轮重试已经显著清掉了一批假失败，当前剩余 `partial` 主要集中在 `Earth's Future` / Wiley 体系的图片资产 `403`。
+- 当前正在继续推进的第二轮重试日志：
+  - `AI-Auto-Paper-Framework/04_Visualization/figure_library/06_review_sheets/core500_gap_retry_20260528_182635.log`
+
+## 2026-05-28 Core500 Figure Third Pass Gap-Fill
+
+- 先核对第三轮开始前的残留总表：
+  - `acquired = 500`
+  - `downloaded = 473`
+  - `partial = 22`
+  - `manifest_only = 5`
+  - `not_started = 0`
+- 做了更细的根因分类后，确认：
+  - `partial` 仍全部是 `Earth's Future`；
+  - `manifest_only` 中包含 challenge/captcha/空白快照，并不都是真正的“只差 raw 图”。
+- 修改脚本：
+  - `journal_access_lab/scripts/Acquire-PaperPackage.ps1`
+    - 新增 challenge/placeholder 识别，避免把 `Cloudflare/Turnstile/Captcha/empty body` 页当成成功正文。
+    - `Get-PageSnapshot` 改为 direct 抓取不可靠时继续走 CDP，多轮等待后再决定是否接受页面。
+  - `journal_access_lab/scripts/Build-Core500FigureLibraryIndexes.mjs`
+    - 新增 `page_issue` 字段。
+    - 把 challenge/空白/无有效图的 acquired 条目标成 `review_required`，不再笼统计入 `manifest_only`。
+  - `journal_access_lab/scripts/Build-Core500FigureProgressUiData.mjs`
+    - UI 数据同步加入 `page_issue`、`review_required_papers`。
+  - `journal_access_lab/scripts/Retry-Core500FigureGaps.ps1`
+    - 新增 `-ReacquireReviewRequired`，支持对 review_required 条目先重抓 page snapshot 再跑 raw download。
+- 第三轮执行：
+  - 运行：
+    - `powershell -ExecutionPolicy Bypass -File journal_access_lab/scripts/Retry-Core500FigureGaps.ps1 -ReacquireReviewRequired`
+  - 日志：
+    - `04_Visualization/figure_library/06_review_sheets/core500_gap_retry_20260528_201046.log`
+- 关键修复结果：
+  - `core500_062` (`Global Environmental Change`)：
+    - 从 `manifest_only` 修复为正常 acquired/downloaded；
+    - 补出了 `image_manifest.json`。
+  - `core500_262` (`Cities`)：
+    - 从空白快照修复为正常 acquired/downloaded；
+    - `image_count = 3`。
+  - `core500_263` (`Sustainable Cities and Society`)：
+    - 从空白快照修复为正常 acquired/downloaded；
+    - `image_count = 3`。
+  - `core500_021` (`Earth's Future`)：
+    - 从原先单 favicon 的 challenge 页重抓到包含 figure 的正文/figure manifest；
+    - 但 raw 图仍然全部 `403`，因此真实状态是 `partial + cloudflare_challenge`。
+  - `core500_028` (`Environmental Research Letters`)：
+    - 仍是 `Radware Bot Manager Captcha`，明确标记为 `review_required + captcha_page`。
+- 第三轮刷新后总表：
+  - `acquired = 500`
+  - `downloaded = 476`
+  - `partial = 23`
+  - `review_required = 1`
+  - `manifest_only = 0`
+  - `not_started = 0`
+- 剩余尾巴已收缩为明确的站点限制：
+  - `23` 篇 `Earth's Future`：`cloudflare_challenge` + raw 图 `403`
+  - `1` 篇 `Environmental Research Letters`：`captcha_page`
+- 已刷新：
+  - `04_Visualization/figure_library/05_indexes/paper_manifest_core500.csv`
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+- 结论：
+  - 第三轮已把脚本误判、空白快照和假 `manifest_only` 基本清掉；
+  - 剩余未完成项不再是普通 bug，而是站点 challenge / 访问限制，需要人工过验证或浏览器态会话辅助。
+## 2026-05-28 Core500 Figure Wiley Session Breakthrough
+
+- 用户确认 `Earth's Future` 页面在真实 Edge 中可正常看到正文和图片后，本轮改用“浏览器会话内抓图”而不是直链下载。
+- 先验证单张：
+  - 示例图：`https://agupubs.onlinelibrary.wiley.com/cms/asset/59b3a5e0-b2df-4202-ac41-d11f5a655ec1/eft21695-fig-0001-m.jpg`
+  - 直链 `Invoke-WebRequest` 失败；
+  - 复用已打开 Wiley 页面所在 target，在浏览器 JS 上下文里 `fetch` 成功并写盘：
+    - `04_Visualization/figure_library/00_inbox/eft21695-fig-0001-m.jpg`
+- 这一步证明 Wiley/AGU 的限制不是“无权访问正文”，而是：
+  - 必须在通过验证的页面会话里取 `cms/asset` 图片。
+- 因 PowerShell 版 CDP/WS/二进制写盘链路不稳：
+  - 删除：`journal_access_lab/scripts/Download-WileyImagesViaCdp.ps1`
+  - 新建：`journal_access_lab/scripts/Download-WileyImagesViaCdp.mjs`
+- Node 版脚本实现：
+  - 读取 `paper_manifest_core500.csv` 中 `Earth's Future + partial` 条目；
+  - 连接 Edge `9332` CDP；
+  - 在当前 Wiley 页面上下文中逐图 `fetch(..., { credentials: 'include' })`；
+  - 把返回图片 base64 解码后直接写到各论文 `raw_figure_dir`；
+  - 重写对应 `download_manifest.json`。
+- 本轮实跑成功补完 23 篇 `Earth's Future`，逐篇日志确认，例如：
+  - `core500_021 | downloaded=20`
+  - `core500_043 | downloaded=13`
+  - `core500_076 | downloaded=3`
+  - `core500_111 | downloaded=14`
+  - `core500_115 | downloaded=15`
+  - `core500_293 | downloaded=43`
+  - `core500_460 | downloaded=14`
+  - `core500_464 | downloaded=10`
+- 重建索引/UI 后，总状态更新为：
+  - `acquired = 500`
+  - `downloaded = 499`
+  - `partial = 0`
+  - `manifest_only = 0`
+  - `review_required = 1`
+  - `not_started = 0`
+- 当前唯一剩余：
+  - `core500_028`
+  - `Environmental Research Letters`
+  - `page_issue = captcha_page`
+  - 当前仍是 `Radware Bot Manager Captcha`，尚非正文页。
+- UI 已刷新：
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+  - 当前显示：
+    - `fully_downloaded_papers = 499`
+    - `review_required_papers = 1`
+- 结论：
+  - Wiley/AGU 的 23 篇图片尾巴已清空；
+  - Core500 图库只剩 1 篇 ERL captcha 待单独处理。
+
+## 2026-05-28 ERL Live Session Recovery Attempt
+
+- 用户说明：当前无需任何手动操作，直接在 Edge 中即可看到 `Environmental Research Letters` 正文和图片。
+- 现场核实：
+  - `http://127.0.0.1:9332/json/list` 中存在已打开 target：
+    - `https://iopscience.iop.org/article/10.1088/1748-9326/aabb37`
+  - 因此旧的 captcha 快照已不再代表当前浏览器态。
+- 新增脚本：
+  - `journal_access_lab/scripts/Download-ErlImagesViaCdp.mjs`
+  - `journal_access_lab/scripts/Capture-ErlFiguresFromPage.mjs`
+  - `journal_access_lab/scripts/Download-ErlFiguresByDirectTarget.mjs`
+- 处理结果：
+  1. `Download-ErlImagesViaCdp.mjs`
+     - 成功重抓正文 HTML 与 figure 链接；
+     - 直接在浏览器态 `fetch` IOP figure 二进制未稳定成功。
+  2. `Download-ErlFiguresByDirectTarget.mjs`
+     - 尝试为每张 figure 新开 target 直取原始位图；
+     - 未成功保存原始图。
+  3. `Capture-ErlFiguresFromPage.mjs`
+     - 直接从 live page 已渲染正文中按 figure 区域截图裁剪；
+     - 成功写回 `5` 个 figure 文件和新的 `download_manifest.json`。
+- 当前 ERL 资产状态：
+  - 正文 HTML：已更新为 live IOPscience 正文页
+  - `image_manifest.json`：已更新为 5 个正文 figure
+  - raw figure：已写回 5 个 PNG 文件
+- 当前结论：
+  - 这篇不再受 captcha 阻断；
+  - 会话内抓正文/链接可行；
+  - 但 IOP 原始 figure 二进制拉取仍不稳定，本轮以 live page figure 截图方式完成补库。
+
+## 2026-05-28 Core500 Final Closure
+
+- 针对剩余 3 篇 `Earth's Future` partial 条目继续补抓：
+  - `core500_460`
+  - `core500_461`
+  - `core500_464`
+- 操作：
+  - 给 `journal_access_lab/scripts/Download-WileyImagesViaCdp.mjs` 增加按 `paper_id` 定向执行能力；
+  - 先整体重跑剩余 partial；
+  - 对未闭合的 `core500_464` 再单独执行一次定向补抓。
+- 结果：
+  - `core500_460`：`downloaded=14`
+  - `core500_461`：`downloaded=5`
+  - `core500_464`：单独补抓后 `downloaded=10`
+- 同时因为索引重建时一度把 ERL 旧失败清单重新带回：
+  - 重新打开 ERL 正文页 target；
+  - 再次运行 `Capture-ErlFiguresFromPage.mjs`；
+  - 刷新 `download_manifest.json`，使 `core500_028` 保持 `downloaded`。
+- 最终刷新：
+  - `journal_access_lab/scripts/Build-Core500FigureLibraryIndexes.mjs`
+  - `journal_access_lab/scripts/Build-Core500FigureProgressUiData.mjs`
+- 最终总状态：
+  - `downloaded = 500`
+  - `partial = 0`
+  - `review_required = 0`
+  - `manifest_only = 0`
+- UI 已确认：
+  - `00_Governance/framework_visual_ui/core500_figure_progress_data.js`
+  - `fully_downloaded_papers = 500`
+- 结论：
+  - `core500_recent10y_with_a1` 的 500 篇图像资产现已全部下载闭合，可进入后处理阶段。
+
+## 2026-05-28 Troubleshooting Module Initialization
+
+- 核查结果：
+  - 现有框架里虽然在 `CURRENT_STATE.md` / `WORKLOG.md` 中记录过大量问题和修复；
+  - 但此前**没有单独的问题-解决方案模块**。
+- 因此新建：
+  - `10_Troubleshooting/README.md`
+  - `10_Troubleshooting/ISSUE_INDEX.md`
+  - `10_Troubleshooting/templates/issue_resolution_template.md`
+  - `10_Troubleshooting/cases/2026-05-28-core500-figure-download-chain.md`
+- 首个案例已完整沉淀：
+  - core500 图片下载任务中的真实问题、根因、解决动作、验证结果和可复用经验。
+- 当前约定：
+  - 后续凡是“遇到问题并成功解决”，都要同步写入 `10_Troubleshooting/cases/`；
+  - 再把案例补进 `ISSUE_INDEX.md`，作为框架级故障知识库。
+
+## 2026-05-28 Add GRL and Backfill 2000-2026 Inventory
+
+- 用户要求：
+  - 将 `GRL = Geophysical Research Letters` 加入 inventory target 体系；
+  - 补跑 `2000–2026` inventory。
+- 本轮操作：
+  1. 新增脚本：
+     - `journal_access_lab/scripts/Add-GrlToInventoryTargets.mjs`
+     - `journal_access_lab/scripts/Backfill-GrlInventories.mjs`
+  2. 将 GRL 写入：
+     - `journal_inventory_targets_2000_2017.json`
+     - `journal_inventory_targets_2018.json`
+     - `journal_inventory_targets_2019_2026.json`
+  3. 发现旧 PowerShell inventory 脚本在 Crossref 请求上报错：
+     - `Received an unexpected EOF or 0 bytes from the transport stream`
+     - 因此不继续强行用 PowerShell 跑 GRL。
+  4. 改用 Node 脚本直接访问 Crossref，完成 GRL 专项 inventory 回填。
+- 回填结果：
+  - `2000–2017`：`18` 个 GRL year inventories
+  - `2018`：`1` 个 GRL inventory
+  - `2019–2026`：`8` 个 GRL year inventories
+  - 合计：`27`
+- 代表性 inventory：
+  - `2000\\Geophysical Research Letters_inventory.json`
+    - `article_count = 1044`
+  - `2018\\Geophysical Research Letters_inventory.json`
+    - `article_count = 1510`
+  - `2026\\Geophysical Research Letters_inventory.json`
+    - `article_count = 914`
+- 后续重建：
+  - `inventory_all_articles_2000_2026.csv`
+  - `inventory_master_summary_2000_2026.csv`
+  - `inventory_article_counts_by_journal_year_2000_2026.csv`
+  - `inventory_article_counts_long_2000_2026.csv`
+  - `inventory_article_counts_suspicious_2000_2026.csv`
+- 当前更新后的全局规模：
+  - `journal_count = 26`
+  - `inventory_file_count = 702`
+  - `article_row_count = 375821`
+
+## 2026-05-28 Merge GRL into Geography Theme Selection
+
+- 用户要求：
+  - 把 `GRL = Geophysical Research Letters` 并入 geography/theme 筛选体系。
+- 本轮操作：
+  1. 先核对当前脚本与产物，确认：
+     - GRL inventory 已补齐；
+     - 但 `Build-GeographyThemeSelection.mjs` 里还没有 `GRL` 的期刊先验、always-scope、fallback subtheme。
+  2. 修改：
+     - `journal_access_lab/scripts/Build-GeographyThemeSelection.mjs`
+       - 加入：
+         - `\"Geophysical Research Letters\": { natural_geography: 9, human_geography: 3, urban_studies: 1 }`
+         - `ALWAYS_SCOPE_JOURNALS += GRL`
+         - `FALLBACK_SUBTHEME_BY_JOURNAL[GRL] = climate_meteorology`
+  3. 重跑：
+     - `Build-GeographyThemeSelection.mjs`
+     - `Build-GeographyTaxonomyAndLineage.mjs`
+     - `Build-GeographyLineageUiData.mjs`
+     - `Build-Recent10yCore500.mjs`
+  4. 发现 `Build-Recent10yCore500.mjs` summary 里仍把 geography pool 写死为旧值 `89399`；
+     - 继续修脚本，改为动态读取 `geographySelection.selected_count`；
+     - 再重跑一次 `Build-Recent10yCore500.mjs`。
+- geography/theme 重建结果：
+  - `selected_count = 126607`
+  - `Natural Geography = 86695`
+  - `Human Geography = 29189`
+  - `Urban Studies = 33399`
+- GRL 融入后的命中结果：
+  - `grl_count = 37208`
+  - 年份覆盖：`2000–2026`
+  - 高频子主题：
+    - `climate_meteorology = 30650`
+    - `cryosphere_coast_ocean = 3743`
+    - `land_surface_remote_sensing = 1831`
+    - `hydrology_water = 973`
+- taxonomy / lineage 同步结果：
+  - `research_cluster_count = 61`
+  - `earth_observation_climate corridor = 72246`
+  - `phase_4_resilience_decarbonization_convergence = 47671`
+- recent10y core500 同步结果：
+  - `recent_pool_size = 64926`
+  - `supplemental_selected = 440`
+  - `combined_total = 500`
+  - `GRL` 进入 `core440_recent10y_supplement_2017_2026` 的条目数：`32`
+- 当前已更新的关键产物：
+  - `journal_access_lab/selection/geography_theme_selection_2000_2026.json`
+  - `journal_access_lab/selection/geography_theme_selection_2000_2026.csv`
+  - `journal_access_lab/selection/geography_taxonomy_2000_2026/*`
+  - `AI-Auto-Paper-Framework/07_Scouting/geography_lineage_map_2000_2026.md`
+  - `AI-Auto-Paper-Framework/00_Governance/framework_visual_ui/geography_lineage_data.js`
+  - `journal_access_lab/selection/core500_recent10y_with_a1_summary.md`
+- 当前结论：
+  - GRL 已经不再只是 inventory 里的“新加入期刊”；
+  - 现在已经进入 geography/theme 主筛选、taxonomy/lineage、UI 数据层以及 recent10y core500 补充池。
+
+## 2026-05-29 High-Resolution Original Figure Rule
+
+- 用户追加要求：
+  - 论文图片下载应保存**高清原图**。
+- 本轮先做抽查与链路核对。
+- 抽查对象：
+  - `04_Visualization/figure_library/02_raw_figures/core500_batch20/2024/Habitat International/has_urban_expansion_alleviated_working_residential_spaces_segregation_across_inner_outer_cities_a_multi_scale_study_with`
+- 核查结果：
+  - raw 目录只保存了：
+    - `Elsevier logo`
+    - `Elsevier logo with wordmark`
+    - `RELX group home page`
+  - 对应 `page_snapshot.html` 标题是：
+    - `请稍候…`
+  - 说明这类 Elsevier / ScienceDirect 条目存在“假成功”：
+    - 并未抓到正文页；
+    - 也未抓到论文 figure；
+    - 但旧链路可能误判为已下载完成。
+- 因此开始改造高清原图规则：
+  1. 修改 `journal_access_lab/scripts/Acquire-PaperPackage.ps1`
+     - 新增 `Get-HighResImageExpr`
+     - 不再只记录 `img.currentSrc || img.src`
+     - 开始同时记录：
+       - `preferred_src`
+       - `parent_href`
+       - `srcset`
+     - `preferred_src` 选择顺序：
+       - `data-zoom-image`
+       - `data-original`
+       - `data-hires`
+       - `data-large`
+       - `data-src`
+       - `srcset` 最大项
+       - `currentSrc`
+       - `src`
+       - 父级链接
+  2. 修改 `journal_access_lab/scripts/Download-ImageManifestToFigureLibrary.ps1`
+     - 下载时优先使用 `preferred_src`
+     - 在 `download_manifest.json` 中保留：
+       - `original_src`
+       - `preferred_src`
+- 本轮暴露出的副问题：
+  - 在 `Acquire-PaperPackage.ps1` 中把高分辨率 JS 表达式嵌入 PowerShell here-string 时，
+  - `${title}` / `${html}` 被 PowerShell 提前解释，
+  - 导致重跑 batch20 时出现：
+    - `html_snapshot_failed: The variable 'html' cannot be retrieved because it has not been set.`
+    - 修一轮后又出现：
+    - `html_snapshot_failed: The variable 'title' cannot be retrieved because it has not been set.`
+- 当前状态：
+  - 高清原图策略方向已确定并开始落脚本；
+  - 但 `Acquire-PaperPackage.ps1` 的字符串转义还未完全修完；
+  - 下一步应先修这一处，再对 Elsevier 假成功条目做批量回退与重抓。
+- 已沉淀故障文档：
+  - `10_Troubleshooting/cases/2026-05-29-high-res-original-figure-policy.md`
+  - 并更新：
+    - `10_Troubleshooting/ISSUE_INDEX.md`

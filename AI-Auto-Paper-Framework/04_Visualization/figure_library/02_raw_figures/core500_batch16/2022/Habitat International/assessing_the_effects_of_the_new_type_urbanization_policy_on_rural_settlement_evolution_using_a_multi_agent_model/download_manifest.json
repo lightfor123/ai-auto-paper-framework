@@ -1,0 +1,142 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522X00088-cov200h.gif",
+        "alt":  "Habitat International",
+        "width":  150,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_002_Habitat_International.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522001199-gr1.sml",
+        "alt":  "Fig. 1. Land-use type in Jizhou District of Tianjin in 2015.",
+        "width":  219,
+        "height":  138,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_004_Fig._1._Land-use_type_in_Jizhou_District_of_Tianjin_in_2015..jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522001199-gr2.sml",
+        "alt":  "Fig. 2. Supporting data for the simulation of the spatial pattern evolution of rural settlements in Jizhou District: (a) distance to the bus station, (b) distance to the long-distance bus station, (c) distanc...",
+        "width":  147,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_005_Fig._2._Supporting_data_for_the_simulation_of_the_spatial_patter.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522001199-gr3.sml",
+        "alt":  "Fig. 3. Mutual relationships between multiple agents.",
+        "width":  205,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_006_Fig._3._Mutual_relationships_between_multiple_agents..jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522001199-gr4.sml",
+        "alt":  "Fig. 4. Flow chart of the decision rules of each agent and their interconnection.",
+        "width":  219,
+        "height":  162,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_007_Fig._4._Flow_chart_of_the_decision_rules_of_each_agent_and_their.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522001199-gr5.sml",
+        "alt":  "Fig. 5. Simulation results and actual results regarding land use in Jizhou District in 2015.",
+        "width":  114,
+        "height":  163,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_008_Fig._5._Simulation_results_and_actual_results_regarding_land_use.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522001199-gr6.sml",
+        "alt":  "Fig. 6. Predicted results of changes in rural settlements in Jizhou District, Tianjin in 2030. (a) Rural settlement changes under the scenario of non-implementation of new-type urbanization policies. (b) Rura...",
+        "width":  219,
+        "height":  164,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_009_Fig._6._Predicted_results_of_changes_in_rural_settlements_in_Jiz.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522001199-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  691,
+        "height":  436,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_010_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522001199-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  535,
+        "height":  595,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_011_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522001199-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  535,
+        "height":  427,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_012_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522001199-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  535,
+        "height":  395,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_013_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  14,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522001199-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_014_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  15,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S0197397522001199-gr6.jpg",
+        "alt":  "Fig. 6",
+        "width":  0,
+        "height":  0,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_015_Fig._6.jpg",
+        "error":  ""
+    },
+    {
+        "index":  19,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch16\\2022\\Habitat International\\assessing_the_effects_of_the_new_type_urbanization_policy_on_rural_settlement_evolution_using_a_multi_agent_model\\img_019_Feedback.bin",
+        "error":  ""
+    }
+]

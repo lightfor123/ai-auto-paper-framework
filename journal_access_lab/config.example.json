@@ -1,0 +1,7 @@
+{
+  "profile_id": "journal-access-edge",
+  "browser_exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "cdp_port": 9332,
+  "profile_dir": "browser_profiles\\journal_access_edge",
+  "start_url": "https://www.nature.com/articles/s41558-025-02527-3"
+}

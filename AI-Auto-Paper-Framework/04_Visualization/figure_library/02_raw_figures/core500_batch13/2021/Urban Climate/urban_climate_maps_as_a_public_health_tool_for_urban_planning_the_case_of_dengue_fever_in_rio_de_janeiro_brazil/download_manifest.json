@@ -1,0 +1,122 @@
+﻿[
+    {
+        "index":  2,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520X00058-cov200h.gif",
+        "alt":  "Urban Climate",
+        "width":  147,
+        "height":  200,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\urban_climate_maps_as_a_public_health_tool_for_urban_planning_the_case_of_dengue_fever_in_rio_de_janeiro_brazil\\img_002_Urban_Climate.gif",
+        "error":  ""
+    },
+    {
+        "index":  4,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520306635-gr1.sml",
+        "alt":  "Fig. 1. Rio de Janeiro - Dengue cases reported between 2000 and 2016, and serotypes.",
+        "width":  219,
+        "height":  143,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\urban_climate_maps_as_a_public_health_tool_for_urban_planning_the_case_of_dengue_fever_in_rio_de_janeiro_brazil\\img_004_Fig._1._Rio_de_Janeiro_-_Dengue_cases_reported_between_2000_and_.jpg",
+        "error":  ""
+    },
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520306635-gr2.sml",
+        "alt":  "Fig. 2. Rio de Janeiro - Geographical location.",
+        "width":  219,
+        "height":  153,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\urban_climate_maps_as_a_public_health_tool_for_urban_planning_the_case_of_dengue_fever_in_rio_de_janeiro_brazil\\img_005_Fig._2._Rio_de_Janeiro_-_Geographical_location..jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520306635-gr3.sml",
+        "alt":  "Fig. 3. Rio de Janeiro - Average annual surface temperature in 2008.",
+        "width":  219,
+        "height":  153,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\urban_climate_maps_as_a_public_health_tool_for_urban_planning_the_case_of_dengue_fever_in_rio_de_janeiro_brazil\\img_006_Fig._3._Rio_de_Janeiro_-_Average_annual_surface_temperature_in_2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  7,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520306635-gr4.sml",
+        "alt":  "Fig. 4. Rio de Janeiro - larvae density of Aedes aegypti in 2008.",
+        "width":  219,
+        "height":  155,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\urban_climate_maps_as_a_public_health_tool_for_urban_planning_the_case_of_dengue_fever_in_rio_de_janeiro_brazil\\img_007_Fig._4._Rio_de_Janeiro_-_larvae_density_of_Aedes_aegypti_in_2008.jpg",
+        "error":  ""
+    },
+    {
+        "index":  8,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520306635-gr5.sml",
+        "alt":  "Fig. 5. Rio de Janeiro: Urban climatic map of the city of Rio de Janeiro.",
+        "width":  219,
+        "height":  154,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\urban_climate_maps_as_a_public_health_tool_for_urban_planning_the_case_of_dengue_fever_in_rio_de_janeiro_brazil\\img_008_Fig._5._Rio_de_Janeiro__Urban_climatic_map_of_the_city_of_Rio_de.jpg",
+        "error":  ""
+    },
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520306635-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  679,
+        "height":  444,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\urban_climate_maps_as_a_public_health_tool_for_urban_planning_the_case_of_dengue_fever_in_rio_de_janeiro_brazil\\img_009_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520306635-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  711,
+        "height":  498,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\urban_climate_maps_as_a_public_health_tool_for_urban_planning_the_case_of_dengue_fever_in_rio_de_janeiro_brazil\\img_010_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520306635-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  713,
+        "height":  497,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\urban_climate_maps_as_a_public_health_tool_for_urban_planning_the_case_of_dengue_fever_in_rio_de_janeiro_brazil\\img_011_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520306635-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  713,
+        "height":  505,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\urban_climate_maps_as_a_public_health_tool_for_urban_planning_the_case_of_dengue_fever_in_rio_de_janeiro_brazil\\img_012_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2212095520306635-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  711,
+        "height":  499,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\urban_climate_maps_as_a_public_health_tool_for_urban_planning_the_case_of_dengue_fever_in_rio_de_janeiro_brazil\\img_013_Fig._5.jpg",
+        "error":  ""
+    },
+    {
+        "index":  17,
+        "src":  "https://pendo-static-5661679399600128.storage.googleapis.com/D_T2uHq_M1r-XQq8htU6Z3GjHfE/guide-media-75af8ddc-3c43-49fd-8836-cfc7e2c3ea60",
+        "alt":  "Feedback",
+        "width":  128,
+        "height":  32,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch13\\2021\\Urban Climate\\urban_climate_maps_as_a_public_health_tool_for_urban_planning_the_case_of_dengue_fever_in_rio_de_janeiro_brazil\\img_017_Feedback.bin",
+        "error":  ""
+    }
+]

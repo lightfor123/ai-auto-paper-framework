@@ -1,0 +1,62 @@
+﻿[
+    {
+        "index":  9,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  753,
+        "height":  584,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch05\\2017\\Sustainable Cities and Society\\regional_assessment_of_exposure_to_traffic_related_air_pollution_impacts_of_individual_mobility_and_transit_investment_s\\img_009_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  10,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr2.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr2.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr2.jpg",
+        "alt":  "Fig. 2",
+        "width":  678,
+        "height":  319,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch05\\2017\\Sustainable Cities and Society\\regional_assessment_of_exposure_to_traffic_related_air_pollution_impacts_of_individual_mobility_and_transit_investment_s\\img_010_Fig._2.jpg",
+        "error":  ""
+    },
+    {
+        "index":  11,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr3.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr3.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr3.jpg",
+        "alt":  "Fig. 3",
+        "width":  753,
+        "height":  678,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch05\\2017\\Sustainable Cities and Society\\regional_assessment_of_exposure_to_traffic_related_air_pollution_impacts_of_individual_mobility_and_transit_investment_s\\img_011_Fig._3.jpg",
+        "error":  ""
+    },
+    {
+        "index":  12,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr4.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr4.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr4.jpg",
+        "alt":  "Fig. 4",
+        "width":  376,
+        "height":  415,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch05\\2017\\Sustainable Cities and Society\\regional_assessment_of_exposure_to_traffic_related_air_pollution_impacts_of_individual_mobility_and_transit_investment_s\\img_012_Fig._4.jpg",
+        "error":  ""
+    },
+    {
+        "index":  13,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr5.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr5.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670716306965-gr5.jpg",
+        "alt":  "Fig. 5",
+        "width":  753,
+        "height":  751,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch05\\2017\\Sustainable Cities and Society\\regional_assessment_of_exposure_to_traffic_related_air_pollution_impacts_of_individual_mobility_and_transit_investment_s\\img_013_Fig._5.jpg",
+        "error":  ""
+    }
+]

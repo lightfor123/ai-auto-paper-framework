@@ -1,0 +1,26 @@
+﻿[
+    {
+        "index":  5,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717306078-gr1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717306078-gr1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717306078-gr1.jpg",
+        "alt":  "Fig. 1",
+        "width":  715,
+        "height":  446,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Sustainable Cities and Society\\being_efficient_and_green_by_rethinking_the_urban_rural_divide_combining_urban_expansion_and_food_production_by_integrat\\img_005_Fig._1.jpg",
+        "error":  ""
+    },
+    {
+        "index":  6,
+        "src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717306078-fx1.jpg",
+        "original_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717306078-fx1.jpg",
+        "preferred_src":  "https://ars.els-cdn.com/content/image/1-s2.0-S2210670717306078-fx1.jpg",
+        "alt":  "",
+        "width":  341,
+        "height":  294,
+        "saved":  true,
+        "path":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch07\\2018\\Sustainable Cities and Society\\being_efficient_and_green_by_rethinking_the_urban_rural_divide_combining_urban_expansion_and_food_production_by_integrat\\img_006_image.jpg",
+        "error":  ""
+    }
+]

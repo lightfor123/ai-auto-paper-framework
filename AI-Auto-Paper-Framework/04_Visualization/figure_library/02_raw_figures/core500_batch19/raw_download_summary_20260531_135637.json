@@ -1,0 +1,22 @@
+﻿[
+    {
+        "journal":  "Geophysical Research Letters",
+        "title":  "Global Ocean Cooling of 2.3°C During the Last Glacial Maximum",
+        "year":  2024,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch19\\2024\\Geophysical Research Letters\\global_ocean_cooling_of_2_3_c_during_the_last_glacial_maximum",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Geophysical Research Letters\\global_ocean_cooling_of_2_3_c_during_the_last_glacial_maximum",
+        "downloaded":  0,
+        "failed":  4,
+        "source_image_count":  4
+    },
+    {
+        "journal":  "Nature Climate Change",
+        "title":  "Diminished efficacy of regional marine cloud brightening in a warmer world",
+        "year":  2024,
+        "paper_root":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\01_paper_packages\\core500_batch19\\2024\\Nature Climate Change\\diminished_efficacy_of_regional_marine_cloud_brightening_in_a_warmer_world",
+        "raw_dir":  "C:\\Users\\<username>\\Documents\\New project\\AI-Auto-Paper-Framework\\04_Visualization\\figure_library\\02_raw_figures\\core500_batch19\\2024\\Nature Climate Change\\diminished_efficacy_of_regional_marine_cloud_brightening_in_a_warmer_world",
+        "downloaded":  18,
+        "failed":  0,
+        "source_image_count":  18
+    }
+]
