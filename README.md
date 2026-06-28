@@ -1,104 +1,185 @@
 # AI Auto-Paper Framework
 
-An expandable, modular knowledge infrastructure for AI-assisted academic research and paper writing. Designed for geography and urban studies but applicable across disciplines.
+**A growing knowledge infrastructure for academic research — not just another AI skill.**
 
-**Philosophy:** Don't auto-generate papers from scratch. Instead, systematically crystallize expert knowledge into structured, traceable, AI-callable components that progressively accumulate across the full research-to-publication workflow.
+> The market is flooded with AI skills for academic writing. Most do one thing: polish a sentence, format a citation, generate an outline. They're useful in isolation, but they forget everything between sessions and can't learn from each other.
+>
+> This framework is the root system those skills plug into.
 
-## Repository Structure
+---
+
+## The Core Idea
+
+Most AI research tools are *leaves* — isolated, stateless, and narrow. This framework is the *root system*:
+
+- It **absorbs external skills** (instead of competing with them)
+- It **learns from papers** through systematic deconstruction
+- It **monitors field trends** via social media and preprint channels
+- Everything it learns accumulates into a structured, traceable, AI-callable knowledge base
+
+The result compounds. Each paper you dissect makes the next one easier to write. Each skill you integrate becomes part of the shared foundation.
+
+---
+
+## Three Unique Input Channels
+
+### 🔌 External Skill Integration
+```
+07_Scouting/external_skill_repos/
+```
+As new AI academic skills emerge on GitHub, this framework doesn't replace them — it absorbs them. Skills are smoke-tested, mapped to framework modules, and integrated as callable components:
+
+| Skill | Source | Integration Status |
+|-------|--------|-------------------|
+| `nature-figure` | GitHub | Reference asset |
+| `nature-polishing` | GitHub | Reference asset |
+| `nature-citation` | GitHub | Mapped → 05_Writing |
+| `nature-response` | GitHub | Mapped → 05_Writing |
+| `academic-research-skills` | Imbad0202/GitHub | Under evaluation |
+| `journal-adapt-writing-skill` | WantongC/GitHub | Under evaluation |
+
+**The framework grows stronger as the skill ecosystem grows**, rather than competing with it.
+
+---
+
+### 📄 Paper Deconstruction Pipeline
+```
+08_Case_Deconstruction/ + journal_access_lab/
+```
+Papers are the densest source of field-specific knowledge. This framework extracts that knowledge systematically:
 
 ```
-├── AI-Auto-Paper-Framework/     # Core knowledge modules
-│   ├── 00_Governance/           # Project charter, roadmap, taxonomy
-│   ├── 01_Data/                 # Data source cards, Urban research inventory
-│   ├── 02_Story/                # Research narrative templates, mechanism chains
-│   ├── 03_Methods/              # Method cards (panel models, DID, spatial, PSM…)
-│   ├── 04_Visualization/        # Figure library index, chart templates (R/Python)
-│   ├── 05_Writing/              # Writing patterns (title→abstract→discussion→rebuttal)
-│   ├── 06_Standards/            # 25 journal templates with submission checklists
-│   ├── 07_Scouting/             # External skill tracking, platform monitoring
-│   ├── 08_Case_Deconstruction/  # Paper dissection packets and pattern matrices
-│   ├── 09_Templates/            # Intake templates
-│   └── 10_Troubleshooting/      # Known issues and solutions
-│
-└── journal_access_lab/          # Paper acquisition automation
-    ├── scripts/                 # 60+ Node.js / PowerShell automation scripts
-    ├── inventories/             # 2018–2026 journal article metadata (25 journals)
-    └── config.local.example.json
+Paper HTML/PDF
+    ↓
+Data-First Packet  ← What datasets? What variables? How constructed?
+    ↓
+Story Pattern      ← How is the problem framed? What's the gap logic?
+    ↓
+Method Card        ← What method, why, what are the robustness checks?
+    ↓
+Figure Pattern     ← What chart type, what it proves, how styled?
+    ↓
+Expression Bank    ← How does this journal write results like these?
+    ↓
+Backfill → 01_Data / 02_Story / 03_Methods / 04_Visualization / 05_Writing
 ```
 
-## Example Content (Urban Research)
+**Current scale (urban studies example):**
+- 500 papers processed for figure extraction (3,800+ high-res figures indexed)
+- 60 papers fully acquired (A1 priority set)
+- 15 gold-refined dissections with full traceability
+- 45 standardized data-first packets
+- 25 journals covered (Nature Cities → regional journals)
 
-The `AI-Auto-Paper-Framework/` folder contains real working content built around urban geography and climate research, covering:
+---
 
-- **Method cards**: fixed-effects panel models, DID, spatial Durbin, GWR, PSM, PCA, LDA
-- **Journal standards**: Nature Cities, Nature Climate Change, Nature Sustainability, Global Environmental Change, Landscape & Urban Planning, and 20+ others
-- **Case deconstruction**: 60 papers dissected (15 gold-refined, 45 data-first packets), with pattern matrices for data, story, method, figure, and expression
-- **Writing templates**: 4-tier hierarchy from sentence banks to full section structures
+### 📡 Social Media & Trend Intelligence
+```
+07_Scouting/social_public_platforms/
+```
+Research trends surface on social platforms before they reach journals. This module monitors:
 
-All of this is **domain-swappable** — replace the urban research examples with your field's papers and journals.
+- **Creator watchlists** — researchers who consistently share emerging work
+- **Platform watchlists** — channels where field-specific insights aggregate  
+- **Case candidate queues** — papers worth dissecting flagged from social signals
+- **Comment/issue mapping** — identifying methodology questions the field hasn't resolved
+
+This feeds the `08_Case_Deconstruction/` pipeline with a continuously updated target list.
+
+---
+
+## Framework Architecture
+
+```
+AI-Auto-Paper-Framework/
+├── 00_Governance/       Project charter · Roadmap · Interactive dashboard
+├── 01_Data/             Data source cards · Variable construction · Reliability ratings
+├── 02_Story/            Problem framing · Gap logic · Mechanism chains · Contribution templates
+├── 03_Methods/          20+ method cards (DID · Spatial Durbin · GWR · PSM · PCA · LDA…)
+├── 04_Visualization/    Figure type index · R/Python templates · 500-paper figure library
+├── 05_Writing/          4-tier writing patterns · Sentence banks · Journal-specific style guides
+├── 06_Standards/        25 journal templates with submission checklists
+├── 07_Scouting/         External skill registry · Social platform monitors
+├── 08_Case_Deconstruction/  Paper packets · Pattern matrices · Gold refined set
+├── 09_Templates/        Standardized intake forms
+└── 10_Troubleshooting/  Known issues and solutions
+
+journal_access_lab/      Paper acquisition automation
+├── scripts/             60+ Node.js & PowerShell scripts (Edge CDP-based)
+└── inventories/         2018–2026 article metadata (25 journals × 9 years)
+```
+
+---
+
+## This Is Not a Skill — It's a Framework
+
+| | Typical AI Skill | This Framework |
+|---|---|---|
+| **Scope** | One task (polish / cite / outline) | Full research lifecycle |
+| **Memory** | Stateless — forgets between sessions | Persistent, growing knowledge base |
+| **Learning** | Fixed at training time | Expands with every paper dissected |
+| **External skills** | Competes | Absorbs and integrates |
+| **Domain** | Usually general-purpose | Structured for a specific field, then swapped |
+| **Traceability** | None | Every insight tracks back to source paper |
+| **Scale** | Single interaction | Designed for 200+ papers, 25+ journals |
+
+---
+
+## Domain Adaptability
+
+The urban studies content is **example scaffolding**, not a constraint. The framework is designed to be swapped:
+
+1. **Replace `06_Standards/`** with your target journals
+2. **Replace `08_Case_Deconstruction/` packets** with papers from your field
+3. **Replace `01_Data/` source cards** with your discipline's datasets
+4. **Replace `07_Scouting/` watchlists** with relevant researchers and platforms
+5. **Keep `02_Story/`, `03_Methods/`, `05_Writing/`** — these are largely universal
+
+Fields this structure maps to cleanly: ecology, economics, public health, materials science, computational social science, climate science, urban planning.
+
+---
 
 ## Setup
 
-### 1. Clone the repo
-
 ```bash
-git clone https://github.com/<your-username>/ai-auto-paper-framework.git
+git clone https://github.com/lightfor123/ai-auto-paper-framework.git
 cd ai-auto-paper-framework
 ```
 
-### 2. Configure local paths (for `journal_access_lab` scripts only)
+**For the knowledge modules** (`AI-Auto-Paper-Framework/`): no setup required. Browse and adapt the Markdown templates directly.
 
-The automation scripts need to know where your local paper library lives:
-
+**For the acquisition scripts** (`journal_access_lab/`):
 ```bash
+# Configure your local paper storage path
 cp journal_access_lab/config.local.example.json journal_access_lab/config.local.json
-# Edit config.local.json: set "paperLibraryPath" to your paper storage directory
-```
+# Edit config.local.json → set "paperLibraryPath"
 
-Or set an environment variable:
-
-```bash
+# Or use an environment variable
 export PAPER_LIBRARY_PATH=/path/to/your/paper/library
 ```
 
-### 3. Install script dependencies (optional, for acquisition scripts)
+Scripts use Node.js built-ins; no `npm install` needed for most operations. Edge CDP-based scripts require Microsoft Edge.
 
-```bash
-cd journal_access_lab
-npm install   # if package.json exists, otherwise scripts use Node.js built-ins only
-```
+---
 
-### 4. Use the framework
+## Current State (Urban Studies Example)
 
-The `AI-Auto-Paper-Framework/` modules work standalone — just browse, copy, and adapt the Markdown templates. No setup required for the knowledge base itself.
+| Module | Status |
+|--------|--------|
+| Framework architecture (10 modules) | ✅ Complete |
+| Figure library — 500 papers | ✅ 3,824 figures indexed |
+| A1 paper acquisition — 60 papers | ✅ HTML 100% |
+| Gold-refined dissections | ✅ 15 papers, full traceability |
+| Standardized data-first packets | ✅ 45 papers |
+| Writing module (4 tiers) | ✅ Complete |
+| Journal standards (25 journals) | ✅ Complete |
+| Method cards (20+ methods) | ✅ Complete |
+| Framework UI dashboard | ✅ Live |
+| A2 paper expansion | 🔄 In progress |
+| Pattern matrix expansion | 🔄 In progress |
 
-## Core Workflow
-
-```
-Paper → Data-First Dissection → Pattern Extraction → Module Backfill → AI-Callable Knowledge
-```
-
-1. Acquire papers via `journal_access_lab/scripts/`
-2. Dissect each paper using `08_Case_Deconstruction/` templates (data → story → method → figure)
-3. Extract patterns into `data_patterns_matrix.md`, `story_patterns_matrix.md`, etc.
-4. Backfill insights into `01_Data/`, `02_Story/`, `03_Methods/`, `04_Visualization/`, `05_Writing/`
-5. Use accumulated knowledge to accelerate new research
-
-## Key Design Principles
-
-1. **Structure first, then expand** — establish fields and schema before filling content
-2. **Seed first, then refine** — collect a usable initial set, improve through reading
-3. **Deconstruct first, then automate** — crystallize expert knowledge structurally before building AI skills
-4. **Traceability** — every integrated element tracks its source paper and confidence level
-
-## Adapting to Your Domain
-
-1. Replace `06_Standards/` journal templates with your target journals
-2. Replace the `08_Case_Deconstruction/` example packets with papers from your field
-3. Update `01_Data/` data source cards for your discipline's datasets
-4. Adjust `03_Methods/` method cards to match your methodological toolkit
-5. The `02_Story/` and `05_Writing/` modules are largely domain-agnostic
+---
 
 ## License
 
-MIT
+MIT — use it, fork it, adapt it to your field.
